@@ -4,9 +4,8 @@ import Navbar from '../../components-sr/Navbar.astro';
 import Footer from '../../components-sr/Footer.astro';
 import FaqSection from '../../components-sr/FaqSection.astro';
 import LocalServiceArea from '../../components-sr/LocalServiceArea.astro';
-import TopicHero from '../../components-sr/TopicHero.astro';
+import PostpartumIntro from '../../components/PostpartumIntro.astro';
 import TopicOverviewSection from '../../components-sr/TopicOverviewSection.astro';
-import TopicProcessSection from '../../components-sr/TopicProcessSection.astro';
 import AuthorBioBox from '../../components-sr/AuthorBioBox.astro';
 import PageAddressCard from '../../components-sr/PageAddressCard.astro';
 import { getServiceStructuredData } from '../../utils-sr/seo';
@@ -27,7 +26,7 @@ const supportAreas = [
   },
   {
     title: "Postnatalna emocionalna podrška",
-    desc: "Postnatalna terapija može pomoći kada vam treba stabilna podrška posle porođaja, bilo da su simptomi jaki ili se jednostavno osećate emocionalno istanjeno."
+    desc: "Postnatalna terapija može pomoći kada vam treba stabilna podrška posle porođaja, bilo da su simptomi jaki ili se jednostavno osećate iscrpljeno."
   }
 ];
 
@@ -47,62 +46,6 @@ const relatedLinks = [
     href: '/sr/contact/',
     title: 'Pošaljite upit za konsultaciju',
     desc: 'Pitajte za postpartalnu terapiju uživo ili online u Illinoisu.'
-  }
-];
-
-const signals = ['Uživo u Schaumburgu', 'Online uz fizičku lokaciju u Ilinoisu', 'Srpski i engleski'];
-const featureCards = [
-  {
-    title: 'Lokalna podrška',
-    desc: 'Postpartalna terapija uživo u Schaumburgu, u privatnom prostoru za nove roditelje kojima treba fokusirana podrška.'
-  },
-  {
-    title: 'Celovit pristup',
-    desc: 'Bavi se promenama raspoloženja, promenama identiteta, napetošću u odnosima i razlikom između očekivanja i realnosti posle porođaja.'
-  },
-  {
-    title: 'Fleksibilan format',
-    desc: 'Online podrška može biti dostupna kada se klijent fizički nalazi u Ilinoisu i kada je ovaj format klinički prikladan.'
-  }
-];
-
-const careStyle = [
-  {
-    title: 'Toplo i bez posramljivanja',
-    desc: 'Korisno kada osećate da biste trebalo bolje da se snalazite. Ovo je prostor gde se teškoća očekuje, ne osuđuje.'
-  },
-  {
-    title: 'Emocionalno praktično',
-    desc: 'Fokusirano na svakodnevnu preplavljenost, poremećen san, trenje u odnosima i pritisak da delujete kao da se snalazite kada to nije slučaj.'
-  },
-  {
-    title: 'Za ranu podršku',
-    desc: 'Ne morate čekati da stvari postanu ozbiljne. Ako osećate da nešto nije u redu, možete da potražite podršku.'
-  }
-];
-
-const overviewParagraphs = [
-  'Postpartalni period može biti duboko značajan, ali i emocionalno dezorganizujući. Mnogi novi roditelji osećaju stid kada im je teško jer misle da bi trebalo bolje da se nose ili da se osećaju drugačije.',
-  'Postpartalna terapija stvara prostor da iskreno govorite o tome šta se dešava, uz praktičnu i emocionalnu podršku za ovu fazu života.'
-];
-
-const processParagraphs = [
-  'Terapija može biti korisna kada su simptomi ozbiljni, ali može pomoći i mnogo ranije, kada jednostavno primetite da se posle porođaja osećate preplavljeno, nepovezano, iscrpljeno ili kao da niste svoji.',
-  'Podrška se može fokusirati na emocionalnu stabilizaciju, samosaosećanje, komunikaciju, realna očekivanja i vraćanje snažnijeg osećaja sebe tokom zahtevne faze.'
-];
-
-const processSteps = [
-  {
-    title: 'Iskreno razgovarajte o tome šta se promenilo',
-    desc: 'Napravite prostor za preplavljenost, tugu, anksioznost ili nepovezanost bez umanjivanja onoga što postpartalni period može doneti.'
-  },
-  {
-    title: 'Stabilizujte ono što deluje nestabilno',
-    desc: 'Podržite stres vezan za san, emocionalnu reaktivnost, napetost u odnosima i osećaj da niste sasvim svoji.'
-  },
-  {
-    title: 'Povratite stabilniji osećaj sebe',
-    desc: 'Izgradite realnija očekivanja i više podrške oko verzije života koju sada zaista živite.'
   }
 ];
 
@@ -144,7 +87,7 @@ const faqItems = [
   {
     question: 'Da li je postpartalna terapija samo za teške simptome?',
     answer:
-      'Ne. Terapija može biti prikladna kada su simptomi teški, ali može pomoći i mnogo ranije ako se posle porođaja osećate emocionalno istanjeno, kao da niste svoji ili preplavljeno.'
+      'Ne. Terapija može biti prikladna kada su simptomi teški, ali može pomoći i mnogo ranije ako se posle porođaja osećate iscrpljeno, kao da niste svoji ili preplavljeno.'
   },
   {
     question: 'Koja je razlika između baby blues-a i postpartalne depresije?',
@@ -180,37 +123,15 @@ const serviceStructuredData = getServiceStructuredData({
   structuredData={serviceStructuredData}
 >
   <Navbar />
-  <TopicHero
-    title="Postpartalna terapija"
-    accent="u Schaumburgu, IL"
-    description="Psihoterapijska podrška posle porođaja za postpartalnu depresiju, anksioznost, iscrpljenost, promene u doživljaju sebe i teškoće u odnosu sa partnerom."
-    relatedService={{
-      text: "Pročitajte više o simptomima i podršci posle porođaja.",
-      href: "/sr/blog/postpartalna-depresija-i-anksioznost/",
-      label: "Vodič kroz postpartalnu depresiju i anksioznost"
-    }}
-    imageAlt="Ordinacija za terapiju koja pruža postpartalnu podršku"
-    imageSrc="/images/postpartum-therapy.jpg"
-    fitText="podrška posle porođaja kada preplavljenost, anksioznost, iscrpljenost ili nepovezanost zauzmu previše prostora"
-    fitDescription="Ova usluga je za nove roditelje kojima je teže nego što su očekivali i kojima treba podrška dublja od rečenice da će biti lakše. Bilo da su simptomi intenzivni ili se jednostavno ne osećate kao vi, oba su validan razlog da se javite."
-    signals={signals}
-    careStyle={careStyle}
-    featureCards={featureCards}
-  />
+  <PostpartumIntro language="sr" />
 
   <TopicOverviewSection
     eyebrow="Postpartalna podrška"
-    title="Kada postpartalni period emocionalno deluje teže nego što ste očekivali"
-    paragraphs={overviewParagraphs}
+    title="O čemu možete da razgovarate"
+    paragraphs={['Za prvi razgovor dovoljno je da opišete jedan težak trenutak iz protekle nedelje. To može biti noć kad ste satima brinuli ili razgovor sa partnerom posle kog ste se osetili usamljeno.']}
     cards={supportAreas}
   />
 
-  <TopicProcessSection
-    eyebrow="Rana podrška je važna"
-    title="Ne morate čekati krizu"
-    paragraphs={processParagraphs}
-    steps={processSteps}
-  />
 
   <LocalServiceArea
     serviceName="Postpartalna terapija"
@@ -270,7 +191,7 @@ const serviceStructuredData = getServiceStructuredData({
 
   <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Postpartalna podrška je prava podrška</h2>
+      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Želite da razgovarate sa dr Jelenom?</h2>
       <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
         Kontakt
       </a>

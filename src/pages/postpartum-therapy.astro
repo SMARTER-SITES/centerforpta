@@ -4,9 +4,8 @@ import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import FaqSection from '../components/FaqSection.astro';
 import LocalServiceArea from '../components/LocalServiceArea.astro';
-import TopicHero from '../components/TopicHero.astro';
+import PostpartumIntro from '../components/PostpartumIntro.astro';
 import TopicOverviewSection from '../components/TopicOverviewSection.astro';
-import TopicProcessSection from '../components/TopicProcessSection.astro';
 import AuthorBioBox from '../components/AuthorBioBox.astro';
 import PageAddressCard from '../components/PageAddressCard.astro';
 import { getServiceStructuredData } from '../utils/seo';
@@ -47,62 +46,6 @@ const relatedLinks = [
     href: '/contact/',
     title: 'Request a Consultation',
     desc: 'Ask about postpartum therapy in person or through telehealth in Illinois.'
-  }
-];
-
-const signals = ['In-person in Schaumburg', 'Telehealth while physically in Illinois', 'English and Serbian'];
-const featureCards = [
-  {
-    title: 'Local Care',
-    desc: 'In-person postpartum therapy in Schaumburg with a private setting designed for new parents who need focused support.'
-  },
-  {
-    title: 'Whole-Person Focus',
-    desc: 'Addresses mood changes, identity disruption, relationship strain, and the gap between expectations and reality after birth.'
-  },
-  {
-    title: 'Flexible Format',
-    desc: 'Telehealth may be available while the client is physically located in Illinois, when the format is clinically appropriate.'
-  }
-];
-
-const careStyle = [
-  {
-    title: 'Warm and non-shaming',
-    desc: 'Helpful when you feel like you should be handling things better. This is a space where difficulty is expected, not judged.'
-  },
-  {
-    title: 'Emotionally practical',
-    desc: 'Focused on day-to-day overwhelm, sleep disruption, relationship friction, and the pressure to appear like you are coping when you are not.'
-  },
-  {
-    title: 'Built for early support',
-    desc: 'You do not need to wait until things are severe. If something feels off, it is reasonable to ask for support.'
-  }
-];
-
-const overviewParagraphs = [
-  'The postpartum period can be deeply meaningful, but it can also be emotionally disorganizing. Many new parents feel ashamed when they are struggling because they think they should be coping better or feeling differently.',
-  'Postpartum therapy creates space to talk honestly about what is happening while building practical and emotional support for this stage of life.'
-];
-
-const processParagraphs = [
-  'Therapy can be helpful when symptoms are severe, but it can also be helpful much earlier, when you simply notice that you feel overwhelmed, disconnected, exhausted, or unlike yourself after birth.',
-  'Support can focus on emotional stabilization, self-compassion, communication, realistic expectations, and restoring a stronger sense of self during a demanding stage.'
-];
-
-const processSteps = [
-  {
-    title: 'Talk honestly about what changed',
-    desc: 'Make room for overwhelm, grief, anxiety, or disconnection without minimizing what the postpartum period can do.'
-  },
-  {
-    title: 'Stabilize what feels shaky',
-    desc: 'Support sleep-related stress, emotional reactivity, relationship strain, and the feeling of not quite being yourself.'
-  },
-  {
-    title: 'Recover a steadier sense of self',
-    desc: 'Build more realistic expectations and more support around the version of life you are actually living now.'
   }
 ];
 
@@ -180,37 +123,15 @@ const serviceStructuredData = getServiceStructuredData({
   structuredData={serviceStructuredData}
 >
   <Navbar />
-  <TopicHero
-    title="Postpartum Therapy"
-    accent="in Schaumburg, IL"
-    description="Postpartum depression counseling and therapy for anxiety, exhaustion, identity changes, and relationship stress after birth."
-    relatedService={{
-      text: "Read more about symptoms and support after birth.",
-      href: "/blog/postpartum-depression-and-anxiety/",
-      label: "Postpartum depression and anxiety guide"
-    }}
-    imageAlt="Therapy office offering postpartum support"
-    imageSrc="/images/postpartum-therapy.jpg"
-    fitText="support after birth when overwhelm, anxiety, exhaustion, or disconnection start taking up too much space"
-    fitDescription="This service is for new parents who are struggling more than they expected and need support that goes beyond being told it gets easier. Whether symptoms are intense or you simply feel off, both are valid reasons to reach out."
-    signals={signals}
-    careStyle={careStyle}
-    featureCards={featureCards}
-  />
+  <PostpartumIntro language="en" />
 
   <TopicOverviewSection
     eyebrow="Postpartum Support"
-    title="When the postpartum period feels emotionally heavier than expected"
-    paragraphs={overviewParagraphs}
+    title="What you might bring to therapy"
+    paragraphs={['A first conversation can start with one hard moment from the past week. That might be a night spent worrying, or an argument with your partner that left you feeling alone.']}
     cards={supportAreas}
   />
 
-  <TopicProcessSection
-    eyebrow="Early Support Matters"
-    title="You do not need to wait for a crisis"
-    paragraphs={processParagraphs}
-    steps={processSteps}
-  />
 
   <LocalServiceArea
     serviceName="Postpartum Therapy"
@@ -270,7 +191,7 @@ const serviceStructuredData = getServiceStructuredData({
 
   <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Postpartum support is real support</h2>
+      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Would you like to talk with Dr. Djurovic?</h2>
       <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
         Contact Us
       </a>
