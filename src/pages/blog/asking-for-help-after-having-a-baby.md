@@ -22,6 +22,8 @@ You might turn down an offer of dinner because you don’t want to put anyone ou
 
 You may know you could use help and still feel uncomfortable asking for it. You might worry about inconveniencing someone, or feel that accepting help means admitting you cannot cope, especially when you wanted this baby so much.
 
+If what you need is someone to talk to about how you’ve been feeling, here’s how [postpartum therapy in Schaumburg](https://centerforpta.com/postpartum-therapy/) works.
+
 ## What makes asking feel difficult?
 
 If you have usually been the dependable person in your family, needing care yourself may feel unfamiliar. You might be used to solving problems quietly or waiting until you have tried everything before involving anyone else.
@@ -74,7 +76,7 @@ Tell your healthcare team what you are managing without support and ask about lo
 
 Talk with a healthcare professional if guilt, low mood, anxiety, or trouble sleeping even when you have the chance continues or makes daily life difficult. These experiences deserve assessment; this article cannot tell you whether you have postpartum depression or anxiety. You do not need to wait until you are at a breaking point to ask for an appointment.
 
-You can learn about [postpartum therapy at Center for PTA](https://centerforpta.com/postpartum-therapy/) or [contact the practice](https://centerforpta.com/contact/) to discuss availability and whether the service fits your needs.
+You can [contact the practice](https://centerforpta.com/contact/) to ask about appointments.
 
 This article is educational and does not replace individual care. In the United States, call or text 988 for immediate crisis support. If you or your baby are in immediate danger, or you are losing touch with reality, call 911 or go to the nearest emergency department. Outside the United States, contact your local emergency service.
 
