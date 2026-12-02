@@ -1,12 +1,11 @@
 ---
+import ShareServicePage from './ShareServicePage.astro';
 import PageBreadcrumbs from './PageBreadcrumbs.astro';
 import { responsiveImage } from '../utils/responsive-image';
 interface Props { language: 'en' | 'sr' }
 const { language } = Astro.props;
 const sr = language === 'sr';
 const prefix = sr ? '/sr' : '';
-const paths = { en: '/postpartum-therapy/', sr: '/sr/postpartum-therapy/' };
-const languages = sr ? ['sr', 'en'] as const : ['en', 'sr'] as const;
 const guide = sr ? '/sr/blog/postpartalna-depresija-i-anksioznost/' : '/blog/postpartum-depression-and-anxiety/';
 ---
 <section class="bg-[#fcfbf9] pt-28 md:pt-36 pb-12">
@@ -33,40 +32,11 @@ const guide = sr ? '/sr/blog/postpartalna-depresija-i-anksioznost/' : '/blog/pos
         <span aria-hidden="true"> · </span>
         SMS <a class="underline" href="sms:+18479297040">(847) 929-7040</a>
       </p>
-      <details class="mt-6 rounded-xl border border-[#d4e2da] bg-white px-4 py-3">
-        <summary class="cursor-pointer font-semibold text-[#244c42]">{sr ? 'Prosledite stranicu roditelju' : 'Share this page with a parent'}</summary>
-        <p class="my-3 text-sm">{sr ? 'Ako ste ginekolog, babica ili dula, izaberite jezik koji roditelju više odgovara. Roditelj može sam da se javi ordinaciji.' : 'If you’re an OB-GYN, midwife or doula, share the version your patient or client prefers. They can contact the practice directly.'}</p>
-        <ul class="space-y-3">
-          {languages.map((lang) => {
-            const url = new URL(paths[lang], Astro.site).href;
-            const label = lang === 'sr' ? 'Srpski' : 'English';
-            return <li class="flex flex-wrap items-center justify-between gap-2 border-t border-gray-100 pt-2">
-              <div class="min-w-0"><span class="block font-semibold" lang={lang}>{label}</span>
-                <a class="break-all text-sm text-[#244c42] underline" href={url} hreflang={lang}>{url}</a></div>
-              <button hidden type="button" data-share-url={url} aria-label={sr ? 'Kopiraj link: ' + label : 'Copy link: ' + label} class="rounded-full border border-[#2f594f] px-4 py-2 text-sm font-semibold text-[#244c42]">{sr ? 'Kopiraj link' : 'Copy link'}</button>
-            </li>;
-          })}
-        </ul>
-        <p role="status" class="text-sm text-[#244c42]" data-copied={sr ? 'Link je kopiran.' : 'Link copied.'} data-select={sr ? 'Označite i kopirajte adresu pored dugmeta.' : 'Select and copy the address beside the button.'}></p>
-      </details>
+      <ShareServicePage language={language} path="/postpartum-therapy/" label={sr ? 'Prosledite stranicu roditelju' : 'Share this page with a parent'}>
+        {sr ? 'Ako ste ginekolog, babica ili dula, izaberite jezik koji roditelju više odgovara. Roditelj može sam da se javi ordinaciji.' : 'If you’re an OB-GYN, midwife or doula, share the version your patient or client prefers. They can contact the practice directly.'}
+      </ShareServicePage>
       <a class="mt-5 inline-block text-[#244c42] underline underline-offset-4" href={guide}>{sr ? 'O postpartalnoj depresiji i anksioznosti' : 'Read about postpartum depression and anxiety'}</a>
     </div>
     <img {...responsiveImage('/images/postpartum-therapy.jpg', '(min-width: 1024px) 40vw, 100vw')} alt="" fetchpriority="high" class="w-full rounded-3xl" />
   </div>
 </section>
-<script>
-  for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-share-url]')) {
-    if (!navigator.clipboard?.writeText) continue;
-    button.hidden = false;
-    button.addEventListener('click', async () => {
-      const status = button.closest('details')?.querySelector<HTMLElement>('[role="status"]');
-      if (!status || !button.dataset.shareUrl) return;
-      try {
-        await navigator.clipboard.writeText(button.dataset.shareUrl);
-        status.textContent = status.dataset.copied || '';
-      } catch {
-        status.textContent = status.dataset.select || '';
-      }
-    });
-  }
-</script>

@@ -22,6 +22,8 @@ Možda odbijete ručak koji vam neko nudi jer ne želite da se ta osoba muči ok
 
 Znate da bi vam pomoć značila, ali vam je ipak neprijatno da je tražite. Možda brinete da ćete nekoga opteretiti ili vam se čini da time priznajete da se ne snalazite, naročito ako ste dugo želeli bebu.
 
+Ako vam je potreban razgovor o tome kako ste vi posle porođaja, ovde možete da pročitate kako izgleda [psihološka podrška u Schaumburgu](https://centerforpta.com/sr/postpartum-therapy/).
+
 ## Zašto je nekad teško izgovoriti šta vam treba?
 
 Ako ste u porodici obično vi osoba na koju se drugi oslanjaju, možda vam je neobično da neko brine o vama. Moguće je da ste navikli da probleme rešavate sami i da se drugima obratite tek kada iscrpite sve mogućnosti.
@@ -74,7 +76,7 @@ Recite lekaru ili drugom stručnjaku koji prati vaše zdravlje sa čim se sami n
 
 Ako osećaj krivice, neraspoloženje, anksioznost ili problemi sa spavanjem čak i kada imate priliku da odspavate traju ili otežavaju svakodnevni život, razgovarajte sa zdravstvenim stručnjakom. Potrebna je individualna procena; ovaj tekst ne može da utvrdi da li imate postpartalnu depresiju ili anksioznost. Ne morate čekati da vam postane neizdrživo da biste zakazali razgovor.
 
-Više o podršci možete pročitati na stranici [terapije u postporođajnom periodu u Center for PTA](https://centerforpta.com/sr/postpartum-therapy/) ili [obratiti se centru](https://centerforpta.com/sr/contact/) i proveriti dostupnost i da li ponuđena usluga odgovara vašim potrebama.
+Za informacije o terminima možete se [javiti ordinaciji](https://centerforpta.com/sr/contact/).
 
 Tekst je informativan i ne zamenjuje individualnu stručnu pomoć. U SAD možete pozvati ili poslati poruku na 988 za hitnu podršku u krizi. Ako ste vi ili beba neposredno ugroženi ili gubite kontakt sa stvarnošću, pozovite 911 ili se javite najbližoj hitnoj službi. Van SAD obratite se lokalnoj hitnoj službi.
 
