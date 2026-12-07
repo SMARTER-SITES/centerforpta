@@ -212,13 +212,13 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl md:text-5xl font-bold text-[#1a1a1a] mb-6">Povezane stranice</h2>
+        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Povezane stranice</h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-[#fcfbf9] p-8 rounded-3xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">{link.title}</h3>
-            <p class="text-gray-600 leading-relaxed">{link.desc}</p>
+          <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+            <p class="text-muted leading-relaxed">{link.desc}</p>
           </a>
         ))}
       </div>
@@ -227,13 +227,13 @@ const serviceStructuredData = getServiceStructuredData({
 
   <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">
+      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">
         Drugačiji razgovor može početi ovde
       </h2>
       <p class="max-w-2xl mx-auto text-lg text-white/80 mb-8">
         Javite se da pitate da li je partnerska terapija u Šamburgu ili online u Illinoisu dobar izbor za vas oboje.
       </p>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
         Zatražite konsultaciju
       </a>
     </div>

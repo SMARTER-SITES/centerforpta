@@ -101,22 +101,22 @@ const serviceStructuredData = getServiceStructuredData({
   <Navbar />
 
   <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#fcfbf9] overflow-hidden">
-    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#fdf3df] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
+  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#f8f5ef] overflow-hidden">
+    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#f3ede1] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
       <PageBreadcrumbs currentLabel="Bariatric and Pre-Surgical Psychological Evaluations in Schaumburg, IL" align="center" />
       <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Our Services</p>
-      <h1 class="text-4xl md:text-5xl xl:text-[64px] font-extrabold text-[#1a1a1a] leading-tight tracking-tight mb-8">
+      <h1 class="font-display text-4xl md:text-5xl xl:text-[64px] font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] mb-8">
         Bariatric and Pre-Surgical Psychological Evaluations in Schaumburg, IL
       </h1>
-      <p class="text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
+      <p class="text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl mx-auto">
         We provide bariatric psychological evaluations and pre-surgical psychological evaluations in Schaumburg, Illinois, for medical procedures requiring psychological clearance.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-5">
         <a href="/contact/" class="inline-flex items-center justify-center rounded-full bg-[#2f594f] px-8 py-4 font-semibold text-white hover:bg-[#23443c] transition-colors">Ask About a Bariatric Evaluation</a>
         <a href="/bariatric-surgery-counseling/" class="font-semibold text-[#2f594f] underline underline-offset-4">Looking for ongoing bariatric counseling?</a>
       </div>
-      <p class="mt-6 text-base leading-relaxed text-gray-700">
+      <p class="mt-6 text-base leading-relaxed text-ink/80">
         In-person evaluations: 1320 Tower Rd, Suite 156, Schaumburg, IL 60173.
         <a href={mapUrl} class="font-semibold text-[#2f594f] underline underline-offset-4">Office location and directions</a>
       </p>
@@ -128,20 +128,20 @@ const serviceStructuredData = getServiceStructuredData({
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="flex flex-col md:flex-row gap-12 items-center">
         <div class="md:w-1/2">
-          <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Why is an evaluation needed?</h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Why is an evaluation needed?</h2>
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Pre-surgical psychological evaluations help assess emotional readiness, behavioral strengths, and possible areas of risk before a medical procedure. The goal is a clear, supportive, and efficient process that helps you move forward with more confidence.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Dr. Jelena Djurovic conducts detailed clinical interviews, reviews relevant history, and prepares clear documentation for surgeons, medical programs, and bariatric teams. Evaluations are available in English and Serbian.
           </p>
-          <div class="bg-[#d1f3f1] inline-block px-6 py-3 rounded-full text-[#0d5c4e] font-bold">
+          <div class="bg-[#edf3ef] inline-block px-6 py-3 rounded-full text-[#1f3c35] font-bold">
             Available in English and Serbian
           </div>
         </div>
         <div class="md:w-1/2">
-          <div class="bg-[#fcfbf9] p-8 md:p-10 rounded-[2rem] border border-gray-100 relative">
-            <h2 class="text-2xl font-bold text-[#1a1a1a] mb-8">What to Expect</h2>
+          <div class="bg-[#f8f5ef] p-8 md:p-10 rounded-[2rem] border border-line relative">
+            <h2 class="font-display text-2xl font-normal text-[#1d2a26] mb-8">What to Expect</h2>
             <p class="mb-6"><a href="/blog/what-to-expect-during-a-bariatric-psychological-evaluation/" class="text-[#2f594f] underline underline-offset-4 font-semibold">How to prepare for a bariatric psychological evaluation</a></p>
             <div class="space-y-8">
               {timeline.map((item, index) => (
@@ -150,8 +150,8 @@ const serviceStructuredData = getServiceStructuredData({
                     {index + 1}
                   </div>
                   <div>
-                    <h3 class="text-xl font-bold text-[#1a1a1a] mb-2">{item.step.split('. ')[1]}</h3>
-                    <p class="text-gray-600">{item.desc}</p>
+                    <h3 class="text-xl font-bold text-[#1d2a26] mb-2">{item.step.split('. ')[1]}</h3>
+                    <p class="text-muted">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -162,55 +162,55 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-10 lg:gap-16 items-start">
         <div>
           <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Support for Medical Clearance</p>
-          <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Readiness Evaluation and Surgical Clearance Report</h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Readiness Evaluation and Surgical Clearance Report</h2>
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             A pre-surgical psychological evaluation is different from general therapy. It is a focused assessment that helps the medical team understand readiness, strengths, risk factors, support needs, and recommendations that can help the client move forward safely.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed">
+          <p class="text-lg text-ink/80 leading-relaxed">
             These evaluations are often required before bariatric surgery and may also be needed for other medical procedures where emotional readiness and behavioral health are part of the clearance process.
           </p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Bariatric readiness</h3>
-            <p class="text-gray-700 leading-relaxed">Assessment of emotional readiness, eating-related patterns, support systems, and coping capacity before bariatric surgery.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Bariatric readiness</h3>
+            <p class="text-ink/80 leading-relaxed">Assessment of emotional readiness, eating-related patterns, support systems, and coping capacity before bariatric surgery.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Documentation for medical teams</h3>
-            <p class="text-gray-700 leading-relaxed">Clear written documentation can be prepared for surgeons, bariatric programs, and other medical teams.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Documentation for medical teams</h3>
+            <p class="text-ink/80 leading-relaxed">Clear written documentation can be prepared for surgeons, bariatric programs, and other medical teams.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Evaluation vs. counseling</h3>
-            <p class="text-gray-700 leading-relaxed">An evaluation provides assessment and reporting; ongoing counseling can support adjustment before or after surgery.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Evaluation vs. counseling</h3>
+            <p class="text-ink/80 leading-relaxed">An evaluation provides assessment and reporting; ongoing counseling can support adjustment before or after surgery.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Language availability</h3>
-            <p class="text-gray-700 leading-relaxed">Evaluations are available in English and Serbian. Contact the practice to discuss Spanish-language needs.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Language availability</h3>
+            <p class="text-ink/80 leading-relaxed">Evaluations are available in English and Serbian. Contact the practice to discuss Spanish-language needs.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl md:text-5xl font-bold text-[#1a1a1a] mb-6">Helpful Next Steps</h2>
-        <p class="text-lg text-gray-700">
+        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Helpful Next Steps</h2>
+        <p class="text-lg text-ink/80">
           If you are preparing for surgery, these pages can help you understand the evaluation process, cost, and how to schedule quickly.
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-white p-8 rounded-3xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">{link.title}</h3>
-            <p class="text-gray-600 leading-relaxed">{link.desc}</p>
+          <a href={link.href} class="bg-white p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+            <p class="text-muted leading-relaxed">{link.desc}</p>
           </a>
         ))}
       </div>
@@ -234,8 +234,8 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
     <div class="absolute bottom-[-20%] left-[20%] w-[30%] h-[30%] bg-[#f4e8e1] rounded-full opacity-20 blur-3xl"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Schedule a Pre-Surgical Evaluation</h2>
-      <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Schedule a Pre-Surgical Evaluation</h2>
+      <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
         Contact Us
       </a>
     </div>

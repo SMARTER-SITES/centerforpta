@@ -95,7 +95,7 @@ const collectionStructuredData = {
   <Navbar />
 
   <main>
-  <section class="pt-32 md:pt-40 pb-14 md:pb-20 bg-[#fbfaf7] border-b border-[#e8e2d8]">
+  <section class="pt-32 md:pt-40 pb-14 md:pb-20 bg-[#fbfaf7] border-b border-[#dfe7e2]">
     <div class="max-w-[1180px] mx-auto px-5 md:px-10 xl:px-16">
       <PageBreadcrumbs
         currentLabel={currentPage === 1 ? 'Klinički uvidi' : `Strana ${currentPage}`}
@@ -106,36 +106,36 @@ const collectionStructuredData = {
       />
       <div class="grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 xl:gap-16 items-end">
         <div>
-          <h1 class="text-4xl md:text-6xl xl:text-[72px] font-extrabold text-[#1a1a1a] leading-[1.02] tracking-tight max-w-4xl">
+          <h1 class="font-display text-4xl md:text-6xl xl:text-[72px] font-normal text-[#1d2a26] leading-[1.02] tracking-[-0.02em] max-w-4xl">
             Klinički uvidi
           </h1>
-          <p class="mt-7 text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl">
+          <p class="mt-7 text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl">
             Stručno napisane smernice o terapiji, psihološkom testiranju, imigracionim evaluacijama i brizi o mentalnom zdravlju u Ilinoisu.
           </p>
         </div>
         <div class="border-l-4 border-[#2f594f] pl-6 py-2">
           <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#756544] mb-3">Urednički centar</p>
-          <p class="text-base text-gray-700 leading-relaxed">
+          <p class="text-base text-ink/80 leading-relaxed">
             Stručni edukativni resursi Center for PTA u Šamburgu, IL.
           </p>
         </div>
       </div>
 
       <div class="mt-10 flex flex-wrap gap-3 text-sm font-semibold">
-        <a href="/sr/womens-mental-health-therapy/" class="px-4 py-2 rounded-full bg-white border border-[#e8e2d8] text-[#2f594f] hover:border-[#2f594f] transition-colors">Mentalno zdravlje žena</a>
-        <a href="/sr/immigration-evaluations/" class="px-4 py-2 rounded-full bg-white border border-[#e8e2d8] text-[#2f594f] hover:border-[#2f594f] transition-colors">Imigracione evaluacije</a>
-        <a href="/sr/pre-surgical-psychological-evaluations/" class="px-4 py-2 rounded-full bg-white border border-[#e8e2d8] text-[#2f594f] hover:border-[#2f594f] transition-colors">Predoperativne evaluacije</a>
-        <a href="/sr/psychological-assessment/" class="px-4 py-2 rounded-full bg-white border border-[#e8e2d8] text-[#2f594f] hover:border-[#2f594f] transition-colors">Psihološko testiranje</a>
-        <a href="/sr/therapy/" class="px-4 py-2 rounded-full bg-white border border-[#e8e2d8] text-[#2f594f] hover:border-[#2f594f] transition-colors">Terapija</a>
-        <a href="/sr/contact/" class="px-4 py-2 rounded-full bg-[#2f594f] text-white hover:bg-[#24473f] transition-colors">Pitajte za zakazivanje</a>
+        <a href="/sr/womens-mental-health-therapy/" class="px-4 py-2 rounded-full bg-white border border-[#dfe7e2] text-[#2f594f] hover:border-[#2f594f] transition-colors">Mentalno zdravlje žena</a>
+        <a href="/sr/immigration-evaluations/" class="px-4 py-2 rounded-full bg-white border border-[#dfe7e2] text-[#2f594f] hover:border-[#2f594f] transition-colors">Imigracione evaluacije</a>
+        <a href="/sr/pre-surgical-psychological-evaluations/" class="px-4 py-2 rounded-full bg-white border border-[#dfe7e2] text-[#2f594f] hover:border-[#2f594f] transition-colors">Predoperativne evaluacije</a>
+        <a href="/sr/psychological-assessment/" class="px-4 py-2 rounded-full bg-white border border-[#dfe7e2] text-[#2f594f] hover:border-[#2f594f] transition-colors">Psihološko testiranje</a>
+        <a href="/sr/therapy/" class="px-4 py-2 rounded-full bg-white border border-[#dfe7e2] text-[#2f594f] hover:border-[#2f594f] transition-colors">Terapija</a>
+        <a href="/sr/contact/" class="px-4 py-2 rounded-full bg-[#2f594f] text-white hover:bg-[#1f3c35] transition-colors">Pitajte za zakazivanje</a>
       </div>
       {currentPage === 1 && (
-        <nav aria-label="Razmišljate o prvom razgovoru sa psihologom?" class="mt-8 border-t border-[#e8e2d8] pt-6">
-          <h2 class="text-lg font-bold text-[#1a1a1a]">Razmišljate o prvom razgovoru sa psihologom?</h2>
+        <nav aria-label="Razmišljate o prvom razgovoru sa psihologom?" class="mt-8 border-t border-[#dfe7e2] pt-6">
+          <h2 class="font-display text-lg font-normal text-[#1d2a26]">Razmišljate o prvom razgovoru sa psihologom?</h2>
           <div class="mt-3 flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-x-6 text-[#2f594f] font-semibold">
-            <a href="/sr/blog/2026-03-01-why-seek-psychotherapy/" class="underline underline-offset-4 hover:text-[#1a1a1a]">Kada potražiti psihoterapiju</a>
-            <a href="/sr/blog/2026-03-02-how-do-i-find-the-right-therapist/" class="underline underline-offset-4 hover:text-[#1a1a1a]">Kako izabrati terapeuta</a>
-            <a href="/sr/therapy/" class="underline underline-offset-4 hover:text-[#1a1a1a]">Terapija na srpskom u Schaumburgu</a>
+            <a href="/sr/blog/2026-03-01-why-seek-psychotherapy/" class="underline underline-offset-4 hover:text-[#1d2a26]">Kada potražiti psihoterapiju</a>
+            <a href="/sr/blog/2026-03-02-how-do-i-find-the-right-therapist/" class="underline underline-offset-4 hover:text-[#1d2a26]">Kako izabrati terapeuta</a>
+            <a href="/sr/therapy/" class="underline underline-offset-4 hover:text-[#1d2a26]">Terapija na srpskom u Schaumburgu</a>
           </div>
         </nav>
       )}
@@ -145,7 +145,7 @@ const collectionStructuredData = {
   <section class="py-12 md:py-16 xl:py-24 bg-white">
     <div class="max-w-[1180px] mx-auto px-5 md:px-10 xl:px-16">
       {featuredPost && (
-        <a href={canonicalPostUrl(featuredPost.url)} class="group grid lg:grid-cols-[1.08fr_0.92fr] gap-0 overflow-hidden rounded-2xl border border-[#e8e2d8] shadow-[0_22px_70px_rgba(47,89,79,0.12)] mb-12 md:mb-16 bg-white">
+        <a href={canonicalPostUrl(featuredPost.url)} class="group grid lg:grid-cols-[1.08fr_0.92fr] gap-0 overflow-hidden rounded-2xl border border-[#dfe7e2] shadow-[0_22px_70px_rgba(47,89,79,0.12)] mb-12 md:mb-16 bg-white">
           {featuredPost.frontmatter.image ? (
             <img
               {...responsiveImage(featuredPost.frontmatter.image, "(min-width: 1024px) 55vw, 100vw")}
@@ -162,11 +162,11 @@ const collectionStructuredData = {
               <span class="w-1.5 h-1.5 rounded-full bg-[#c8b98d]" aria-hidden="true"></span>
               <time datetime={featuredPost.frontmatter.date}>{formatDate(featuredPost.frontmatter.date)}</time>
             </div>
-            <h2 class="text-3xl md:text-4xl xl:text-5xl font-extrabold text-[#1a1a1a] leading-tight tracking-tight group-hover:text-[#2f594f] transition-colors">
+            <h2 class="font-display text-3xl md:text-4xl xl:text-5xl font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] group-hover:text-[#2f594f] transition-colors">
               {featuredPost.frontmatter.title}
             </h2>
             {featuredPost.frontmatter.description && (
-              <p class="mt-5 text-base md:text-lg text-gray-700 leading-relaxed">
+              <p class="mt-5 text-base md:text-lg text-ink/80 leading-relaxed">
                 {featuredPost.frontmatter.description}
               </p>
             )}
@@ -180,14 +180,14 @@ const collectionStructuredData = {
 
       {totalPosts === 0 ? (
         <div class="text-center py-20 border border-dashed border-[#d8d0c2] rounded-2xl">
-          <p class="text-xl text-gray-600 font-medium">Novi klinički uvidi stižu uskoro.</p>
+          <p class="text-xl text-muted font-medium">Novi klinički uvidi stižu uskoro.</p>
         </div>
       ) : (
         <>
           {gridPosts.length > 0 && (
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 xl:gap-8">
               {gridPosts.map((post) => (
-                <a href={canonicalPostUrl(post.url)} class="group flex flex-col h-full bg-white border border-[#e8e2d8] rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_18px_55px_rgba(47,89,79,0.12)] transition-all duration-300 hover:-translate-y-1">
+                <a href={canonicalPostUrl(post.url)} class="group flex flex-col h-full bg-white border border-[#dfe7e2] rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_18px_55px_rgba(47,89,79,0.12)] transition-all duration-300 hover:-translate-y-1">
                   {post.frontmatter.image ? (
                     <img
                       {...responsiveImage(post.frontmatter.image, "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw")}
@@ -205,11 +205,11 @@ const collectionStructuredData = {
                       <span class="text-[#c8b98d]">/</span>
                       <time datetime={post.frontmatter.date}>{formatDate(post.frontmatter.date)}</time>
                     </div>
-                    <h3 class="text-xl font-extrabold text-[#1a1a1a] leading-snug group-hover:text-[#2f594f] transition-colors">
+                    <h3 class="text-xl font-extrabold text-[#1d2a26] leading-snug group-hover:text-[#2f594f] transition-colors">
                       {post.frontmatter.title}
                     </h3>
                     {post.frontmatter.description && (
-                      <p class="mt-4 text-sm text-gray-600 leading-relaxed">
+                      <p class="mt-4 text-sm text-muted leading-relaxed">
                         {post.frontmatter.description}
                       </p>
                     )}
@@ -223,18 +223,18 @@ const collectionStructuredData = {
             </div>
           )}
 
-          <nav class="mt-14 md:mt-16 pt-8 border-t border-[#e8e2d8] flex flex-col md:flex-row md:items-center md:justify-between gap-5" aria-label="Paginacija uvida">
-            <p class="text-sm font-semibold text-gray-600">
+          <nav class="mt-14 md:mt-16 pt-8 border-t border-[#dfe7e2] flex flex-col md:flex-row md:items-center md:justify-between gap-5" aria-label="Paginacija uvida">
+            <p class="text-sm font-semibold text-muted">
               Strana {currentPage} od {totalPages} · {totalPosts} {totalPosts === 1 ? 'uvid' : 'uvida'}
             </p>
             <div class="flex items-center gap-3">
               {currentPage > 1 ? (
                 <a href={previousHref} class="inline-flex items-center justify-center px-4 py-2.5 rounded-full border border-[#d8d0c2] text-sm font-bold text-[#2f594f] hover:border-[#2f594f] transition-colors">Prethodna</a>
               ) : (
-                <span class="inline-flex items-center justify-center px-4 py-2.5 rounded-full border border-[#e8e2d8] text-sm font-bold text-gray-400" aria-disabled="true">Prethodna</span>
+                <span class="inline-flex items-center justify-center px-4 py-2.5 rounded-full border border-[#dfe7e2] text-sm font-bold text-gray-400" aria-disabled="true">Prethodna</span>
               )}
               {currentPage < totalPages ? (
-                <a href={nextHref} class="inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-[#2f594f] text-sm font-bold text-white hover:bg-[#24473f] transition-colors">Sledeća</a>
+                <a href={nextHref} class="inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-[#2f594f] text-sm font-bold text-white hover:bg-[#1f3c35] transition-colors">Sledeća</a>
               ) : (
                 <span class="inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-[#edf2ef] text-sm font-bold text-gray-400" aria-disabled="true">Sledeća</span>
               )}

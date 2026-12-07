@@ -150,7 +150,7 @@ A useful first step can be replacing assumptions with direct questions: “Do yo
 
 When fertility stress repeatedly turns into conflict, withdrawal, or emotional distance, [couples therapy](/couples-therapy/) may provide a structured setting for communication and shared decision-making.
 
-![Two adults sitting together with a blank journal and tea while making space for reflection and shared decisions](/images/blog/reproductive-stress-shared-decisions.jpg)
+<img src="/images/blog/reproductive-stress-shared-decisions.jpg" alt="Two adults sitting together with a blank journal and tea while making space for reflection and shared decisions" width="1672" height="941" loading="lazy" decoding="async" />
 
 ## Coping with infertility stress without blaming yourself
 

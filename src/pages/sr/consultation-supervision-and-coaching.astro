@@ -79,15 +79,15 @@ const serviceStructuredData = getServiceStructuredData({
   <Navbar />
 
   <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#fcfbf9] overflow-hidden">
-    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#fdf3df] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
+  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#f8f5ef] overflow-hidden">
+    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#f3ede1] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
       <PageBreadcrumbs currentLabel="Klinička supervizija, konsultacije i koučing u Schaumburgu" homeLabel="Početna" homePath="/sr/" ariaLabel="Putanja stranice" align="center" />
       <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Naše usluge</p>
-      <h1 class="text-4xl md:text-5xl xl:text-[64px] font-extrabold text-[#1a1a1a] leading-tight tracking-tight mb-8">
+      <h1 class="font-display text-4xl md:text-5xl xl:text-[64px] font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] mb-8">
         Klinička supervizija, konsultacije i koučing u Schaumburgu
       </h1>
-      <p class="text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
+      <p class="text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl mx-auto">
         Strukturisana profesionalna podrška za kliničare, EPPP kandidate i stručnjake za mentalno zdravlje koji planiraju sledeći korak.
       </p>
     </div>
@@ -97,26 +97,26 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Stručno vođenje za profesionalce u mentalnom zdravlju</h2>
-        <p class="text-lg text-gray-700">
+        <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Stručno vođenje za profesionalce u mentalnom zdravlju</h2>
+        <p class="text-lg text-ink/80">
           Bilo da tek započinjete kliničku obuku ili želite da proširite specijalizovanu ekspertizu, naše mentorstvo i supervizija osmišljeni su da unaprede vašu kliničku praksu.
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {services.map(service => (
-          <div class="bg-[#fcfbf9] border border-gray-100 p-8 xl:p-10 rounded-[2rem] hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-            <div class="w-14 h-14 bg-[#147b6a] rounded-2xl flex items-center justify-center mb-8 shadow-md">
+          <div class="bg-[#f8f5ef] border border-line p-8 xl:p-10 rounded-[2rem] hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+            <div class="w-14 h-14 bg-[#2f594f] rounded-2xl flex items-center justify-center mb-8 shadow-md">
               <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={service.icon}></path></svg>
             </div>
-            <h3 class="text-2xl font-bold text-[#1a1a1a] mb-4">{service.title}</h3>
-            <p class="text-[16px] text-gray-600 leading-relaxed">{service.desc}</p>
+            <h3 class="font-display text-2xl font-normal text-[#1d2a26] mb-4">{service.title}</h3>
+            <p class="text-[16px] text-muted leading-relaxed">{service.desc}</p>
           </div>
         ))}
       </div>
       
       <div class="mt-20 text-center bg-[#e0eae5] p-10 rounded-[2rem] border border-[#b8d6c9]">
-        <h3 class="text-2xl md:text-3xl font-bold text-[#1a1a1a] mb-4">Napravite sledeći korak u karijeri</h3>
+        <h3 class="font-display text-2xl md:text-3xl font-normal text-[#1d2a26] mb-4">Napravite sledeći korak u karijeri</h3>
         <p class="text-lg text-[#2f594f] max-w-2xl mx-auto">Pozovite nas i saznajte kako možemo da vam pomognemo da sigurnije ostvarite profesionalne ciljeve.</p>
       </div>
     </div>
@@ -136,8 +136,8 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
     <div class="absolute bottom-[-20%] left-[20%] w-[30%] h-[30%] bg-[#f4e8e1] rounded-full opacity-20 blur-3xl"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Spremni za napredak?</h2>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Spremni za napredak?</h2>
+      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
         Kontakt
       </a>
     </div>

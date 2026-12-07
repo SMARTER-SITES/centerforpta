@@ -1,7 +1,7 @@
 ---
 layout: "../../../layouts-sr/BlogPostLayout.astro"
 title: "Šta očekivati od psihološke procene pre barijatrijske operacije"
-metaTitle: "Psiholo\u0161ka procena pre barijatrijske operacije | Center for PTA"
+metaTitle: "Procena pre barijatrijske operacije | Center for PTA"
 date: "2026-10-27T09:00:00.000Z"
 author: "dr Jelena Đurović, Psy.D."
 reviewedBy: "dr Jelena Đurović, Psy.D."

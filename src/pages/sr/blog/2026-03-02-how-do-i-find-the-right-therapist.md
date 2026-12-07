@@ -8,7 +8,7 @@ author: "Dr. Jelena Djurovic"
 category: "Izbor terapeuta"
 image: "https://images.unsplash.com/photo-1573497491208-6b1acb260507?q=80&w=1000&auto=format&fit=crop"
 imageAlt: "Terapeut i klijent razgovaraju za stolom u privatnoj ordinaciji"
-description: "Saznajte kako da procenite licencu, iskustvo, pristup, stil komunikacije, jezik, osiguranje, lokaciju i terapijsko uklapanje u Schaumburgu ili online u Ilinoisu."
+description: "Kako da procenite licencu, iskustvo, pristup, jezik, osiguranje i terapijsko uklapanje, u Schaumburgu ili online u Ilinoisu."
 enPath: "/blog/2026-03-02-how-do-i-find-the-right-therapist/"
 citations:
   - name: "American Psychological Association: How to choose a psychologist"

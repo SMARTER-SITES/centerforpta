@@ -90,15 +90,15 @@ const mediaStructuredData = {
   <Navbar />
 
   <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#fcfbf9] overflow-hidden">
-    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#fdf3df] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
+  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#f8f5ef] overflow-hidden">
+    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#f3ede1] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
       <PageBreadcrumbs currentLabel="Useful Links" align="center" />
       <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Resources</p>
-      <h1 class="text-4xl md:text-6xl xl:text-[72px] font-extrabold text-[#1a1a1a] leading-tight tracking-tight mb-8">
+      <h1 class="font-display text-4xl md:text-6xl xl:text-[72px] font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] mb-8">
         Useful Links
       </h1>
-      <p class="text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
+      <p class="text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl mx-auto">
         Helpful articles, interviews, and recommended resources connected to our practice. We will continue adding more content over time.
       </p>
     </div>
@@ -109,36 +109,39 @@ const mediaStructuredData = {
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="grid grid-cols-1 gap-8">
         {featuredLinks.map((link) => (
-          <article class="overflow-hidden bg-[#fcfbf9] border border-gray-100 rounded-[2rem] shadow-sm hover:shadow-lg transition-shadow">
+          <article class="overflow-hidden bg-[#f8f5ef] border border-line rounded-[2rem] shadow-sm hover:shadow-lg transition-shadow">
             <div class="grid grid-cols-1 lg:grid-cols-[360px_1fr]">
               <div class="relative h-[280px] md:h-[360px] lg:h-full bg-[#e0eae5]">
                 <img
                   src={link.image}
                   alt={link.imageAlt}
                   class="w-full h-full object-cover"
+                  width="640"
+                  height="400"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div class="p-8 md:p-10">
                 <div class="flex flex-wrap items-center gap-3 mb-4">
-                  <span class="inline-flex items-center rounded-full bg-[#e0eae5] px-4 py-2 text-xs font-bold uppercase tracking-widest text-[#147b6a]">
+                  <span class="inline-flex items-center rounded-full bg-[#e0eae5] px-4 py-2 text-xs font-bold uppercase tracking-widest text-[#2f594f]">
                     {link.tag}
                   </span>
-                  <span class="text-sm font-semibold text-gray-500">{link.source}</span>
+                  <span class="text-sm font-semibold text-muted/80">{link.source}</span>
                   {link.date && <span class="text-sm text-gray-400">{link.date}</span>}
                   <span class="text-sm text-gray-400">{link.language}</span>
                 </div>
-                <h2 class="text-2xl md:text-3xl font-bold text-[#1a1a1a] leading-tight mb-4">
+                <h2 class="font-display text-2xl md:text-3xl font-normal text-[#1d2a26] leading-tight mb-4">
                   {link.title}
                 </h2>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed mb-8">
+                <p class="text-base md:text-lg text-ink/80 leading-relaxed mb-8">
                   {link.description}
                 </p>
                 <a
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
-                  class="inline-flex items-center justify-center gap-2 px-6 py-4 bg-[#2f594f] rounded-full text-base font-bold text-white hover:bg-[#1f3f37] hover:-translate-y-0.5 transition-all"
+                  class="inline-flex items-center justify-center gap-2 px-6 py-4 bg-[#2f594f] rounded-full text-base font-bold text-white hover:bg-[#1f3c35] hover:-translate-y-0.5 transition-all"
                 >
                   {link.actionLabel}
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -151,11 +154,11 @@ const mediaStructuredData = {
           </article>
         ))}
 
-        <div class="bg-[#d1f3f1] border border-[#b8d6c9] rounded-[2rem] p-8 md:p-10">
+        <div class="bg-[#edf3ef] border border-[#b8d6c9] rounded-[2rem] p-8 md:p-10">
           <div class="max-w-3xl">
-            <p class="text-sm font-bold uppercase tracking-widest text-[#147b6a] mb-4">More Content Coming Soon</p>
-            <h2 class="text-2xl md:text-4xl font-bold text-[#1a1a1a] mb-4">We are continuing to grow this page.</h2>
-            <p class="text-base md:text-lg text-[#0d5c4e] leading-relaxed">
+            <p class="text-sm font-bold uppercase tracking-widest text-[#2f594f] mb-4">More Content Coming Soon</p>
+            <h2 class="font-display text-2xl md:text-4xl font-normal text-[#1d2a26] mb-4">We are continuing to grow this page.</h2>
+            <p class="text-base md:text-lg text-[#1f3c35] leading-relaxed">
               We will keep adding helpful patient resources, recommended organizations, and media coverage that may be valuable to our community.
             </p>
           </div>

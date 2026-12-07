@@ -110,7 +110,7 @@ Ovi nalazi podržavaju samosaosećanje kao koristan klinički alat, a ne kao uni
 - Nije snižavanje standarda. Odgovor koji pruža podršku i dalje može biti direktan, disciplinovan i konkretan.
 - Nije prisilna pozitivnost. Ponekad je najsaosećajnija rečenica jednostavno: "Ovo boli i važno je."
 
-![Urednička fotografija prazne sveske, zelene olovke, čaja i udobne stolice pripremljenih za miran trenutak razmišljanja](/images/blog/self-compassion-journal-practice.webp)
+<img src="/images/blog/self-compassion-journal-practice.webp" alt="Urednička fotografija prazne sveske, zelene olovke, čaja i udobne stolice pripremljenih za miran trenutak razmišljanja" width="1440" height="960" loading="lazy" decoding="async" />
 
 ## Zašto samosaosećanje može biti posebno teško ženama
 

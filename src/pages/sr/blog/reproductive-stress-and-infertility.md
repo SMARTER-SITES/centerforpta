@@ -131,7 +131,7 @@ Koristan prvi korak može biti zamena pretpostavki direktnim pitanjem: „Da li 
 
 Kada stres povezan sa plodnošću stalno vodi ka sukobu, povlačenju ili emocionalnoj udaljenosti, [partnerska terapija](/sr/couples-therapy/) može pružiti strukturisan prostor za komunikaciju i zajedničko donošenje odluka.
 
-![Dve odrasle osobe sede uz praznu svesku i čaj, sa prostorom za razmišljanje i zajedničke odluke](/images/blog/reproductive-stress-shared-decisions.jpg)
+<img src="/images/blog/reproductive-stress-shared-decisions.jpg" alt="Dve odrasle osobe sede uz praznu svesku i čaj, sa prostorom za razmišljanje i zajedničke odluke" width="1672" height="941" loading="lazy" decoding="async" />
 
 ## Kako se nositi sa stresom zbog infertiliteta bez samookrivljavanja
 

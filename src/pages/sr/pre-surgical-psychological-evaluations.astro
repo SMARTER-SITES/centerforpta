@@ -96,22 +96,22 @@ const serviceStructuredData = getServiceStructuredData({
   <Navbar />
 
   <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#fcfbf9] overflow-hidden">
-    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#fdf3df] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
+  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#f8f5ef] overflow-hidden">
+    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#f3ede1] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
       <PageBreadcrumbs currentLabel="Predoperativne psihološke evaluacije u Schaumburgu, IL" homeLabel="Početna" homePath="/sr/" ariaLabel="Putanja stranice" align="center" />
       <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Naše usluge</p>
-      <h1 class="text-4xl md:text-5xl xl:text-[64px] font-extrabold text-[#1a1a1a] leading-tight tracking-tight mb-8">
+      <h1 class="font-display text-4xl md:text-5xl xl:text-[64px] font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] mb-8">
         Predoperativne psihološke evaluacije u Schaumburgu, IL
       </h1>
-      <p class="text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
+      <p class="text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl mx-auto">
         Pružamo predoperativne psihološke evaluacije u Schaumburgu, Illinois, za barijatrijsku hirurgiju i druge medicinske procedure koje zahtevaju psihološko odobrenje.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-5">
         <a href="/sr/contact/" class="inline-flex items-center justify-center rounded-full bg-[#2f594f] px-8 py-4 font-semibold text-white hover:bg-[#23443c] transition-colors">Pošaljite upit za barijatrijsku evaluaciju</a>
         <a href="/sr/bariatric-surgery-counseling/" class="font-semibold text-[#2f594f] underline underline-offset-4">Tražite kontinuirano barijatrijsko savetovanje?</a>
       </div>
-      <p class="mt-6 text-base leading-relaxed text-gray-700">
+      <p class="mt-6 text-base leading-relaxed text-ink/80">
         Evaluacije uživo: 1320 Tower Rd, Suite 156, Schaumburg, IL 60173.
         <a href={mapUrl} class="font-semibold text-[#2f594f] underline underline-offset-4">Lokacija ordinacije i uputstva za dolazak</a>
       </p>
@@ -123,20 +123,20 @@ const serviceStructuredData = getServiceStructuredData({
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="flex flex-col md:flex-row gap-12 items-center">
         <div class="md:w-1/2">
-          <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Zašto je evaluacija potrebna?</h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Zašto je evaluacija potrebna?</h2>
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Predoperativne psihološke evaluacije pomažu da se procene emocionalna spremnost, ponašajne snage i potencijalne oblasti rizika pre medicinske procedure. Cilj je jasan, podržavajući i efikasan proces koji vam pomaže da nastavite sa više sigurnosti.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Dr Jelena Djurovic sprovodi detaljne kliničke intervjue, pregleda relevantnu istoriju i priprema jasnu dokumentaciju za hirurge, medicinske programe i barijatrijske timove. Evaluacije su dostupne na srpskom i engleskom jeziku.
           </p>
-          <div class="bg-[#d1f3f1] inline-block px-6 py-3 rounded-full text-[#0d5c4e] font-bold">
+          <div class="bg-[#edf3ef] inline-block px-6 py-3 rounded-full text-[#1f3c35] font-bold">
             Dostupno na srpskom i engleskom jeziku
           </div>
         </div>
         <div class="md:w-1/2">
-          <div class="bg-[#fcfbf9] p-8 md:p-10 rounded-[2rem] border border-gray-100 relative">
-            <h2 class="text-2xl font-bold text-[#1a1a1a] mb-8">Šta možete očekivati</h2>
+          <div class="bg-[#f8f5ef] p-8 md:p-10 rounded-[2rem] border border-line relative">
+            <h2 class="font-display text-2xl font-normal text-[#1d2a26] mb-8">Šta možete očekivati</h2>
             <p class="mb-6"><a href="/sr/blog/psiholoska-procena-pre-barijatrijske-operacije/" class="text-[#2f594f] underline underline-offset-4 font-semibold">Kako da se pripremite za psihološku procenu pre barijatrijske operacije</a></p>
             <div class="space-y-8">
               {timeline.map((item, index) => (
@@ -145,8 +145,8 @@ const serviceStructuredData = getServiceStructuredData({
                     {index + 1}
                   </div>
                   <div>
-                    <h3 class="text-xl font-bold text-[#1a1a1a] mb-2">{item.step.split('. ')[1]}</h3>
-                    <p class="text-gray-600">{item.desc}</p>
+                    <h3 class="text-xl font-bold text-[#1d2a26] mb-2">{item.step.split('. ')[1]}</h3>
+                    <p class="text-muted">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -157,55 +157,55 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-10 lg:gap-16 items-start">
         <div>
           <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Podrška za medicinsko odobrenje</p>
-          <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Evaluacija i izveštaj o spremnosti za operaciju</h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Evaluacija i izveštaj o spremnosti za operaciju</h2>
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Predoperativna psihološka evaluacija razlikuje se od opšte terapije. To je fokusirana procena koja pomaže medicinskom timu da razume spremnost, snage, faktore rizika, potrebe za podrškom i preporuke koje mogu pomoći klijentu da bezbedno nastavi dalje.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed">
+          <p class="text-lg text-ink/80 leading-relaxed">
             Ove evaluacije se često traže pre barijatrijske operacije, a mogu biti potrebne i za druge medicinske procedure gde su emocionalna spremnost i ponašajno zdravlje deo procesa odobrenja.
           </p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Barijatrijska spremnost</h3>
-            <p class="text-gray-700 leading-relaxed">Procena emocionalne spremnosti, obrazaca vezanih za ishranu, sistema podrške i kapaciteta za nošenje pre barijatrijske operacije.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Barijatrijska spremnost</h3>
+            <p class="text-ink/80 leading-relaxed">Procena emocionalne spremnosti, obrazaca vezanih za ishranu, sistema podrške i kapaciteta za nošenje pre barijatrijske operacije.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Dokumentacija za medicinski tim</h3>
-            <p class="text-gray-700 leading-relaxed">Jasna pisana dokumentacija može biti pripremljena za hirurge, barijatrijske programe i druge medicinske timove.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Dokumentacija za medicinski tim</h3>
+            <p class="text-ink/80 leading-relaxed">Jasna pisana dokumentacija može biti pripremljena za hirurge, barijatrijske programe i druge medicinske timove.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Evaluacija naspram savetovanja</h3>
-            <p class="text-gray-700 leading-relaxed">Evaluacija pruža procenu i izveštaj; kontinuirano savetovanje može podržati prilagođavanje pre ili posle operacije.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Evaluacija naspram savetovanja</h3>
+            <p class="text-ink/80 leading-relaxed">Evaluacija pruža procenu i izveštaj; kontinuirano savetovanje može podržati prilagođavanje pre ili posle operacije.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Dostupnost jezika</h3>
-            <p class="text-gray-700 leading-relaxed">Evaluacije su dostupne na srpskom i engleskom jeziku. Kontaktirajte ordinaciju radi dogovora o potrebama na španskom.</p>
+          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Dostupnost jezika</h3>
+            <p class="text-ink/80 leading-relaxed">Evaluacije su dostupne na srpskom i engleskom jeziku. Kontaktirajte ordinaciju radi dogovora o potrebama na španskom.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl md:text-5xl font-bold text-[#1a1a1a] mb-6">Korisni sledeći koraci</h2>
-        <p class="text-lg text-gray-700">
+        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Korisni sledeći koraci</h2>
+        <p class="text-lg text-ink/80">
           Ako se pripremate za operaciju, ove stranice mogu vam pomoći da razumete proces evaluacije, cenu i kako da brzo zakažete termin.
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-white p-8 rounded-3xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">{link.title}</h3>
-            <p class="text-gray-600 leading-relaxed">{link.desc}</p>
+          <a href={link.href} class="bg-white p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+            <p class="text-muted leading-relaxed">{link.desc}</p>
           </a>
         ))}
       </div>
@@ -229,8 +229,8 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
     <div class="absolute bottom-[-20%] left-[20%] w-[30%] h-[30%] bg-[#f4e8e1] rounded-full opacity-20 blur-3xl"></div>
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Zakažite predoperativnu evaluaciju</h2>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Zakažite predoperativnu evaluaciju</h2>
+      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
         Kontakt
       </a>
     </div>
