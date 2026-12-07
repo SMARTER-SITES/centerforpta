@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import PageBreadcrumbs from '../components/PageBreadcrumbs.astro';
+import ServiceHero from '../components/ServiceHero.astro';
+import ServiceCta from '../components/ServiceCta.astro';
+import heroImg from '../assets/Immigration evaluations.png';
 import Footer from '../components/Footer.astro';
 import FaqSection from '../components/FaqSection.astro';
 import LocalServiceArea from '../components/LocalServiceArea.astro';
@@ -86,27 +89,16 @@ const serviceStructuredData = getServiceStructuredData({
 >
   <Navbar />
 
-  <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#f8f5ef] overflow-hidden">
-    <div class="absolute bottom-[-20%] left-[20%] w-[30%] h-[30%] bg-[#f4e8e1] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <PageBreadcrumbs currentLabel="Immigration Psychological Evaluations in Schaumburg, IL" align="center" />
-      <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Our Services</p>
-      <h1 class="font-display text-4xl md:text-5xl xl:text-[64px] font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] mb-8">
-        Immigration Psychological Evaluations in Schaumburg, IL
-      </h1>
-      <p class="text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl mx-auto">
-        Clinically thorough immigration evaluations for asylum, hardship waivers, VAWA, U visas, T visas, and cancellation of removal cases across Illinois.
-      </p>
-    </div>
-  </section>
+  <ServiceHero lang="en" eyebrow="Our Services" title="Immigration Psychological Evaluations in Schaumburg, IL" description="Clinically thorough immigration evaluations for asylum, hardship waivers, VAWA, U visas, T visas, and cancellation of removal cases across Illinois." image={heroImg} imageAlt="Immigration psychological evaluations at Center for PTA">
+    <PageBreadcrumbs currentLabel="Immigration Psychological Evaluations in Schaumburg, IL" slot="breadcrumbs" />
+  </ServiceHero>
 
   <!-- Explanation Section -->
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
         <div class="lg:w-1/2">
-          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Clinically Thorough Evaluations That Support Immigration Cases</h2>
+          <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Clinically Thorough Evaluations That Support Immigration Cases</h2>
           <p class="text-lg text-ink/80 leading-relaxed mb-6">
             A well-prepared immigration psychological evaluation can be an important part of a strong legal case. We provide detailed, clinically grounded evaluations that clearly and professionally document trauma, hardship circumstances, and mental health impact.
           </p>
@@ -124,7 +116,7 @@ const serviceStructuredData = getServiceStructuredData({
           <h3 class="font-display text-2xl font-normal text-[#1d2a26] mb-6">Types of Immigration Cases We Support</h3>
           {cases.map(type => (
             <div class="bg-[#f8f5ef] border border-line p-6 rounded-2xl hover:shadow-md transition-shadow">
-              <h4 class="text-xl font-bold text-[#2f594f] mb-2">{type.title}</h4>
+              <h4 class="font-display text-[22px] font-normal leading-tight text-forest mb-2">{type.title}</h4>
               <p class="text-muted leading-relaxed">{type.desc}</p>
             </div>
           ))}
@@ -133,12 +125,12 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
+  <section class="py-16 xl:py-24 bg-mist relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-10 lg:gap-16 items-start">
         <div>
           <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">For Attorneys and Clients</p>
-          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Clinical Documentation for Immigration Matters</h2>
+          <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Clinical Documentation for Immigration Matters</h2>
           <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Immigration psychological evaluations should be clinically grounded, clear, and focused on the legal question. The goal is not generic therapy language, but a careful evaluation that documents symptoms, trauma history, hardship circumstances, functioning, and relevant clinical findings.
           </p>
@@ -148,20 +140,20 @@ const serviceStructuredData = getServiceStructuredData({
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Attorney coordination</h3>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Attorney coordination</h3>
             <p class="text-ink/80 leading-relaxed">Referral questions, deadlines, documentation, and case-specific concerns can be reviewed when the client authorizes communication.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Detailed report</h3>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Detailed report</h3>
             <p class="text-ink/80 leading-relaxed">Reports are prepared to clearly document clinical findings for the immigration process and attorney review.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Language availability</h3>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Language availability</h3>
             <p class="text-ink/80 leading-relaxed">Evaluations are available in Serbian and English. Contact the practice to discuss Spanish-language needs.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-line p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">Available in Illinois</h3>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Available in Illinois</h3>
             <p class="text-ink/80 leading-relaxed">Come in person in Schaumburg or ask whether an online format is appropriate for an evaluation in Illinois.</p>
           </div>
         </div>
@@ -169,10 +161,10 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
+  <section class="py-16 xl:py-24 bg-mist relative">
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="bg-white border border-line rounded-[2rem] p-8 md:p-10 shadow-sm">
-        <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">Our Immigration Evaluation Process</h2>
+        <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Our Immigration Evaluation Process</h2>
         <p class="text-lg text-ink/80 leading-relaxed">
           An immigration psychological assessment typically includes an initial consultation, a detailed clinical interview, psychological testing when clinically indicated, and a written report prepared for immigration proceedings. We coordinate carefully with clients and, when appropriate, their attorneys to make sure the evaluation addresses the needs of the case.
         </p>
@@ -199,31 +191,24 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Related Resources</h2>
+        <h2 class="home-display font-display text-[34px] md:text-[46px] xl:text-[52px] leading-[1.08] font-[380] text-ink tracking-[-0.02em] mb-6">Related Resources</h2>
         <p class="text-lg text-ink/80">
           These pages can help you prepare for the evaluation process and contact the office quickly.
         </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="home-scroller flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-5 -mx-5 px-5 pb-4 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:mx-0 md:px-0 md:pb-0">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+          <a href={link.href} class="group shrink-0 w-[80%] snap-start md:w-auto flex flex-col bg-white p-7 md:p-8 rounded-[28px] border border-line hover:shadow-[0_30px_60px_-30px_rgba(31,60,53,0.35)] hover:-translate-y-1.5 transition-all duration-500 home-ease">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">{link.title}</h3>
             <p class="text-muted leading-relaxed">{link.desc}</p>
+            <span class="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-semibold text-forest">Learn more <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- CTA section -->
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Ask About an Immigration Psychological Evaluation</h2>
-      <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Contact Us
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="en" title="Ask About an Immigration Psychological Evaluation" buttonLabel="Contact Us" href="/contact/" />
 
   <Footer />
 </Layout>

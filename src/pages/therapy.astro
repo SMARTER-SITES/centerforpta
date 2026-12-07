@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import PageBreadcrumbs from '../components/PageBreadcrumbs.astro';
+import ServiceHero from '../components/ServiceHero.astro';
+import ServiceCta from '../components/ServiceCta.astro';
+import heroImg from '../assets/therapy.png';
 import Footer from '../components/Footer.astro';
 import FaqSection from '../components/FaqSection.astro';
 import LocalServiceArea from '../components/LocalServiceArea.astro';
@@ -144,27 +147,16 @@ const serviceStructuredData = getServiceStructuredData({
 >
   <Navbar />
 
-  <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#f8f5ef] overflow-hidden">
-    <div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-[#e0eae5] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <PageBreadcrumbs currentLabel="Therapy in Schaumburg, IL" align="center" />
-      <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Our Services</p>
-      <h1 class="font-display text-4xl md:text-5xl xl:text-[64px] font-normal text-[#1d2a26] leading-tight tracking-[-0.02em] mb-8">
-        Therapy in Schaumburg, IL
-      </h1>
-      <p class="text-lg md:text-2xl text-ink/80 leading-relaxed max-w-3xl mx-auto">
-        Individual, couples, family, and telehealth therapy for anxiety, depression, trauma, ADHD, relationship issues, grief, and life transitions.
-      </p>
-    </div>
-  </section>
+  <ServiceHero lang="en" eyebrow="Our Services" title="Therapy in Schaumburg, IL" description="Individual, couples, family, and telehealth therapy for anxiety, depression, trauma, ADHD, relationship issues, grief, and life transitions." image={heroImg} imageAlt="Therapy at Center for PTA in Schaumburg, IL">
+    <PageBreadcrumbs currentLabel="Therapy in Schaumburg, IL" slot="breadcrumbs" />
+  </ServiceHero>
 
   <!-- Approach Section -->
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="flex flex-col md:flex-row gap-12 items-center">
         <div class="md:w-1/2">
-          <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] mb-6">A Personalized Approach to Therapy</h2>
+          <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">A Personalized Approach to Therapy</h2>
           <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Starting therapy can feel overwhelming, but you do not have to navigate difficult emotions or life changes alone. We offer a supportive, non-judgmental space where you can better understand what you are experiencing and build meaningful change over time.
           </p>
@@ -173,20 +165,20 @@ const serviceStructuredData = getServiceStructuredData({
           </p>
         </div>
         <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div class="bg-[#f8f5ef] p-6 rounded-2xl border border-line">
-            <h3 class="font-bold text-[#2f594f] text-xl mb-3">Individual Therapy</h3>
+          <div class="bg-white p-6 rounded-[22px] border border-line shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display font-normal text-forest text-[21px] leading-tight mb-2">Individual Therapy</h3>
             <p class="text-muted">One-on-one sessions focused on your personal growth, healing, and specific psychological needs.</p>
           </div>
-          <div class="bg-[#f8f5ef] p-6 rounded-2xl border border-line">
-            <h3 class="font-bold text-[#2f594f] text-xl mb-3">Couples Therapy</h3>
+          <div class="bg-white p-6 rounded-[22px] border border-line shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display font-normal text-forest text-[21px] leading-tight mb-2">Couples Therapy</h3>
             <p class="text-muted">Learn effective communication skills and problem-solving strategies to strengthen your relationship.</p>
           </div>
-          <div class="bg-[#f8f5ef] p-6 rounded-2xl border border-line">
-            <h3 class="font-bold text-[#2f594f] text-xl mb-3">Family Therapy</h3>
+          <div class="bg-white p-6 rounded-[22px] border border-line shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display font-normal text-forest text-[21px] leading-tight mb-2">Family Therapy</h3>
             <p class="text-muted">Resolve conflicts and improve the family dynamic through guided, constructive dialogue.</p>
           </div>
-          <div class="bg-[#f8f5ef] p-6 rounded-2xl border border-line">
-            <h3 class="font-bold text-[#2f594f] text-xl mb-3">Telehealth</h3>
+          <div class="bg-white p-6 rounded-[22px] border border-line shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display font-normal text-forest text-[21px] leading-tight mb-2">Telehealth</h3>
             <p class="text-muted">Secure virtual therapy may be available when every participating client is physically located in Illinois during the session.</p>
           </div>
         </div>
@@ -195,17 +187,18 @@ const serviceStructuredData = getServiceStructuredData({
   </section>
 
   <!-- What We Treat Section -->
-  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
+  <section class="py-16 xl:py-24 bg-mist relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">What We Treat</h2>
+        <h2 class="home-display font-display text-[34px] md:text-[46px] xl:text-[52px] leading-[1.08] font-[380] text-ink tracking-[-0.02em] mb-6">What We Treat</h2>
         <p class="text-lg text-ink/80">We offer specialized treatment for a wide range of emotional, behavioral, and psychological concerns.</p>
       </div>
       
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-8">
-        {concerns.map(concern => (
-          <div class="bg-white p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{concern.title}</h3>
+      <div class="home-scroller flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-5 -mx-5 px-5 pb-4 [&>*]:shrink-0 [&>*]:w-[80%] [&>*]:snap-start md:[&>*]:w-auto md:grid md:overflow-visible md:mx-0 md:px-0 md:pb-0 md:grid-cols-2 lg:grid-cols-4 md:gap-6 xl:gap-8">
+        {concerns.map((concern, index) => (
+          <div class="bg-white p-7 md:p-8 rounded-[28px] border border-line hover:shadow-[0_30px_60px_-30px_rgba(31,60,53,0.35)] hover:-translate-y-1.5 transition-all duration-500 home-ease">
+            <span class="block mb-4 text-[12px] font-semibold tracking-[0.2em] text-sage">{String(index + 1).padStart(2, '0')}</span>
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">{concern.title}</h3>
             <p class="text-[15px] text-muted leading-relaxed">{concern.desc}</p>
           </div>
         ))}
@@ -216,16 +209,17 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Specialized Therapy Topics</h2>
+        <h2 class="home-display font-display text-[34px] md:text-[46px] xl:text-[52px] leading-[1.08] font-[380] text-ink tracking-[-0.02em] mb-6">Specialized Therapy Topics</h2>
         <p class="text-lg text-ink/80">
           If you are looking for support around a more specific concern, these pages can help you find the best fit more quickly.
         </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="home-scroller flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-5 -mx-5 px-5 pb-4 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-6 md:overflow-visible md:mx-0 md:px-0 md:pb-0">
         {specialtyLinks.map((link) => (
-          <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+          <a href={link.href} class="group shrink-0 w-[80%] snap-start md:w-auto flex flex-col bg-white p-7 md:p-8 rounded-[28px] border border-line hover:shadow-[0_30px_60px_-30px_rgba(31,60,53,0.35)] hover:-translate-y-1.5 transition-all duration-500 home-ease">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">{link.title}</h3>
             <p class="text-muted leading-relaxed">{link.desc}</p>
+            <span class="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-semibold text-forest">Learn more <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
           </a>
         ))}
       </div>
@@ -235,16 +229,17 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Planning Your Next Step</h2>
+        <h2 class="home-display font-display text-[34px] md:text-[46px] xl:text-[52px] leading-[1.08] font-[380] text-ink tracking-[-0.02em] mb-6">Planning Your Next Step</h2>
         <p class="text-lg text-ink/80">
           These practical pages and clinical guides can help you understand fit, cost, scheduling, and what to expect from therapy.
         </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="home-scroller flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-5 -mx-5 px-5 pb-4 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:mx-0 md:px-0 md:pb-0">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+          <a href={link.href} class="group shrink-0 w-[80%] snap-start md:w-auto flex flex-col bg-white p-7 md:p-8 rounded-[28px] border border-line hover:shadow-[0_30px_60px_-30px_rgba(31,60,53,0.35)] hover:-translate-y-1.5 transition-all duration-500 home-ease">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">{link.title}</h3>
             <p class="text-muted leading-relaxed">{link.desc}</p>
+            <span class="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-semibold text-forest">Learn more <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
           </a>
         ))}
       </div>
@@ -266,16 +261,7 @@ const serviceStructuredData = getServiceStructuredData({
   <AuthorBioBox />
   <PageAddressCard />
 
-  <!-- CTA section -->
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-96 h-96 bg-[#3a6e62] rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Begin your healing journey</h2>
-      <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Contact Us
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="en" title="Begin your healing journey" buttonLabel="Contact Us" href="/contact/" />
 
   <Footer />
 </Layout>
