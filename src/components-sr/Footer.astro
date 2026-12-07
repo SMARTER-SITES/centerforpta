@@ -105,15 +105,15 @@ const inputClass = 'w-full bg-white border border-line h-12 rounded-2xl px-4 tex
         <!-- Services + topics -->
         <nav aria-label="Usluge u futeru">
           <h3 class="font-display text-[20px] font-normal text-linen">Usluge</h3>
-          <ul class="mt-4 flex flex-col gap-2.5">
+          <ul class="mt-4 flex flex-wrap gap-2 sm:flex-col sm:flex-nowrap sm:gap-2.5">
             {servicesLinks.map((link) => (
-              <li><a href={link.href} class="text-[15px] text-sage-soft hover:text-linen hover:translate-x-0.5 inline-block transition-all">{link.text}</a></li>
+              <li><a href={link.href} class="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-4 py-2.5 text-[14px] leading-none text-linen/90 active:bg-white/15 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:text-[15px] sm:leading-normal sm:text-sage-soft sm:hover:text-linen sm:hover:translate-x-0.5 transition-all">{link.text}</a></li>
             ))}
           </ul>
           <h3 class="mt-8 font-display text-[20px] font-normal text-linen">Teme u terapiji</h3>
-          <ul class="mt-4 flex flex-col gap-2.5">
+          <ul class="mt-4 flex flex-wrap gap-2 sm:flex-col sm:flex-nowrap sm:gap-2.5">
             {topicLinks.map((link) => (
-              <li><a href={link.href} class="text-[15px] text-sage-soft hover:text-linen hover:translate-x-0.5 inline-block transition-all">{link.text}</a></li>
+              <li><a href={link.href} class="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-4 py-2.5 text-[14px] leading-none text-linen/90 active:bg-white/15 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:text-[15px] sm:leading-normal sm:text-sage-soft sm:hover:text-linen sm:hover:translate-x-0.5 transition-all">{link.text}</a></li>
             ))}
           </ul>
         </nav>
@@ -134,14 +134,16 @@ const inputClass = 'w-full bg-white border border-line h-12 rounded-2xl px-4 tex
             Dostupni su pristupačan parking i toalet.<br />
             Zakazivanje se preporučuje.
           </p>
-          <div class="mt-5 flex flex-col gap-2.5">
-            <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-2 text-[14px] font-semibold text-sand hover:text-linen transition-colors">
+          <div class="mt-6 sm:mt-5 flex flex-col gap-2.5">
+            <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="group flex items-center gap-3 rounded-2xl bg-sand px-4 py-3.5 text-[14.5px] font-semibold text-forest-deep active:scale-[0.98] sm:inline-flex sm:gap-2 sm:rounded-none sm:bg-transparent sm:p-0 sm:text-[14px] sm:text-sand sm:hover:text-linen transition-all">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
               Otvorite u Google Maps
+              <svg class="ml-auto w-4 h-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
-            <a href="/sr/schaumburg-office/" class="inline-flex items-center gap-2 text-[14px] font-semibold text-sand hover:text-linen transition-colors">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            <a href="/sr/schaumburg-office/" class="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-3.5 text-[14.5px] font-semibold text-linen active:scale-[0.98] sm:inline-flex sm:gap-2 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:text-[14px] sm:text-sand sm:hover:text-linen transition-all">
+              <svg class="w-4 h-4 text-sand sm:text-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg>
               Detalji o ordinaciji i FAQ o lokaciji
+              <svg class="ml-auto w-4 h-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
           </div>
         </div>
