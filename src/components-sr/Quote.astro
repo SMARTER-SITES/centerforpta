@@ -1,22 +1,29 @@
 ---
-// Quote.astro
+// Quote section: the words light up one by one while scrolling (GSAP, src/scripts/quote-scroll.js).
+const quote = "“Terapija je partnerstvo. To je intiman, brižan i smislen odnos koji ima potencijal da promeni mnogo toga. Duboko sam počastvovana vašim poverenjem, time što delite svoje misli, osećanja, pa čak i tajne, i što mi dozvoljavate da uđem u vaš svet kako bih vam pomogla da se oporavite.”";
+const words = quote.split(' ');
 ---
-<section class="relative bg-forest-deep py-20 xl:py-28 overflow-hidden">
-  <svg class="pointer-events-none absolute -right-10 -top-12 w-[240px] text-sage-soft opacity-[0.12] rotate-[160deg]" viewBox="0 0 200 200" aria-hidden="true">
+<section class="relative bg-forest-deep py-20 xl:py-32 overflow-hidden" data-quote>
+  <svg class="quote-leaf pointer-events-none absolute -right-10 -top-12 w-[240px] text-sage-soft opacity-[0.12] rotate-[160deg]" viewBox="0 0 200 200" aria-hidden="true">
     <path d="M30 170 C 60 90, 120 40, 180 30 C 170 100, 120 150, 30 170 Z M30 170 C 80 130, 120 90, 160 50" fill="none" stroke="currentColor" stroke-width="1.4" />
   </svg>
 
-  <div class="home-reveal relative max-w-[960px] mx-auto px-5 md:px-10 text-center">
-    <svg class="mx-auto mb-8 w-10 h-10 text-sage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+  <div class="relative max-w-[960px] mx-auto px-5 md:px-10 text-center">
+    <svg class="quote-icon mx-auto mb-8 w-10 h-10 text-sage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
       <path d="M12 21c0-6 3-10 8-12-5 0-8 3-8 3s-3-3-8-3c5 2 8 6 8 12z" /><path d="M12 12V3" />
     </svg>
-    <p class="font-display italic font-light text-linen text-[22px] md:text-[28px] xl:text-[34px] leading-[1.5]">
-      “Terapija je partnerstvo. To je intiman, brižan i smislen odnos koji ima potencijal da promeni mnogo toga. Duboko sam počastvovana vašim poverenjem, time što delite svoje misli, osećanja, pa čak i tajne, i što mi dozvoljavate da uđem u vaš svet kako bih vam pomogla da se oporavite.”
+    <p class="quote-text font-display italic font-light text-linen text-[22px] md:text-[28px] xl:text-[34px] leading-[1.5]">
+      <span class="sr-only">{quote}</span>
+      <span aria-hidden="true">{words.map((word) => <><span class="quote-word inline-block">{word}</span>{' '}</>)}</span>
     </p>
-    <div class="mt-10 flex items-center justify-center gap-4">
-      <span class="w-10 h-px bg-sage/60"></span>
-      <p class="text-[13px] md:text-sm font-semibold text-sage-soft uppercase tracking-[0.22em]">Dr. Jelena Djurovic</p>
-      <span class="w-10 h-px bg-sage/60"></span>
+    <div class="quote-author mt-10 flex items-center justify-center gap-4">
+      <span class="quote-line w-10 h-px bg-sage/60 origin-right"></span>
+      <p class="quote-name text-[13px] md:text-sm font-semibold text-sage-soft uppercase tracking-[0.22em]">Dr. Jelena Djurovic</p>
+      <span class="quote-line w-10 h-px bg-sage/60 origin-left"></span>
     </div>
   </div>
 </section>
+
+<script>
+  import '../scripts/quote-scroll.js';
+</script>
