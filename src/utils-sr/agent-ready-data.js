@@ -72,10 +72,10 @@ export const practiceProfile = {
         closes: '20:00'
       }
     ],
-    closedDays: ['Saturday', 'Sunday']
+    appointmentOnlyDays: ['Saturday', 'Sunday']
   },
   languages: ['engleski', 'srpski'],
-  languageNote: 'Dr Djurovic govori konverzacijski španski. Kontaktirajte ordinaciju radi dogovora o jezičkim potrebama.',
+  languageNote: 'Psihološko testiranje je dostupno i na španskom. Dr Djurovic govori konverzacijski španski. Kontaktirajte ordinaciju radi dogovora o jezičkim potrebama.',
   serviceFormats: [
     'Seanse uživo u Schaumburgu, Illinois',
     'Online seanse kada se svi klijenti fizički nalaze u Ilinoisu u trenutku seanse'
@@ -363,7 +363,7 @@ ${practiceProfile.description}
 - Nezavisna medijska gostovanja: ${mediaAppearances}
 - Lokacija: ${practiceProfile.location.addressLine1}, ${practiceProfile.location.city}, ${practiceProfile.location.region} ${practiceProfile.location.postalCode}
 - Google Maps: [Center for PTA u Schaumburgu](${practiceProfile.location.mapUrl})
-- Radno vreme: ponedeljak-petak, 9:00-20:00 (${practiceProfile.location.timeZone}); subotom i nedeljom zatvoreno
+- Radno vreme: ponedeljak-petak, 9:00-20:00 (${practiceProfile.location.timeZone}); subotom i nedeljom po dogovoru
 - Jezici: ${practiceProfile.languages.join(', ')}
 - Formati: ${practiceProfile.serviceFormats.join('; ')}
 - Trenutna dostupnost: ${practiceProfile.availability.note}

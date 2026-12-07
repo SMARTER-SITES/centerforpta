@@ -69,7 +69,7 @@ export const englishLocalFaqItems = [
   {
     question: 'What are the Schaumburg office hours?',
     answer:
-      'The Schaumburg office is open Monday through Friday from 9:00 AM to 8:00 PM and is closed Saturday and Sunday. Appointment availability may vary, so contact Center for PTA before visiting.'
+      'The Schaumburg office is open Monday through Friday from 9:00 AM to 8:00 PM and sees clients on Saturday and Sunday by appointment. Appointment availability may vary, so contact Center for PTA before visiting.'
   },
   {
     question: 'What practical access details should I know before visiting the Schaumburg office?',
@@ -127,7 +127,7 @@ export const serbianLocalFaqItems = [
   {
     question: 'Koje je radno vreme ordinacije u Schaumburgu?',
     answer:
-      'Ordinacija u Schaumburgu radi od ponedeljka do petka od 9:00 do 20:00, a subotom i nedeljom je zatvorena. Dostupnost termina može da se razlikuje, zato kontaktirajte Center for PTA pre dolaska.'
+      'Ordinacija u Schaumburgu radi od ponedeljka do petka od 9:00 do 20:00, a subotom i nedeljom prima klijente po dogovoru. Dostupnost termina može da se razlikuje, zato kontaktirajte Center for PTA pre dolaska.'
   },
   {
     question: 'Koje praktične informacije o pristupu treba da znam pre dolaska u ordinaciju u Schaumburgu?',
