@@ -1,18 +1,12 @@
 ---
-import { Image } from 'astro:assets';
-import logoImg from '../assets/logo.png';
+import SiteNav from '../components/SiteNav.astro';
+import type { NavItem, NavCopy } from '../components/SiteNav.astro';
 
 interface Props {
   alternatePath?: string | false;
 }
 
-type NavLink = {
-  name: string;
-  href?: string;
-  kind?: 'link' | 'label';
-};
-
-const navItems = [
+const navItems: NavItem[] = [
   { name: 'Home', href: '/' },
   { name: 'Dr. Jelena', href: '/dr-jelena-djurovic/' },
   { 
@@ -33,7 +27,7 @@ const navItems = [
       { name: 'Divorce Counseling', href: '/divorce-counseling/' },
       { name: 'Prenatal Therapy', href: '/prenatal-therapy/' },
       { name: 'Postpartum Therapy', href: '/postpartum-therapy/' }
-    ] as NavLink[]
+    ]
   },
   {
     name: 'Resources',
@@ -52,204 +46,23 @@ const navItems = [
 const { alternatePath } = Astro.props;
 const srPath = alternatePath || (Astro.url.pathname === '/' ? '/sr/' : `/sr${Astro.url.pathname}`);
 const srSwitchHref = alternatePath === false ? null : `${srPath}?lang=sr`;
+
+const copy: NavCopy = {
+  logoAlt: 'Center for PTA Logo',
+  request: 'Request',
+  requestLong: 'Request a Consultation',
+  callLabel: 'Call (847) 230-0045',
+  openMenu: 'Open menu',
+  closeMenu: 'Close menu',
+  menuEyebrow: 'Center for PTA · Schaumburg, IL',
+  switchShort: 'SR',
+  switchLong: 'Srpski',
+  switchLabel: 'Switch to Serbian',
+  helpTitle: 'Not sure where to start?',
+  helpText: 'Reach out to the office and ask which service fits your situation.',
+  helpLink: 'Ask the office',
+  officeLine: '1320 Tower Rd, Suite 156, Schaumburg, IL 60173 · Illinois telehealth'
+};
 ---
 
-<header class="fixed top-0 left-0 right-0 z-50 px-4 md:px-8 py-4 transition-all duration-300" id="navbar">
-  <div class="max-w-[1680px] mx-auto relative">
-    <nav class="flex items-center justify-between gap-4 w-full px-4 xl:px-5 py-3 bg-white border border-line shadow-[0_8px_30px_rgba(0,0,0,0.06)] rounded-2xl md:rounded-full relative z-20">
-      
-      <!-- Brand -->
-      <a href="/" class="flex flex-col shrink-0">
-        <Image 
-          src={logoImg} 
-          alt="Center for PTA Logo"
-          class="h-10 sm:h-11 2xl:h-12 w-auto max-w-[128px] sm:max-w-none object-contain"
-          loading="eager" 
-          fetchpriority="high" 
-          format="webp"
-          quality={80}
-          widths={[240, 480]} 
-          sizes="(max-width: 768px) 240px, 240px"
-        />
-      </a>
-
-      <!-- Desktop Links -->
-      <div class="hidden min-[1100px]:flex flex-1 min-w-0 items-center justify-center gap-3 xl:gap-4 2xl:gap-5">
-        {navItems.map((item) => (
-          item.dropdown ? (
-            <div class="relative group">
-              <button class="flex items-center gap-1 whitespace-nowrap text-[13px] 2xl:text-[15px] font-semibold text-muted hover:text-[#2f594f] transition-colors pb-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#2f594f] hover:after:w-full after:transition-all after:duration-300">
-                {item.name}
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-              </button>
-              <div class:list={[
-                "absolute top-[120%] left-0 bg-white border border-gray-100 shadow-xl rounded-2xl py-3 opacity-0 invisible group-hover:opacity-100 group-hover:top-full group-hover:visible transition-all duration-300 z-50",
-                item.name === 'Services' ? 'w-[30rem]' : 'w-64'
-              ]}>
-                <div class:list={[
-                  item.name === 'Services' ? 'grid grid-cols-2 gap-x-2' : 'flex flex-col'
-                ]}>
-                  {item.dropdown.map(subItem => (
-                    subItem.kind === 'label' ? (
-                      <div class:list={[
-                        "px-5 pt-3 pb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-[#2f594f]",
-                        item.name === 'Services' ? 'col-span-2 first:pt-1' : ''
-                      ]}>
-                        {subItem.name}
-                      </div>
-                    ) : (
-                      <a href={subItem.href} class="px-5 py-2.5 text-sm font-medium text-ink/80 hover:bg-[#f3f0e9] hover:text-[#2f594f] transition-colors">
-                        {subItem.name}
-                      </a>
-                    )
-                  ))}
-                </div>
-              </div>
-            </div>
-          ) : (
-            <a href={item.href} class="whitespace-nowrap text-[13px] 2xl:text-[15px] font-semibold text-muted hover:text-[#2f594f] transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#2f594f] hover:after:w-full after:transition-all after:duration-300 pb-1">
-              {item.name}
-            </a>
-          )
-        ))}
-      </div>
-
-      <!-- CTA & Mobile Toggle -->
-      <div class="flex shrink-0 items-center gap-2">
-        <a href="tel:+18472300045" class="hidden min-[1100px]:flex items-center justify-center w-11 h-11 2xl:w-auto 2xl:px-5 bg-[#f3f0e9] text-[#2f594f] text-sm font-bold rounded-full hover:bg-[#e8e2d2] transition-colors" aria-label="Call (847) 230-0045">
-          <svg class="w-4 h-4 2xl:mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-          <span class="hidden 2xl:inline">(847) 230-0045</span>
-        </a>
-        <a href="/contact/" class="hidden min-[1100px]:flex items-center justify-center px-5 py-3 bg-[#2f594f] text-white text-sm font-semibold rounded-full shadow-lg shadow-[#2f594f]/20 hover:shadow-xl hover:-translate-y-0.5 transition-all outline-none whitespace-nowrap">
-          Request
-        </a>
-        {srSwitchHref && (<a href={srSwitchHref} class="hidden min-[1100px]:flex items-center justify-center w-11 h-11 border border-line text-[#2f594f] text-sm font-bold rounded-full hover:bg-[#f3f0e9] transition-colors" aria-label="Switch to Serbian" title="Switch to Serbian">
-          SR
-        </a>)}
-        <a href="tel:+18472300045" class="min-[1100px]:hidden flex items-center justify-center w-10 h-10 bg-[#f3f0e9] text-[#2f594f] rounded-full hover:bg-[#e8e2d2] transition-colors" aria-label="Call Center for PTA" title="Call Center for PTA">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-        </a>
-        {srSwitchHref && (<a href={srSwitchHref} class="min-[1100px]:hidden flex items-center justify-center w-10 h-10 border border-line text-[#2f594f] text-sm font-bold rounded-full hover:bg-[#f3f0e9] transition-colors" aria-label="Switch to Serbian" title="Switch to Serbian">
-          SR
-        </a>)}
-
-        <!-- Mobile Menu Toggle -->
-        <button id="mobile-menu-btn" class="min-[1100px]:hidden p-2 text-muted hover:text-[#2f594f] transition-colors focus:outline-none" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
-          <svg id="icon-menu" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-          <svg id="icon-close" class="w-7 h-7 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-          </svg>
-        </button>
-      </div>
-    </nav>
-    
-    <!-- Mobile Navigation Menu -->
-    <div id="mobile-menu" aria-hidden="true" class="min-[1100px]:hidden absolute top-20 left-0 w-full bg-white shadow-xl rounded-2xl py-6 px-6 opacity-0 invisible translate-y-[-10px] transition-all duration-300 z-10">
-      <div class="flex flex-col gap-4 max-h-[70vh] overflow-y-auto">
-        {navItems.map((item) => (
-          item.dropdown ? (
-            <div class="flex flex-col mobile-dropdown-container">
-              <button class="flex items-center justify-between text-lg font-bold text-ink/90 py-2 mobile-dropdown-btn">
-                {item.name}
-                <svg class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-              </button>
-              <div class="hidden flex-col gap-2 pl-4 mt-2 border-l-2 border-[#e0eae5] mobile-dropdown-content">
-                {item.dropdown.map(subItem => (
-                  subItem.kind === 'label' ? (
-                    <div class="pt-3 pb-1 text-xs font-bold uppercase tracking-[0.18em] text-[#2f594f]">
-                      {subItem.name}
-                    </div>
-                  ) : (
-                    <a href={subItem.href} class="text-base font-medium text-muted py-1.5 hover:text-[#2f594f]">
-                      {subItem.name}
-                    </a>
-                  )
-                ))}
-              </div>
-            </div>
-          ) : (
-            <a href={item.href} class="text-lg font-bold text-ink/90 py-2 hover:text-[#2f594f] transition-colors">
-              {item.name}
-            </a>
-          )
-        ))}
-        
-        <div class="mt-4 pt-4 border-t border-line flex flex-col gap-4">
-          <a href="tel:+18472300045" class="flex items-center justify-center px-6 py-3 bg-[#f3f0e9] text-[#2f594f] text-base font-bold rounded-full">
-            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-            (847) 230-0045
-          </a>
-          <a href="/contact/" class="flex items-center justify-center px-6 py-3 bg-[#2f594f] text-white text-base font-bold rounded-full">
-            Request Consultation
-          </a>
-          {srSwitchHref && (<a href={srSwitchHref} class="flex items-center justify-center px-6 py-3 border border-line text-[#2f594f] text-base font-bold rounded-full" aria-label="Switch to Serbian" title="Switch to Serbian">
-            Srpski
-          </a>)}
-        </div>
-      </div>
-    </div>
-
-  </div>
-</header>
-
-<script>
-  // Add subtle scroll effect to shrink navbar padding
-  const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 20) {
-      if (navbar) {
-        navbar.classList.add('py-2');
-        navbar.classList.remove('py-4');
-      }
-    } else {
-      if (navbar) {
-        navbar.classList.add('py-4');
-        navbar.classList.remove('py-2');
-      }
-    }
-  });
-
-  // Mobile menu toggle
-  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const iconMenu = document.getElementById('icon-menu');
-  const iconClose = document.getElementById('icon-close');
-  let isMenuOpen = false;
-
-  if (mobileMenuBtn && mobileMenu && iconMenu && iconClose) {
-    mobileMenuBtn.addEventListener('click', () => {
-      isMenuOpen = !isMenuOpen;
-      mobileMenuBtn.setAttribute('aria-expanded', String(isMenuOpen));
-      mobileMenu.setAttribute('aria-hidden', String(!isMenuOpen));
-      
-      if (isMenuOpen) {
-        mobileMenu.classList.remove('opacity-0', 'invisible', 'translate-y-[-10px]');
-        mobileMenu.classList.add('opacity-100', 'visible', 'translate-y-0');
-        iconMenu.classList.add('hidden');
-        iconClose.classList.remove('hidden');
-      } else {
-        mobileMenu.classList.add('opacity-0', 'invisible', 'translate-y-[-10px]');
-        mobileMenu.classList.remove('opacity-100', 'visible', 'translate-y-0');
-        iconMenu.classList.remove('hidden');
-        iconClose.classList.add('hidden');
-      }
-    });
-
-    // Mobile dropdowns
-    const dropdownBtns = document.querySelectorAll('.mobile-dropdown-btn');
-    dropdownBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const content = btn.nextElementSibling;
-        const icon = btn.querySelector('svg');
-        
-        if (content && icon) {
-          content.classList.toggle('hidden');
-          content.classList.toggle('flex');
-          icon.classList.toggle('rotate-180');
-        }
-      });
-    });
-  }
-</script>
+<SiteNav items={navItems} homeHref='/' contactHref='/contact/' switchHref={srSwitchHref} copy={copy} />
