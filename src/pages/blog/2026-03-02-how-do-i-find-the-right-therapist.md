@@ -6,8 +6,8 @@ date: 2026-03-02T12:00:00.000Z
 updatedDate: 2026-08-29T12:00:00.000Z
 author: "Dr. Jelena Djurovic"
 category: "Choosing a Therapist"
-image: "/images/blog/find-the-right-therapist-schaumburg.webp"
-imageAlt: "A therapist and client speaking across a table in a private office"
+image: "/images/blog/choosing-a-therapist-schaumburg.webp"
+imageAlt: "A psychologist with a notepad listening to two clients in a calm office"
 description: "How to evaluate a therapist's license, experience, approach, language, insurance, and fit, in Schaumburg or by Illinois telehealth."
 srPath: "/sr/blog/2026-03-02-how-do-i-find-the-right-therapist/"
 citations:

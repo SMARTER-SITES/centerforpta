@@ -6,8 +6,8 @@ date: 2026-03-02T12:00:00.000Z
 updatedDate: 2026-08-29T12:00:00.000Z
 author: "Dr. Jelena Djurovic"
 category: "Izbor terapeuta"
-image: "/images/blog/find-the-right-therapist-schaumburg.webp"
-imageAlt: "Terapeut i klijent razgovaraju za stolom u privatnoj ordinaciji"
+image: "/images/blog/choosing-a-therapist-schaumburg.webp"
+imageAlt: "Psihološkinja sa beleškama sluša dvoje klijenata u mirnoj ordinaciji"
 description: "Kako da procenite licencu, iskustvo, pristup, jezik, osiguranje i terapijsko uklapanje, u Schaumburgu ili online u Ilinoisu."
 enPath: "/blog/2026-03-02-how-do-i-find-the-right-therapist/"
 citations:
