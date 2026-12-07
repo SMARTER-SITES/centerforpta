@@ -66,16 +66,17 @@ const articleStructuredData = [
 >
   <Navbar alternatePath={alternatePath} />
 
-  <section class="pt-32 md:pt-40 bg-[#fbfaf7] border-b border-[#e8e2d8]">
-    <div class="max-w-[1180px] mx-auto px-5 md:px-10 xl:px-16 pb-14 md:pb-20">
-      <nav aria-label="Putanja stranice" class="mb-10 overflow-x-auto">
-        <ol class="flex min-w-0 items-center gap-2 whitespace-nowrap text-sm font-semibold text-gray-600">
+  <section class="relative pt-28 md:pt-36 bg-linen overflow-hidden">
+    <div class="pointer-events-none absolute -top-[20%] right-[-12%] w-[60%] aspect-square rounded-full bg-[radial-gradient(circle,rgba(127,163,146,0.24),transparent_68%)]" aria-hidden="true"></div>
+    <div class="relative max-w-[1180px] mx-auto px-5 md:px-10 xl:px-16 pb-12 md:pb-20">
+      <nav aria-label="Putanja stranice" class="mb-8 md:mb-10 overflow-x-auto">
+        <ol class="flex min-w-0 items-center gap-2 whitespace-nowrap text-sm font-semibold text-muted">
           <li><a href="/sr/" class="hover:text-[#2f594f] transition-colors">Početna</a></li>
-          <li aria-hidden="true" class="text-gray-400">/</li>
+          <li aria-hidden="true" class="text-sage">/</li>
           <li><a href="/sr/blog/" class="hover:text-[#2f594f] transition-colors">Uvidi</a></li>
-          <li aria-hidden="true" class="text-gray-400">/</li>
+          <li aria-hidden="true" class="text-sage">/</li>
           <li class="min-w-0">
-            <span aria-current="page" class="block max-w-[55vw] truncate font-bold text-[#2f594f] md:max-w-md">
+            <span aria-current="page" class="block max-w-[55vw] truncate font-semibold text-forest md:max-w-md">
               {frontmatter.title}
             </span>
           </li>
@@ -87,29 +88,28 @@ const articleStructuredData = [
         reviewedBy ? 'lg:grid-cols-[minmax(0,1fr)_340px]' : ''
       ]}>
         <div>
-          <div class="flex flex-wrap items-center gap-3 mb-6 text-sm font-semibold text-[#2f594f]">
-            <span>{category}</span>
-            <span class="w-1.5 h-1.5 rounded-full bg-[#c8b98d]" aria-hidden="true"></span>
-            <time datetime={frontmatter.date}>{displayDate}</time>
+          <div class="flex flex-wrap items-center gap-3 mb-6 text-[13px] font-semibold">
+            <span class="inline-flex items-center gap-2 rounded-full bg-mist px-3.5 py-1.5 text-forest"><span class="w-1.5 h-1.5 rounded-full bg-sage" aria-hidden="true"></span>{category}</span>
+            <time class="text-muted" datetime={frontmatter.date}>{displayDate}</time>
           </div>
-          <h1 class="text-4xl md:text-5xl xl:text-[64px] font-extrabold text-[#1a1a1a] leading-[1.04] tracking-tight max-w-4xl">
+          <h1 class="font-display text-[36px] sm:text-[44px] md:text-[54px] xl:text-[64px] font-[380] text-ink leading-[1.06] tracking-[-0.02em] max-w-4xl">
             {frontmatter.title}
           </h1>
           {frontmatter.description && (
-            <p class="mt-7 text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl">
+            <p class="mt-6 md:mt-7 text-lg md:text-[21px] text-muted leading-[1.7] max-w-3xl">
               {frontmatter.description}
             </p>
           )}
         </div>
 
         {reviewedBy && (
-          <aside class="border-l-4 border-[#2f594f] pl-6 py-2">
-            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#8b7a56] mb-3">Klinički pregledano</p>
-            <p class="text-base font-bold text-[#1a1a1a] leading-snug">{reviewedBy}</p>
+          <aside class="rounded-[26px] bg-white/75 border border-line p-6 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <p class="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-forest mb-3"><span class="home-dot"></span>Klinički pregledano</p>
+            <p class="font-display text-[20px] font-normal text-ink leading-snug">{reviewedBy}</p>
             {reviewDateLabel && (
-              <p class="mt-2 text-sm text-gray-600">Poslednji pregled: <time datetime={frontmatter.lastReviewedDate}>{reviewDateLabel}</time></p>
+              <p class="mt-2 text-sm text-muted">Poslednji pregled: <time datetime={frontmatter.lastReviewedDate}>{reviewDateLabel}</time></p>
             )}
-            <p class="mt-5 text-sm text-gray-600 leading-relaxed">
+            <p class="mt-5 text-sm text-muted leading-relaxed">
               Edukativne smernice Center for PTA u Šamburgu, IL.
             </p>
           </aside>
@@ -121,14 +121,14 @@ const articleStructuredData = [
   <section class="py-12 xl:py-20 bg-white relative">
     <div class="max-w-[1120px] mx-auto px-5 md:px-10 xl:px-16">
       {frontmatter.image && (
-        <div class="mb-12 overflow-hidden rounded-2xl border border-[#e8e2d8] shadow-[0_24px_80px_rgba(47,89,79,0.12)]">
+        <div class="mb-12 md:mb-16 -mt-2 md:-mt-6 overflow-hidden rounded-[24px] md:rounded-[160px_160px_32px_32px] border border-line bg-linen p-2 md:p-3 shadow-[0_40px_80px_-40px_rgba(31,60,53,0.45)]">
           <img
             {...responsiveImage(frontmatter.image, "(min-width: 1120px) 1000px, 100vw")}
             alt={frontmatter.imageAlt || frontmatter.title}
             width={imageDimensions(frontmatter.image).width || frontmatter.imageWidth}
             height={imageDimensions(frontmatter.image).height || frontmatter.imageHeight}
             decoding="async"
-            class="w-full max-h-[700px] object-contain bg-[#fcfbf9]"
+            class="w-full max-h-[700px] object-cover rounded-[18px] md:rounded-[150px_150px_24px_24px]"
           />
         </div>
       )}
@@ -139,18 +139,18 @@ const articleStructuredData = [
       ]}>
         {tocHeadings.length > 0 && (
           <aside class="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto lg:pr-2">
-            <nav aria-label="Sadržaj članka" class="border-y lg:border-y-0 lg:border-l border-[#e8e2d8] lg:pl-5 py-5 lg:py-1">
-              <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#8b7a56]">Sadržaj</p>
+            <nav aria-label="Sadržaj članka" class="rounded-[22px] bg-mist border border-line p-5 lg:bg-transparent lg:rounded-none lg:border-0 lg:border-l lg:pl-5 lg:py-1 lg:pr-0">
+              <p class="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-forest"><span class="home-dot"></span>Sadržaj</p>
               <ol class="mt-4 max-h-72 lg:max-h-none overflow-y-auto lg:overflow-visible pr-2 lg:pr-0 space-y-1.5">
                 {tocHeadings.map((heading) => (
                   <li>
                     <a
                       href={`#${heading.slug}`}
                       class:list={[
-                        'group block rounded-md px-3 py-2 text-sm leading-snug transition-colors hover:bg-[#f4f1ea] hover:text-[#1a1a1a]',
+                        'group block rounded-xl px-3 py-2 text-sm leading-snug transition-colors hover:bg-white lg:hover:bg-mist hover:text-ink',
                         heading.depth === 2
-                          ? 'font-bold text-[#2f594f]'
-                          : 'ml-4 font-semibold text-gray-600'
+                          ? 'font-semibold text-forest'
+                          : 'ml-4 font-medium text-muted'
                       ]}
                     >
                       {heading.text}
@@ -163,24 +163,25 @@ const articleStructuredData = [
         )}
 
         <article class="prose prose-lg md:prose-xl prose-stone max-w-[820px] mx-auto
-            prose-headings:text-[#1a1a1a] prose-headings:font-extrabold prose-headings:tracking-tight prose-headings:mb-6 prose-headings:mt-12
+            prose-headings:text-ink prose-headings:font-display prose-headings:font-[380] prose-headings:tracking-[-0.015em] prose-headings:mb-6 prose-headings:mt-12
             prose-h2:text-3xl md:prose-h2:text-4xl
-            prose-h3:text-2xl md:prose-h3:text-3xl prose-h3:text-[#147b6a]
-            prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-8
-            prose-a:text-[#2f594f] hover:prose-a:text-[#147b6a] prose-a:font-semibold prose-a:underline prose-a:decoration-2 prose-a:underline-offset-4
-            prose-strong:text-[#1a1a1a] prose-strong:font-extrabold
-            prose-ul:text-gray-700 prose-ul:mb-8 prose-li:my-2 prose-li:leading-relaxed
-            prose-blockquote:border-l-4 prose-blockquote:border-[#fcc13e] prose-blockquote:pl-6 prose-blockquote:py-1 prose-blockquote:text-gray-800 prose-blockquote:italic prose-blockquote:font-medium text-left">
+            prose-h3:text-2xl md:prose-h3:text-3xl prose-h3:text-[#2f594f]
+            prose-p:text-ink/80 prose-p:leading-relaxed prose-p:mb-8
+            prose-a:text-[#2f594f] hover:prose-a:text-[#2f594f] prose-a:font-semibold prose-a:underline prose-a:decoration-2 prose-a:underline-offset-4
+            prose-strong:text-[#1d2a26] prose-strong:font-semibold
+            prose-ul:text-ink/80 prose-ul:mb-8 prose-li:my-2 prose-li:leading-relaxed
+            prose-blockquote:border-l-4 prose-blockquote:border-sand prose-blockquote:bg-linen prose-blockquote:rounded-r-[20px] prose-blockquote:pl-6 prose-blockquote:pr-5 prose-blockquote:py-3 prose-blockquote:text-ink/90 prose-blockquote:italic prose-blockquote:font-display prose-blockquote:font-normal
+            prose-img:rounded-[22px] prose-hr:border-line prose-li:marker:text-sage text-left">
           <slot />
         </article>
       </div>
       
-      <div class="max-w-[820px] mx-auto mt-16 pt-8 border-t border-gray-200 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-        <a href="/sr/blog/" class="inline-flex items-center text-[#2f594f] font-bold hover:text-[#1a1a1a] transition-colors">
-          <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16l-4-4m0 0l4-4m-4 4h18"></path></svg>
+      <div class="relative max-w-[820px] mx-auto mt-16 overflow-hidden rounded-[28px] bg-mist border border-line p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <a href="/sr/blog/" class="group inline-flex items-center text-forest font-semibold hover:text-ink transition-colors">
+          <svg class="w-5 h-5 mr-2 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16l-4-4m0 0l4-4m-4 4h18"></path></svg>
           Nazad na uvide
         </a>
-        <a href="/sr/contact/" class="inline-flex items-center justify-center px-5 py-3 bg-[#2f594f] text-white text-sm font-bold rounded-full shadow-lg shadow-[#2f594f]/15 hover:bg-[#24473f] transition-colors">
+        <a href="/sr/contact/" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-forest text-white text-[15px] font-semibold rounded-full shadow-[0_14px_30px_-14px_rgba(47,89,79,0.7)] hover:bg-forest-deep hover:-translate-y-0.5 transition-all">
           Kontaktirajte ordinaciju
         </a>
       </div>

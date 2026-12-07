@@ -9,20 +9,20 @@ const sr = language === 'sr';
 const languages = sr ? ['sr', 'en'] as const : ['en', 'sr'] as const;
 ---
 <details class="mt-6 rounded-xl border border-[#d4e2da] bg-white px-4 py-3">
-  <summary class="cursor-pointer font-semibold text-[#244c42]">{label}</summary>
+  <summary class="cursor-pointer font-semibold text-[#1f3c35]">{label}</summary>
   <p class="my-3 text-sm"><slot /></p>
   <ul class="space-y-3">
     {languages.map((lang) => {
       const url = new URL(lang === 'sr' ? '/sr' + path : path, Astro.site).href;
       const label = lang === 'sr' ? 'Srpski' : 'English';
-      return <li class="flex flex-wrap items-center justify-between gap-2 border-t border-gray-100 pt-2">
+      return <li class="flex flex-wrap items-center justify-between gap-2 border-t border-line pt-2">
         <div class="min-w-0"><span class="block font-semibold" lang={lang}>{label}</span>
-          <a class="break-all text-sm text-[#244c42] underline" href={url} hreflang={lang}>{url}</a></div>
-        <button hidden type="button" data-share-url={url} aria-label={sr ? 'Kopiraj link: ' + label : 'Copy link: ' + label} class="rounded-full border border-[#2f594f] px-4 py-2 text-sm font-semibold text-[#244c42]">{sr ? 'Kopiraj link' : 'Copy link'}</button>
+          <a class="break-all text-sm text-[#1f3c35] underline" href={url} hreflang={lang}>{url}</a></div>
+        <button hidden type="button" data-share-url={url} aria-label={sr ? 'Kopiraj link: ' + label : 'Copy link: ' + label} class="rounded-full border border-[#2f594f] px-4 py-2 text-sm font-semibold text-[#1f3c35]">{sr ? 'Kopiraj link' : 'Copy link'}</button>
       </li>;
     })}
   </ul>
-  <p role="status" class="text-sm text-[#244c42]" data-copied={sr ? 'Link je kopiran.' : 'Link copied.'} data-select={sr ? 'Označite i kopirajte adresu pored dugmeta.' : 'Select and copy the address beside the button.'}></p>
+  <p role="status" class="text-sm text-[#1f3c35]" data-copied={sr ? 'Link je kopiran.' : 'Link copied.'} data-select={sr ? 'Označite i kopirajte adresu pored dugmeta.' : 'Select and copy the address beside the button.'}></p>
 </details>
 <script>
   for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-share-url]')) {

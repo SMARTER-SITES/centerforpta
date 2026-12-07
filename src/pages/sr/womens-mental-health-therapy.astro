@@ -3,6 +3,7 @@ import Layout from '../../layouts-sr/Layout.astro';
 import Navbar from '../../components-sr/Navbar.astro';
 import PageBreadcrumbs from '../../components/PageBreadcrumbs.astro';
 import Footer from '../../components-sr/Footer.astro';
+import ServiceCta from '../../components/ServiceCta.astro';
 import FaqSection from '../../components-sr/FaqSection.astro';
 import LocalServiceArea from '../../components-sr/LocalServiceArea.astro';
 import AuthorBioBox from '../../components-sr/AuthorBioBox.astro';
@@ -135,10 +136,10 @@ const serviceStructuredData = getServiceStructuredData({
 >
   <Navbar />
 
-  <section class="relative pt-28 md:pt-36 pb-16 md:pb-24 bg-[linear-gradient(180deg,#fcfbf9_0%,#f6f1ea_100%)] overflow-hidden">
+  <section class="relative pt-28 md:pt-36 pb-16 md:pb-24 bg-[linear-gradient(180deg,#f8f5ef_0%,#f6f1ea_100%)] overflow-hidden">
     <div class="absolute top-[-10%] left-[-10%] w-[42%] h-[42%] bg-[#e0eae5] rounded-full opacity-70 blur-3xl lg:blur-[100px]"></div>
     <div class="absolute top-[18%] right-[-8%] w-[30%] h-[40%] bg-[#f4e8e1] rounded-full opacity-60 blur-3xl lg:blur-[100px]"></div>
-    <div class="absolute bottom-[-10%] right-[10%] w-[28%] h-[28%] bg-[#fdf3df] rounded-full opacity-70 blur-3xl lg:blur-[100px]"></div>
+    <div class="absolute bottom-[-10%] right-[10%] w-[28%] h-[28%] bg-[#f3ede1] rounded-full opacity-70 blur-3xl lg:blur-[100px]"></div>
 
     <div class="max-w-[1440px] mx-auto px-5 md:px-10 xl:px-24 relative z-10">
       <PageBreadcrumbs currentLabel="Terapija za mentalno zdravlje žena u Schaumburgu, IL" homeLabel="Početna" homePath="/sr/" ariaLabel="Putanja stranice" />
@@ -146,67 +147,73 @@ const serviceStructuredData = getServiceStructuredData({
         <div>
           <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/85 backdrop-blur border border-white shadow-sm mb-7">
             <span class="h-2.5 w-2.5 rounded-full bg-[#2f594f]"></span>
-            <span class="text-[11px] md:text-[13px] font-bold text-gray-600 uppercase tracking-[0.18em]">Specijalizovana terapija</span>
+            <span class="text-[11px] md:text-[13px] font-bold text-muted uppercase tracking-[0.18em]">Specijalizovana terapija</span>
           </div>
 
-          <h1 class="text-[42px] md:text-[58px] xl:text-[72px] font-extrabold text-[#1a1a1a] leading-[0.98] tracking-[-0.03em] max-w-4xl">
+          <h1 class="font-display text-[42px] md:text-[58px] xl:text-[72px] font-normal text-[#1d2a26] leading-[1.04] tracking-[-0.02em] max-w-4xl">
             Terapija za mentalno zdravlje žena
-            <span class="block text-[#2f594f] italic font-medium mt-2">sa prostorom za složenost</span>
+            <span class="block text-[#2f594f] italic font-light mt-1">sa prostorom za složenost</span>
           </h1>
 
-          <p class="mt-8 text-lg md:text-2xl text-gray-700 leading-relaxed max-w-2xl">
+          <p class="mt-7 text-lg md:text-[21px] text-muted leading-[1.7] max-w-2xl">
             Podrška za reproduktivne izazove, reproduktivno zdravlje, sliku tela, upotrebu supstanci, stres u odnosima i emocionalne zahteve različitih životnih faza.
           </p>
 
           <div class="mt-7 flex flex-wrap gap-3">
             {quickSignals.map((item) => (
-              <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/85 border border-white shadow-sm text-sm font-semibold text-[#1a1a1a]">
-                <span class="text-[#2f594f]">•</span>
+              <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-mist text-[13px] font-semibold text-forest">
+                <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
                 <span>{item}</span>
               </div>
             ))}
           </div>
 
           <div class="mt-10 flex flex-col sm:flex-row gap-4">
-            <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 py-4 bg-[#2f594f] text-white text-[15px] font-semibold rounded-full shadow-[0_10px_30px_rgba(47,89,79,0.22)] hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(47,89,79,0.28)] transition-all duration-300">
+            <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 py-4 bg-[#2f594f] text-white text-[15px] font-semibold rounded-full shadow-[0_10px_30px_-12px_rgba(47,89,79,0.6)] hover:bg-forest-deep hover:-translate-y-0.5 transition-all duration-300">
               Pošaljite upit za konsultaciju
             </a>
-            <a href="/sr/rates-and-insurance/" class="inline-flex items-center justify-center px-8 py-4 bg-white text-[#1a1a1a] border border-gray-200 text-[15px] font-semibold rounded-full hover:bg-[#faf8f4] hover:border-gray-300 transition-all duration-300">
+            <a href="/sr/rates-and-insurance/" class="inline-flex items-center justify-center px-8 py-4 text-forest border border-line text-[15px] font-semibold rounded-full hover:bg-white hover:border-sage-soft transition-all duration-300">
               Cene i osiguranje
             </a>
           </div>
 
           <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl">
-            <div class="rounded-[1.75rem] bg-white/85 border border-white shadow-sm p-5">
+            <div class="rounded-[1.5rem] bg-white border border-line p-5">
               <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2f594f] mb-2">Lokalna podrška</p>
-              <p class="text-sm text-gray-700 leading-relaxed">Terapija uživo u Schaumburgu, u mirnoj privatnoj ordinaciji osmišljenoj za fokusiran klinički rad.</p>
+              <p class="text-sm text-ink/80 leading-relaxed">Terapija uživo u Schaumburgu, u mirnoj privatnoj ordinaciji osmišljenoj za fokusiran klinički rad.</p>
             </div>
-            <div class="rounded-[1.75rem] bg-white/85 border border-white shadow-sm p-5">
+            <div class="rounded-[1.5rem] bg-white border border-line p-5">
               <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2f594f] mb-2">Celovit pristup</p>
-              <p class="text-sm text-gray-700 leading-relaxed">Korisno kada se stres proteže kroz odnose, identitet, sliku tela i reproduktivne teme.</p>
+              <p class="text-sm text-ink/80 leading-relaxed">Korisno kada se stres proteže kroz odnose, identitet, sliku tela i reproduktivne teme.</p>
             </div>
-            <div class="rounded-[1.75rem] bg-white/85 border border-white shadow-sm p-5">
+            <div class="rounded-[1.5rem] bg-white border border-line p-5">
               <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2f594f] mb-2">Fleksibilan format</p>
-              <p class="text-sm text-gray-700 leading-relaxed">Online seanse mogu biti dostupne klijentkinjama koje se fizički nalaze u Ilinoisu, kada je ovaj format klinički prikladan.</p>
+              <p class="text-sm text-ink/80 leading-relaxed">Online seanse mogu biti dostupne klijentkinjama koje se fizički nalaze u Ilinoisu, kada je ovaj format klinički prikladan.</p>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <div class="relative bg-white/70 backdrop-blur-sm border border-white rounded-[2.25rem] p-4 md:p-5 shadow-[0_24px_70px_rgba(0,0,0,0.08)]">
-            <div class="rounded-[1.9rem] overflow-hidden h-[320px] md:h-[460px]">
+          <div class="relative bg-white/80 backdrop-blur-sm border border-line rounded-[2.25rem] p-4 md:p-5 shadow-[0_40px_80px_-40px_rgba(31,60,53,0.4)]">
+            <div class="home-arch--soft home-arch-frame h-[320px] md:h-[460px]">
               <img
                 src="/images/womens-mental-health-therapy.jpg"
+                srcset="/images/responsive/a7f2c8fddfc6-480.webp 480w, /images/responsive/a7f2c8fddfc6-800.webp 800w, /images/responsive/a7f2c8fddfc6-1200.webp 1200w, /images/responsive/a7f2c8fddfc6-1376.webp 1376w"
+                sizes="(min-width: 1024px) 45vw, 100vw"
                 alt="Ordinacija za terapiju mentalnog zdravlja žena u Schaumburgu"
                 class="w-full h-full object-cover"
+                width="1376"
+                height="768"
                 loading="eager"
+                fetchpriority="high"
+                decoding="async"
               />
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-[1fr_0.9fr] gap-4 mt-4">
               <div class="rounded-[1.5rem] bg-[#2f594f] text-white p-6 md:p-7">
                 <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#d7ebe5] mb-3">Može biti dobar izbor ako vam treba</p>
-                <p class="text-lg md:text-[22px] font-bold leading-snug">
+                <p class="font-display text-[22px] md:text-[26px] font-light leading-snug">
                   terapija koja može obuhvatiti i emocionalni bol i praktične realnosti svakodnevnog života
                 </p>
                 <p class="mt-4 text-sm md:text-[15px] leading-relaxed text-white/80">
@@ -214,20 +221,20 @@ const serviceStructuredData = getServiceStructuredData({
                 </p>
               </div>
 
-              <div class="rounded-[1.5rem] bg-[#f7faf8] border border-[#dce9e4] p-6 md:p-7">
+              <div class="rounded-[1.5rem] bg-mist border border-line p-6 md:p-7">
                 <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2f594f] mb-3">Stil rada</p>
                 <div class="space-y-4">
                   <div>
-                    <p class="text-base font-bold text-[#1a1a1a]">Toplo i direktno</p>
-                    <p class="text-sm text-gray-600 leading-relaxed mt-1">Podrška koja je emocionalno usklađena, ali nije nejasna. Znaćete gde stojite i na šta je rad usmeren.</p>
+                    <p class="text-base font-bold text-[#1d2a26]">Toplo i direktno</p>
+                    <p class="text-sm text-muted leading-relaxed mt-1">Podrška koja je emocionalno usklađena, ali nije nejasna. Znaćete gde stojite i na šta je rad usmeren.</p>
                   </div>
                   <div>
-                    <p class="text-base font-bold text-[#1a1a1a]">Praktično i reflektivno</p>
-                    <p class="text-sm text-gray-600 leading-relaxed mt-1">Spoj uvida, podrške za nošenje i stabilnijeg razumevanja sebe koji se prenosi u svakodnevno funkcionisanje.</p>
+                    <p class="text-base font-bold text-[#1d2a26]">Praktično i reflektivno</p>
+                    <p class="text-sm text-muted leading-relaxed mt-1">Spoj uvida, podrške za nošenje i stabilnijeg razumevanja sebe koji se prenosi u svakodnevno funkcionisanje.</p>
                   </div>
                   <div>
-                    <p class="text-base font-bold text-[#1a1a1a]">Za složenost</p>
-                    <p class="text-sm text-gray-600 leading-relaxed mt-1">Posebno korisno kada se više stresora preklapa i nijedna etiketa ne obuhvata u potpunosti ono kroz šta prolazite.</p>
+                    <p class="text-base font-bold text-[#1d2a26]">Za složenost</p>
+                    <p class="text-sm text-muted leading-relaxed mt-1">Posebno korisno kada se više stresora preklapa i nijedna etiketa ne obuhvata u potpunosti ono kroz šta prolazite.</p>
                   </div>
                 </div>
               </div>
@@ -243,13 +250,13 @@ const serviceStructuredData = getServiceStructuredData({
       <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 xl:gap-16 items-start">
         <div class="lg:sticky lg:top-32">
           <p class="text-sm font-bold uppercase tracking-[0.18em] text-[#2f594f] mb-4">Mentalno zdravlje žena</p>
-          <h2 class="text-3xl md:text-4xl xl:text-[46px] font-bold text-[#1a1a1a] tracking-tight leading-tight mb-6">
+          <h2 class="font-display text-3xl md:text-4xl xl:text-[46px] font-normal text-[#1d2a26] tracking-[-0.02em] leading-tight mb-6">
             Podrška za reproduktivno zdravlje, odnose i životne promene
           </h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Lečenje neplodnosti, trudnoća, period posle porođaja i druge teškoće sa reproduktivnim zdravljem mogu uticati na vaše odnose i svakodnevni život. Na terapiji možete razgovarati i o odnosu prema svom telu, upotrebi supstanci, brizi o bližnjima i drugim velikim životnim promenama.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed">
+          <p class="text-lg text-ink/80 leading-relaxed">
             Razgovor polazi od onoga što vas muči, kako to utiče na vas i kakva vam je podrška potrebna.
           </p>
         </div>
@@ -259,14 +266,14 @@ const serviceStructuredData = getServiceStructuredData({
             <div class:list={[
               'rounded-[2rem] border p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg',
               index % 2 === 0
-                ? 'bg-[#fcfbf9] border-gray-100'
+                ? 'bg-[#f8f5ef] border-gray-100'
                 : 'bg-[#f7faf8] border-[#dce9e4]'
             ]}>
-              <div class="w-11 h-11 rounded-full bg-white border border-gray-200 flex items-center justify-center text-sm font-bold text-[#2f594f] mb-5">
+              <div class="w-11 h-11 rounded-full bg-white border border-line flex items-center justify-center text-sm font-bold text-[#2f594f] mb-5">
                 0{index + 1}
               </div>
-              <h3 class="text-2xl font-bold text-[#1a1a1a] mb-4">{item.title}</h3>
-              <p class="text-gray-600 leading-relaxed">{item.desc}</p>
+              <h3 class="font-display text-2xl font-normal text-[#1d2a26] mb-4">{item.title}</h3>
+              <p class="text-muted leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -274,25 +281,25 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-[#f8f5ef] relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="mb-12 rounded-[2rem] border border-[#dce9e4] bg-white p-8 md:p-10">
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] tracking-tight leading-tight mb-6">Podrška tokom lečenja neplodnosti i posle gubitka trudnoće</h2>
-        <p class="text-lg text-gray-700 leading-relaxed mb-6">Lečenje neplodnosti, gubitak trudnoće i trudnoća posle infertiliteta mogu doneti različite brige. U ovim tekstovima možete pročitati više o odnosu sa partnerom, anksioznosti i iscrpljenosti tokom tog perioda.</p>
+        <h2 class="font-display text-3xl md:text-4xl font-normal text-[#1d2a26] tracking-[-0.02em] leading-tight mb-6">Podrška tokom lečenja neplodnosti i posle gubitka trudnoće</h2>
+        <p class="text-lg text-ink/80 leading-relaxed mb-6">Lečenje neplodnosti, gubitak trudnoće i trudnoća posle infertiliteta mogu doneti različite brige. U ovim tekstovima možete pročitati više o odnosu sa partnerom, anksioznosti i iscrpljenosti tokom tog perioda.</p>
         <ul class="space-y-4 text-lg">
-          <li><a href="/sr/fertility-support-guide/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1a1a1a]">Pitanja pre izbora terapeuta tokom lečenja neplodnosti</a></li>
-          <li><a href="/sr/fertility-counseling/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1a1a1a]">Psihološka podrška tokom neplodnosti i IVF-a</a></li>
-          <li><a href="/sr/blog/stres-zbog-neplodnosti-i-partnerski-odnos/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1a1a1a]">Kada stres zbog infertiliteta različito pogađa partnere</a></li>
-          <li><a href="/sr/blog/trudnoca-posle-infertiliteta-ili-gubitka-trudnoce/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1a1a1a]">Trudnoća posle infertiliteta ili gubitka trudnoće</a></li>
-          <li><a href="/sr/blog/iscrpljenost-tokom-lecenja-neplodnosti/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1a1a1a]">Iscrpljenost tokom lečenja neplodnosti</a></li>
+          <li><a href="/sr/fertility-support-guide/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">Pitanja pre izbora terapeuta tokom lečenja neplodnosti</a></li>
+          <li><a href="/sr/fertility-counseling/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">Psihološka podrška tokom neplodnosti i IVF-a</a></li>
+          <li><a href="/sr/blog/stres-zbog-neplodnosti-i-partnerski-odnos/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">Kada stres zbog infertiliteta različito pogađa partnere</a></li>
+          <li><a href="/sr/blog/trudnoca-posle-infertiliteta-ili-gubitka-trudnoce/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">Trudnoća posle infertiliteta ili gubitka trudnoće</a></li>
+          <li><a href="/sr/blog/iscrpljenost-tokom-lecenja-neplodnosti/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">Iscrpljenost tokom lečenja neplodnosti</a></li>
         </ul>
       </div>
 
-      <div class="rounded-[2.5rem] bg-[#1f3f37] text-white overflow-hidden shadow-[0_24px_60px_rgba(31,63,55,0.18)]">
+      <div class="rounded-[2.5rem] bg-[#1f3c35] text-white overflow-hidden shadow-[0_24px_60px_rgba(31,63,55,0.18)]">
         <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr]">
           <div class="p-8 md:p-12 xl:p-16 border-b lg:border-b-0 lg:border-r border-white/10">
             <p class="text-sm font-bold uppercase tracking-[0.18em] text-[#cfe6df] mb-4">Kako podrška može početi</p>
-            <h2 class="text-3xl md:text-4xl xl:text-[44px] font-bold tracking-tight leading-tight mb-6">Kako rad može izgledati</h2>
+            <h2 class="font-display text-3xl md:text-4xl xl:text-[44px] font-normal tracking-[-0.02em] leading-tight mb-6">Kako rad može izgledati</h2>
             <p class="text-lg text-white/80 leading-relaxed mb-6">
               Ovaj rad može biti koristan ako se osećate emocionalno iscrpljeno, odvojeno od sebe, preplavljeno očekivanjima, zaglavljeno u samokritici ili usamljeno u onome što nosite.
             </p>
@@ -305,11 +312,11 @@ const serviceStructuredData = getServiceStructuredData({
             <div class="space-y-8">
               {processSteps.map((step, index) => (
                 <div class="flex gap-5 items-start">
-                  <div class="w-12 h-12 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-sm font-bold text-[#fcc13e] flex-none">
+                  <div class="w-12 h-12 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-sm font-bold text-[#e3c79a] flex-none">
                     0{index + 1}
                   </div>
                   <div>
-                    <h3 class="text-2xl font-bold mb-3">{step.title}</h3>
+                    <h3 class="font-display text-2xl font-normal mb-3">{step.title}</h3>
                     <p class="text-white/75 leading-relaxed">{step.desc}</p>
                   </div>
                 </div>
@@ -338,31 +345,23 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl md:text-5xl font-bold text-[#1a1a1a] mb-6">Povezana podrška</h2>
-        <p class="text-lg text-gray-700">
+        <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Povezana podrška</h2>
+        <p class="text-lg text-ink/80">
           Ove stranice mogu biti posebno korisne ako su trenutne brige vezane za trudnoću, postpartalno prilagođavanje ili početak terapije.
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-[#fcfbf9] p-8 rounded-3xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">{link.title}</h3>
-            <p class="text-gray-600 leading-relaxed">{link.desc}</p>
+          <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
+            <p class="text-muted leading-relaxed">{link.desc}</p>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-96 h-96 bg-[#3a6e62] rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Ne morate sve nositi sami</h2>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Kontakt
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="sr" title="Ne morate sve nositi sami" buttonLabel="Kontakt" href="/sr/contact/" />
 
   <Footer />
 </Layout>

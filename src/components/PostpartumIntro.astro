@@ -8,11 +8,11 @@ const sr = language === 'sr';
 const prefix = sr ? '/sr' : '';
 const guide = sr ? '/sr/blog/postpartalna-depresija-i-anksioznost/' : '/blog/postpartum-depression-and-anxiety/';
 ---
-<section class="bg-[#fcfbf9] pt-28 md:pt-36 pb-12">
+<section class="bg-[#f8f5ef] pt-28 md:pt-36 pb-12">
   <div class="mx-auto grid max-w-[1200px] items-start gap-8 px-5 md:px-10 lg:grid-cols-[3fr_2fr]">
     <div class="min-w-0">
       <PageBreadcrumbs currentLabel={sr ? "Podrška posle porođaja" : "Postpartum therapy"} homePath={prefix + "/"} homeLabel={sr ? "Početna" : "Home"} ariaLabel={sr ? "Putanja stranice" : "Breadcrumb"} />
-      <h1 class="text-4xl font-bold leading-tight text-[#244c42] md:text-5xl">
+      <h1 class="font-display text-4xl font-normal leading-tight text-[#1f3c35] md:text-5xl">
         {sr ? 'Psihološka podrška posle porođaja u Schaumburgu' : 'Postpartum therapy in Schaumburg, IL'}
       </h1>
       <p class="mt-5 max-w-2xl text-lg leading-relaxed">
@@ -25,7 +25,7 @@ const guide = sr ? '/sr/blog/postpartalna-depresija-i-anksioznost/' : '/blog/pos
       </p>
       <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
         <a class="rounded-full bg-[#2f594f] px-5 py-3 font-semibold text-white" href={prefix + '/contact/'}>{sr ? 'Pitajte za termin' : 'Ask about an appointment'}</a>
-        <a class="font-semibold text-[#244c42] underline underline-offset-4" href={prefix + '/rates-and-insurance/'}>{sr ? 'Cene i osiguranje' : 'Rates and insurance'}</a>
+        <a class="font-semibold text-[#1f3c35] underline underline-offset-4" href={prefix + '/rates-and-insurance/'}>{sr ? 'Cene i osiguranje' : 'Rates and insurance'}</a>
       </div>
       <p class="mt-4 text-sm">
         {sr ? 'Poziv' : 'Call'} <a class="underline" href="tel:+18472300045">(847) 230-0045</a>
@@ -35,7 +35,7 @@ const guide = sr ? '/sr/blog/postpartalna-depresija-i-anksioznost/' : '/blog/pos
       <ShareServicePage language={language} path="/postpartum-therapy/" label={sr ? 'Prosledite stranicu roditelju' : 'Share this page with a parent'}>
         {sr ? 'Ako ste ginekolog, babica ili dula, izaberite jezik koji roditelju više odgovara. Roditelj može sam da se javi ordinaciji.' : 'If you’re an OB-GYN, midwife or doula, share the version your patient or client prefers. They can contact the practice directly.'}
       </ShareServicePage>
-      <a class="mt-5 inline-block text-[#244c42] underline underline-offset-4" href={guide}>{sr ? 'O postpartalnoj depresiji i anksioznosti' : 'Read about postpartum depression and anxiety'}</a>
+      <a class="mt-5 inline-block text-[#1f3c35] underline underline-offset-4" href={guide}>{sr ? 'O postpartalnoj depresiji i anksioznosti' : 'Read about postpartum depression and anxiety'}</a>
     </div>
     <img {...responsiveImage('/images/postpartum-therapy.jpg', '(min-width: 1024px) 40vw, 100vw')} alt="" fetchpriority="high" class="w-full rounded-3xl" />
   </div>

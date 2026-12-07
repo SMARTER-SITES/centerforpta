@@ -96,11 +96,11 @@ test('both homepages render the local office content and matching FAQ schema inp
   assert.match(englishFooter, /1320 Tower Rd, Suite 156/);
   assert.match(serbianFooter, /1320 Tower Rd, Suite 156/);
   assert.match(englishFooter, /Monday-Friday: 9:00 AM-8:00 PM/);
-  assert.match(englishFooter, /Saturday-Sunday: Closed/);
+  assert.match(englishFooter, /Saturday-Sunday: By appointment/);
   assert.match(englishFooter, /Wheelchair-accessible parking and a restroom are available/);
   assert.match(englishFooter, /Appointments recommended/);
   assert.match(serbianFooter, /Ponedeljak-petak: 9:00-20:00/);
-  assert.match(serbianFooter, /Subota-nedelja: zatvoreno/);
+  assert.match(serbianFooter, /Subota-nedelja: po dogovoru/);
   assert.match(serbianFooter, /Dostupni su pristupačan parking i toalet/);
   assert.match(serbianFooter, /Zakazivanje se preporučuje/);
   assert.match(englishFooter, /href="\/schaumburg-office\/"/);

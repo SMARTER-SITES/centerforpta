@@ -1,11 +1,13 @@
 ---
+import { Image } from 'astro:assets';
+import logoImg from '../assets/logo.png';
 import ReferralSource from './ReferralSource.astro';
 import { mapUrl } from '../utils/seo';
 
 const supportLinks = [
-  { text: 'info@centerforpta.com', href: 'mailto:info@centerforpta.com' },
-  { text: '(847) 230-0045 (Phone)', href: 'tel:+18472300045' },
-  { text: '(847) 929-7040 (Text)', href: 'sms:+18479297040' }
+  { text: 'info@centerforpta.com', label: 'Email', href: 'mailto:info@centerforpta.com', icon: 'mail' },
+  { text: '(847) 230-0045', label: 'Phone', href: 'tel:+18472300045', icon: 'phone' },
+  { text: '(847) 929-7040', label: 'Text', href: 'sms:+18479297040', icon: 'text' }
 ];
 const servicesLinks = [
   { text: 'Therapy', href: '/therapy/' },
@@ -13,71 +15,144 @@ const servicesLinks = [
   { text: 'Immigration Evaluations', href: '/immigration-evaluations/' },
   { text: 'Consultation & Coaching', href: '/consultation-supervision-and-coaching/' }
 ];
+const topicLinks = [
+  { text: "Women's Mental Health", href: '/womens-mental-health-therapy/' },
+  { text: 'Prenatal & Postpartum', href: '/postpartum-therapy/' },
+  { text: 'Self-Compassion', href: '/self-compassion-therapy/' },
+  { text: 'Couples Therapy', href: '/couples-therapy/' }
+];
 const legalLinks = [{ text: 'Privacy Policy', href: '/privacy-policy/' }];
 const socialLinks: Array<{ label: string; href: string }> = [];
+
+const inputClass = 'w-full bg-white border border-line h-12 rounded-2xl px-4 text-[15px] text-ink placeholder:text-muted/70 outline-none focus:ring-2 focus:ring-forest/30 focus:border-forest transition-all';
 ---
 
-<footer class="bg-white py-14 xl:py-16">
-  <div class="max-w-[1440px] mx-auto px-5 md:px-10 xl:px-24">
+<footer class="site-footer relative bg-forest-deep text-linen overflow-hidden rounded-t-[36px] md:rounded-t-[56px]">
+  <!-- Decorative glow + leaf line art -->
+  <div class="pointer-events-none absolute -top-40 -left-40 w-[520px] aspect-square rounded-full bg-[radial-gradient(circle,rgba(127,163,146,0.22),transparent_65%)]" aria-hidden="true"></div>
+  <svg class="pointer-events-none absolute right-[-60px] top-24 w-[300px] text-sage-soft opacity-[0.10] rotate-[150deg]" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M30 170 C 60 90, 120 40, 180 30 C 170 100, 120 150, 30 170 Z M30 170 C 80 130, 120 90, 160 50" fill="none" stroke="currentColor" stroke-width="1.2" />
+  </svg>
 
-    <!-- Main grid: stack on mobile, row on desktop -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-[1fr_1fr_1fr_auto] gap-8 xl:gap-12">
+  <div class="relative max-w-[1240px] mx-auto px-5 md:px-10">
 
-      <!-- Column 1: Ordering & Support -->
-      <div class="flex flex-col gap-1">
-        <h3 class="text-base xl:text-xl font-bold text-black py-2">Contact Info</h3>
-        {supportLinks.map((link) => (
-          <a href={link.href} class="text-sm xl:text-lg text-black py-1 hover:text-[#2f594f] transition-colors font-medium">
-            {link.text}
-          </a>
-        ))}
-      </div>
-
-      <!-- Column 2: Services -->
-      <div class="flex flex-col gap-1">
-        <h3 class="text-base xl:text-xl font-bold text-black py-2">Services</h3>
-        {servicesLinks.map((link) => (
-          <a href={link.href} class="text-sm xl:text-lg text-black py-1 hover:text-[#2f594f] transition-colors font-medium">
-            {link.text}
-          </a>
-        ))}
-      </div>
-
-      <!-- Column 3: Local office -->
-      <div class="flex flex-col gap-1">
-        <h3 class="py-2 text-base font-bold text-black xl:text-xl">Schaumburg Office</h3>
-        <address class="text-sm font-medium not-italic leading-relaxed text-black xl:text-lg">
-          Center for PTA<br />
-          1320 Tower Rd, Suite 156<br />
-          Schaumburg, IL 60173
-        </address>
-        <p class="py-1 text-sm font-medium leading-relaxed text-gray-600 xl:text-base">
-          Monday-Friday: 9:00 AM-8:00 PM<br />
-          Saturday-Sunday: Closed
+    <!-- 1. Closing invitation -->
+    <div class="pt-16 md:pt-24 pb-14 md:pb-16 grid lg:grid-cols-[1.2fr_0.8fr] gap-10 lg:gap-16 items-end border-b border-white/10">
+      <div>
+        <p class="inline-flex items-center gap-2.5 text-[12px] font-semibold uppercase tracking-[0.2em] text-sage-soft">
+          <span class="w-[7px] h-[7px] rounded-full bg-sage shadow-[0_0_0_5px_rgba(127,163,146,0.25)]"></span>
+          Appointments by request
         </p>
-        <p class="py-1 text-sm font-medium leading-relaxed text-gray-600 xl:text-base">
-          Wheelchair-accessible parking and a restroom are available.<br />
-          Appointments recommended.
+        <p class="mt-5 font-display font-[360] text-[40px] sm:text-[52px] lg:text-[64px] leading-[1.04] tracking-[-0.02em] text-linen">
+          Take the first <em class="italic font-light text-sand">gentle</em> step.
         </p>
-        <a
-          href={mapUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="py-1 text-sm font-semibold text-[#2f594f] transition-colors hover:text-[#1f3f37] xl:text-base"
-        >
-          Open in Google Maps
+        <p class="mt-5 max-w-[520px] text-[16px] md:text-[17px] leading-[1.75] text-sage-soft">
+          Reach out with a short message. We will reply with availability, rates, and next steps, at a pace that feels right for you.
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+        <a href="/contact/" class="group inline-flex items-center justify-center gap-2.5 px-7 py-4 whitespace-nowrap lg:w-[290px] rounded-full bg-linen text-forest-deep text-[15px] font-semibold hover:bg-white hover:-translate-y-0.5 transition-all duration-300">
+          Ask About Availability
+          <svg class="w-[18px] h-[18px] group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
-        <a
-          href="/schaumburg-office/"
-          class="py-1 text-sm font-semibold text-[#2f594f] transition-colors hover:text-[#1f3f37] xl:text-base"
-        >
-          Office details and location FAQ
+        <a href="tel:+18472300045" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 whitespace-nowrap lg:w-[290px] rounded-full border border-white/25 text-linen text-[15px] font-semibold hover:bg-white/10 transition-colors duration-300">
+          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /></svg>
+          (847) 230-0045
         </a>
       </div>
+    </div>
 
-      <!-- Column 4: Contact form -->
-      <div class="flex flex-col gap-3 sm:col-span-2 xl:col-span-1 xl:w-[450px]">
-        <h3 class="text-base xl:text-2xl font-bold text-black py-2 mb-2">Send a Message</h3>
+    <!-- 2. Info columns + message form -->
+    <div class="py-14 md:py-16 grid gap-12 lg:grid-cols-[1fr_420px] lg:gap-16">
+
+      <div class="grid gap-x-10 gap-y-12 sm:grid-cols-2">
+
+        <!-- Brand + contact -->
+        <div class="sm:col-span-2 grid gap-6 md:grid-cols-[1fr_auto] md:gap-10 pb-10 border-b border-white/10">
+          <div>
+          <a href="/" class="inline-flex items-center rounded-full bg-linen px-4 py-2.5" aria-label="Center for PTA home">
+            <Image src={logoImg} alt="Center for PTA" class="h-9 w-auto" format="webp" quality={80} widths={[240]} sizes="180px" />
+          </a>
+          <p class="mt-5 max-w-[300px] text-[14.5px] leading-[1.7] text-sage-soft">
+            Therapy and psychological evaluations with Dr. Jelena Djurovic, Psy.D., in English and Serbian.
+          </p>
+          </div>
+          <ul class="flex flex-col gap-3 md:pt-1">
+            {supportLinks.map((link) => (
+              <li>
+                <a href={link.href} class="group inline-flex items-center gap-3 text-[15px] text-linen hover:text-sand transition-colors">
+                  <span class="flex-none w-9 h-9 rounded-full bg-white/[0.07] border border-white/10 grid place-items-center text-sage-soft group-hover:text-sand group-hover:border-sand/40 transition-colors">
+                    {link.icon === 'mail' && (
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+                    )}
+                    {link.icon === 'phone' && (
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /></svg>
+                    )}
+                    {link.icon === 'text' && (
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.6A8 8 0 1 1 21 12z" /></svg>
+                    )}
+                  </span>
+                  <span>
+                    {link.text}
+                    {link.icon !== 'mail' && <span class="ml-1 text-[12px] uppercase tracking-[0.14em] text-sage">{link.label}</span>}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <!-- Services + topics -->
+        <nav aria-label="Footer services">
+          <h3 class="font-display text-[20px] font-normal text-linen">Services</h3>
+          <ul class="mt-4 flex flex-wrap gap-2 sm:flex-col sm:flex-nowrap sm:gap-2.5">
+            {servicesLinks.map((link) => (
+              <li><a href={link.href} class="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-4 py-2.5 text-[14px] leading-none text-linen/90 active:bg-white/15 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:text-[15px] sm:leading-normal sm:text-sage-soft sm:hover:text-linen sm:hover:translate-x-0.5 transition-all">{link.text}</a></li>
+            ))}
+          </ul>
+          <h3 class="mt-8 font-display text-[20px] font-normal text-linen">Therapy Topics</h3>
+          <ul class="mt-4 flex flex-wrap gap-2 sm:flex-col sm:flex-nowrap sm:gap-2.5">
+            {topicLinks.map((link) => (
+              <li><a href={link.href} class="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-4 py-2.5 text-[14px] leading-none text-linen/90 active:bg-white/15 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:text-[15px] sm:leading-normal sm:text-sage-soft sm:hover:text-linen sm:hover:translate-x-0.5 transition-all">{link.text}</a></li>
+            ))}
+          </ul>
+        </nav>
+
+        <!-- Local office -->
+        <div>
+          <h3 class="font-display text-[20px] font-normal text-linen">Schaumburg Office</h3>
+          <address class="mt-4 not-italic text-[15px] leading-[1.7] text-linen">
+            Center for PTA<br />
+            1320 Tower Rd, Suite 156<br />
+            Schaumburg, IL 60173
+          </address>
+          <p class="mt-4 text-[14px] leading-[1.7] text-sage-soft">
+            Monday-Friday: 9:00 AM-8:00 PM<br />
+            Saturday-Sunday: By appointment
+          </p>
+          <p class="mt-3 text-[14px] leading-[1.7] text-sage-soft">
+            Wheelchair-accessible parking and a restroom are available.<br />
+            Appointments recommended.
+          </p>
+          <div class="mt-6 sm:mt-5 flex flex-col gap-2.5">
+            <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="group flex items-center gap-3 rounded-2xl bg-sand px-4 py-3.5 text-[14.5px] font-semibold text-forest-deep active:scale-[0.98] sm:inline-flex sm:gap-2 sm:rounded-none sm:bg-transparent sm:p-0 sm:text-[14px] sm:text-sand sm:hover:text-linen transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
+              Open in Google Maps
+              <svg class="ml-auto w-4 h-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a href="/schaumburg-office/" class="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] px-4 py-3.5 text-[14.5px] font-semibold text-linen active:scale-[0.98] sm:inline-flex sm:gap-2 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:text-[14px] sm:text-sand sm:hover:text-linen transition-all">
+              <svg class="w-4 h-4 text-sand sm:text-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg>
+              Office details and location FAQ
+              <svg class="ml-auto w-4 h-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact form card -->
+      <div class="relative rounded-[28px] bg-linen text-ink p-6 sm:p-8 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.5)]">
+        <h3 class="font-display text-[28px] font-normal leading-tight text-ink">Send a <em class="italic font-light text-forest">Message</em></h3>
+        <p class="mt-2 mb-6 text-[14px] leading-relaxed text-muted">Your message goes directly to our office. Please avoid sharing urgent or detailed clinical information here.</p>
         <form name="contact" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" class="flex flex-col gap-3">
           <input type="hidden" name="form-name" value="contact" />
           <input type="hidden" name="form-source" value="footer-en" />
@@ -87,39 +162,15 @@ const socialLinks: Array<{ label: string; href: string }> = [];
           <div class="flex flex-col sm:flex-row gap-3">
             <div class="w-full">
               <label class="sr-only" for="footer-en-first-name">First name</label>
-              <input
-                id="footer-en-first-name"
-                type="text"
-                name="first-name"
-                autocomplete="given-name"
-                placeholder="First Name"
-                required
-                class="w-full bg-[#fcfbf9] border border-gray-200 h-10 xl:h-12 rounded-xl px-4 text-sm xl:text-base text-black placeholder:text-gray-500 outline-none focus:ring-2 focus:ring-[#2f594f]/40 focus:border-[#2f594f] transition-all"
-              />
+              <input id="footer-en-first-name" type="text" name="first-name" autocomplete="given-name" placeholder="First Name" required class={inputClass} />
             </div>
             <div class="w-full">
               <label class="sr-only" for="footer-en-last-name">Last name</label>
-              <input
-                id="footer-en-last-name"
-                type="text"
-                name="last-name"
-                autocomplete="family-name"
-                placeholder="Last Name"
-                required
-                class="w-full bg-[#fcfbf9] border border-gray-200 h-10 xl:h-12 rounded-xl px-4 text-sm xl:text-base text-black placeholder:text-gray-500 outline-none focus:ring-2 focus:ring-[#2f594f]/40 focus:border-[#2f594f] transition-all"
-              />
+              <input id="footer-en-last-name" type="text" name="last-name" autocomplete="family-name" placeholder="Last Name" required class={inputClass} />
             </div>
           </div>
           <label class="sr-only" for="footer-en-email">Email address</label>
-          <input
-            id="footer-en-email"
-            type="email"
-            name="email"
-            autocomplete="email"
-            placeholder="Email Address"
-            required
-            class="w-full bg-[#fcfbf9] border border-gray-200 h-10 xl:h-12 rounded-xl px-4 text-sm xl:text-base text-black placeholder:text-gray-500 outline-none focus:ring-2 focus:ring-[#2f594f]/40 focus:border-[#2f594f] transition-all"
-          />
+          <input id="footer-en-email" type="email" name="email" autocomplete="email" placeholder="Email Address" required class={inputClass} />
           <label class="sr-only" for="footer-en-message">How can we help you?</label>
           <textarea
             id="footer-en-message"
@@ -127,43 +178,82 @@ const socialLinks: Array<{ label: string; href: string }> = [];
             autocomplete="off"
             placeholder="How can we help you?"
             required
-            rows="4"
-            class="w-full bg-[#fcfbf9] border border-gray-200 rounded-xl px-4 py-3 text-sm xl:text-base text-black placeholder:text-gray-500 outline-none focus:ring-2 focus:ring-[#2f594f]/40 focus:border-[#2f594f] transition-all resize-none"
+            rows="3"
+            class="w-full bg-white border border-line rounded-2xl px-4 py-3 text-[15px] text-ink placeholder:text-muted/70 outline-none focus:ring-2 focus:ring-forest/30 focus:border-forest transition-all resize-none"
           ></textarea>
           <ReferralSource id="footer-en-referral-source" language="en" />
-          <button 
-            type="submit" 
-            class="h-10 xl:h-12 mt-1 bg-[#2f594f] rounded-xl text-sm xl:text-base font-bold text-white hover:bg-[#1f3f37] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+          <button
+            type="submit"
+            class="group mt-1 h-12 inline-flex items-center justify-center gap-2.5 bg-forest rounded-full text-[15px] font-semibold text-white hover:bg-forest-deep hover:-translate-y-0.5 transition-all duration-300"
           >
             Send Message
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
           </button>
         </form>
       </div>
-
     </div>
+  </div>
 
-    <!-- Social icons / Copyright -->
-    <div class="mt-12 flex flex-col md:flex-row justify-between items-center border-t border-gray-100 pt-8 gap-4">
-      <p class="text-sm font-medium text-gray-500 text-center md:text-left">
-        © {new Date().getFullYear()} Center for PTA. All rights reserved.
-      </p>
-      <div class="flex items-center gap-5 xl:gap-6">
+  <!-- 3. Oversized wordmark -->
+  <div class="relative select-none pointer-events-none" aria-hidden="true">
+    <p class="site-footer__wordmark font-display font-light italic text-center whitespace-nowrap leading-[0.8] tracking-[-0.04em]">
+      Center for PTA
+    </p>
+  </div>
+
+  <!-- 4. Bottom bar -->
+  <div class="relative border-t border-white/10">
+    <div class="max-w-[1240px] mx-auto px-5 md:px-10 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex flex-col sm:flex-row items-center gap-x-5 gap-y-1.5 text-[13px] text-sage-soft text-center md:text-left">
+        <p>© {new Date().getFullYear()} Center for PTA. All rights reserved.</p>
+        <span class="hidden sm:block w-1 h-1 rounded-full bg-sage/60" aria-hidden="true"></span>
+        <p>
+          Created by
+          <a href="https://scs.marketing/" target="_blank" rel="noopener" class="font-semibold text-linen hover:text-sand underline decoration-white/20 underline-offset-4 hover:decoration-sand transition-colors">scs.marketing</a>
+        </p>
+      </div>
+      <div class="flex items-center gap-6">
         {legalLinks.map((link) => (
-          <a href={link.href} class="text-sm font-semibold text-[#2f594f] hover:text-[#1f3f37] transition-colors">
+          <a href={link.href} class="text-[13px] font-semibold text-sage-soft hover:text-linen transition-colors">
             {link.text}
           </a>
         ))}
         {socialLinks.length > 0 && (
           <>
           {socialLinks.map((link) => (
-            <a href={link.href} class="text-sm font-semibold text-[#2f594f] hover:text-[#1f3f37] transition-colors">
+            <a href={link.href} class="text-[13px] font-semibold text-sage-soft hover:text-linen transition-colors">
               {link.label}
             </a>
           ))}
           </>
         )}
+        <button type="button" data-back-to-top class="group inline-flex items-center gap-2 text-[13px] font-semibold text-linen hover:text-sand transition-colors">
+          Back to top
+          <span class="w-8 h-8 rounded-full border border-white/20 grid place-items-center group-hover:border-sand/50 group-hover:-translate-y-0.5 transition-all">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+          </span>
+        </button>
       </div>
     </div>
-
   </div>
 </footer>
+
+<style>
+  .site-footer__wordmark {
+    font-size: clamp(64px, 15.5vw, 236px);
+    margin-bottom: -0.12em;
+    background: linear-gradient(180deg, rgba(201, 218, 208, 0.22) 0%, rgba(201, 218, 208, 0.03) 85%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+</style>
+
+<script>
+  document.querySelectorAll('[data-back-to-top]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+    });
+  });
+</script>

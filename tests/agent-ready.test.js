@@ -189,7 +189,7 @@ test('practice API ties the public brand to the verified organization entity', (
       closes: '20:00'
     }
   ]);
-  assert.deepEqual(payload.location.closedDays, ['Saturday', 'Sunday']);
+  assert.deepEqual(payload.location.appointmentOnlyDays, ['Saturday', 'Sunday']);
   assert.deepEqual(payload.availability, {
     status: 'contact_required',
     note: 'Contact Center for PTA to confirm current availability for the requested service.'

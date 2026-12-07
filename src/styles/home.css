@@ -1,0 +1,58 @@
+/* Homepage "sage garden" design layer: shared by EN and SR homepage sections. */
+.home-arch {
+  border-radius: 999px 999px 28px 28px;
+  overflow: hidden;
+}
+.home-arch--soft {
+  border-radius: 160px 160px 18px 18px;
+  overflow: hidden;
+}
+.home-arch-frame {
+  outline: 1px solid rgba(255, 255, 255, 0.65);
+  outline-offset: -12px;
+}
+.home-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #7fa392;
+  box-shadow: 0 0 0 5px rgba(127, 163, 146, 0.22);
+  flex: none;
+}
+.home-display em {
+  font-style: italic;
+  font-weight: 340;
+  color: #2f594f;
+}
+.home-on-dark em { color: #e3c79a; }
+.home-ease {
+  transition-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes homeFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.home-float { animation: homeFloat 7s ease-in-out infinite; }
+
+/* Scroll reveal: only active once JS confirms support, so content never stays hidden. */
+.home-reveal-ready .home-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms);
+}
+.home-reveal-ready .home-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-reveal-ready .home-reveal { opacity: 1; transform: none; transition: none; }
+  .home-float { animation: none; }
+}
+
+/* Mobile swipe rows (services, topics): hide the scrollbar, keep native swiping. */
+.home-scroller {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.home-scroller::-webkit-scrollbar { display: none; }

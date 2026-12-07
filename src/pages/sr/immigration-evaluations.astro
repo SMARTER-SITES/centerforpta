@@ -2,6 +2,9 @@
 import Layout from '../../layouts-sr/Layout.astro';
 import Navbar from '../../components-sr/Navbar.astro';
 import PageBreadcrumbs from '../../components/PageBreadcrumbs.astro';
+import ServiceHero from '../../components/ServiceHero.astro';
+import ServiceCta from '../../components/ServiceCta.astro';
+import heroImg from '../../assets/Immigration evaluations.png';
 import Footer from '../../components-sr/Footer.astro';
 import FaqSection from '../../components-sr/FaqSection.astro';
 import LocalServiceArea from '../../components-sr/LocalServiceArea.astro';
@@ -86,46 +89,35 @@ const serviceStructuredData = getServiceStructuredData({
 >
   <Navbar />
 
-  <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#fcfbf9] overflow-hidden">
-    <div class="absolute bottom-[-20%] left-[20%] w-[30%] h-[30%] bg-[#f4e8e1] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <PageBreadcrumbs currentLabel="Imigracione psihološke evaluacije u Schaumburgu, IL" homeLabel="Početna" homePath="/sr/" ariaLabel="Putanja stranice" align="center" />
-      <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Naše usluge</p>
-      <h1 class="text-4xl md:text-5xl xl:text-[64px] font-extrabold text-[#1a1a1a] leading-tight tracking-tight mb-8">
-        Imigracione psihološke evaluacije u Schaumburgu, IL
-      </h1>
-      <p class="text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
-        Klinički temeljne imigracione evaluacije za azil, hardship waiver, VAWA, U vize, T vize i cancellation of removal slučajeve širom Illinoisa.
-      </p>
-    </div>
-  </section>
+  <ServiceHero lang="sr" eyebrow="Naše usluge" title="Imigracione psihološke evaluacije u Schaumburgu, IL" description="Klinički temeljne imigracione evaluacije za azil, hardship waiver, VAWA, U vize, T vize i cancellation of removal slučajeve širom Illinoisa." image={heroImg} imageAlt="Imigracione psihološke evaluacije u ordinaciji Center for PTA">
+    <PageBreadcrumbs currentLabel="Imigracione psihološke evaluacije u Schaumburgu, IL" homeLabel="Početna" homePath="/sr/" ariaLabel="Putanja stranice" slot="breadcrumbs" />
+  </ServiceHero>
 
   <!-- Explanation Section -->
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
         <div class="lg:w-1/2">
-          <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Temeljne kliničke evaluacije koje podržavaju imigracione slučajeve</h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Temeljne kliničke evaluacije koje podržavaju imigracione slučajeve</h2>
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Dobro pripremljena imigraciona psihološka evaluacija može biti važan deo snažnog pravnog slučaja. Pružamo detaljne, klinički utemeljene evaluacije koje jasno i profesionalno dokumentuju traumu, hardship okolnosti i uticaj na mentalno zdravlje.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed mb-8">
+          <p class="text-lg text-ink/80 leading-relaxed mb-8">
             Proces uključuje klinički intervju, psihološko testiranje kada je prikladno i pisani izveštaj prilagođen pravnim potrebama slučaja. Dr Jelena Djurovic redovno sarađuje sa advokatima i razume važnost jasnoće, kredibiliteta i pravovremene komunikacije.
           </p>
-          <div class="bg-[#e0eae5] border-l-4 border-[#147b6a] p-6 rounded-r-xl">
-             <p class="text-[17px] text-[#0d5c4e] font-bold">
+          <div class="bg-[#e0eae5] border-l-4 border-[#2f594f] p-6 rounded-r-xl">
+             <p class="text-[17px] text-[#1f3c35] font-bold">
               Testiranje i procene nudimo na srpskom i engleskom jeziku. Kontaktirajte ordinaciju radi dogovora o potrebama na španskom.
             </p>
           </div>
         </div>
 
         <div class="lg:w-1/2 w-full space-y-4">
-          <h3 class="text-2xl font-bold text-[#1a1a1a] mb-6">Vrste imigracionih slučajeva koje podržavamo</h3>
+          <h3 class="font-display text-2xl font-normal text-[#1d2a26] mb-6">Vrste imigracionih slučajeva koje podržavamo</h3>
           {cases.map(type => (
-            <div class="bg-[#fcfbf9] border border-gray-100 p-6 rounded-2xl hover:shadow-md transition-shadow">
-              <h4 class="text-xl font-bold text-[#2f594f] mb-2">{type.title}</h4>
-              <p class="text-gray-600 leading-relaxed">{type.desc}</p>
+            <div class="bg-[#f8f5ef] border border-line p-6 rounded-2xl hover:shadow-md transition-shadow">
+              <h4 class="font-display text-[22px] font-normal leading-tight text-forest mb-2">{type.title}</h4>
+              <p class="text-muted leading-relaxed">{type.desc}</p>
             </div>
           ))}
         </div>
@@ -133,51 +125,51 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-mist relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-10 lg:gap-16 items-start">
         <div>
           <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Za advokate i klijente</p>
-          <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Klinička dokumentacija za imigracione predmete</h2>
-          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+          <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Klinička dokumentacija za imigracione predmete</h2>
+          <p class="text-lg text-ink/80 leading-relaxed mb-6">
             Imigracione psihološke evaluacije treba da budu klinički utemeljene, jasne i usmerene na pravno pitanje. Cilj nije generički terapijski jezik, već pažljiva evaluacija koja dokumentuje simptome, istoriju traume, hardship okolnosti, funkcionisanje i relevantne kliničke nalaze.
           </p>
-          <p class="text-lg text-gray-700 leading-relaxed">
+          <p class="text-lg text-ink/80 leading-relaxed">
             Uz pisanu saglasnost, ordinacija može koordinisati sa advokatom oko rokova, vrste slučaja, dokumentacije i specifičnih kliničkih pitanja na koja evaluacija treba da odgovori.
           </p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Koordinacija sa advokatom</h3>
-            <p class="text-gray-700 leading-relaxed">Referalna pitanja, rokovi, dokumentacija i specifične brige vezane za slučaj mogu se razmotriti kada klijent odobri komunikaciju.</p>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Koordinacija sa advokatom</h3>
+            <p class="text-ink/80 leading-relaxed">Referalna pitanja, rokovi, dokumentacija i specifične brige vezane za slučaj mogu se razmotriti kada klijent odobri komunikaciju.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Detaljan izveštaj</h3>
-            <p class="text-gray-700 leading-relaxed">Izveštaji se pripremaju tako da jasno dokumentuju kliničke nalaze za imigracioni postupak i advokatski pregled.</p>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Detaljan izveštaj</h3>
+            <p class="text-ink/80 leading-relaxed">Izveštaji se pripremaju tako da jasno dokumentuju kliničke nalaze za imigracioni postupak i advokatski pregled.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Dostupnost jezika</h3>
-            <p class="text-gray-700 leading-relaxed">Evaluacije su dostupne na srpskom i engleskom jeziku. Kontaktirajte ordinaciju radi dogovora o potrebama na španskom.</p>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Dostupnost jezika</h3>
+            <p class="text-ink/80 leading-relaxed">Evaluacije su dostupne na srpskom i engleskom jeziku. Kontaktirajte ordinaciju radi dogovora o potrebama na španskom.</p>
           </div>
-          <div class="bg-white rounded-[1.75rem] border border-gray-100 p-7 shadow-sm">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">Dostupno u Illinoisu</h3>
-            <p class="text-gray-700 leading-relaxed">Dođite uživo u Schaumburg ili pitajte da li je online format prikladan za evaluaciju u Illinoisu.</p>
+          <div class="bg-white rounded-[26px] border border-line p-7 shadow-[0_20px_40px_-32px_rgba(31,60,53,0.35)]">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">Dostupno u Illinoisu</h3>
+            <p class="text-ink/80 leading-relaxed">Dođite uživo u Schaumburg ili pitajte da li je online format prikladan za evaluaciju u Illinoisu.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="py-16 xl:py-24 bg-[#fcfbf9] relative">
+  <section class="py-16 xl:py-24 bg-mist relative">
     <div class="max-w-[1000px] mx-auto px-5 md:px-10 xl:px-24">
-      <div class="bg-white border border-gray-100 rounded-[2rem] p-8 md:p-10 shadow-sm">
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Proces imigracione evaluacije</h2>
-        <p class="text-lg text-gray-700 leading-relaxed">
+      <div class="bg-white border border-line rounded-[2rem] p-8 md:p-10 shadow-sm">
+        <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Proces imigracione evaluacije</h2>
+        <p class="text-lg text-ink/80 leading-relaxed">
           Psihološka procena za imigracioni postupak obično uključuje početnu konsultaciju, detaljan klinički intervju, psihološko testiranje kada je klinički indicirano i pisani izveštaj pripremljen za imigracioni postupak. Pažljivo koordiniramo sa klijentima i, kada je prikladno, njihovim advokatima kako bi evaluacija odgovorila na potrebe slučaja.
         </p>
         <p class="mt-6 text-lg">
-          <a href="/sr/blog/what-to-expect-during-an-immigration-psychological-evaluation/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1a1a1a]">Pročitajte kako izgleda psihološka procena za imigracioni postupak.</a>
+          <a href="/sr/blog/what-to-expect-during-an-immigration-psychological-evaluation/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">Pročitajte kako izgleda psihološka procena za imigracioni postupak.</a>
         </p>
       </div>
     </div>
@@ -199,31 +191,24 @@ const serviceStructuredData = getServiceStructuredData({
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl md:text-5xl font-bold text-[#1a1a1a] mb-6">Povezani resursi</h2>
-        <p class="text-lg text-gray-700">
+        <h2 class="home-display font-display text-[34px] md:text-[46px] xl:text-[52px] leading-[1.08] font-[380] text-ink tracking-[-0.02em] mb-6">Povezani resursi</h2>
+        <p class="text-lg text-ink/80">
           Ove stranice mogu pomoći da se pripremite za proces evaluacije i brzo kontaktirate ordinaciju.
         </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="home-scroller flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-5 -mx-5 px-5 pb-4 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:mx-0 md:px-0 md:pb-0">
         {relatedLinks.map((link) => (
-          <a href={link.href} class="bg-[#fcfbf9] p-8 rounded-3xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 class="text-xl font-bold text-[#1a1a1a] mb-3">{link.title}</h3>
-            <p class="text-gray-600 leading-relaxed">{link.desc}</p>
+          <a href={link.href} class="group shrink-0 w-[80%] snap-start md:w-auto flex flex-col bg-white p-7 md:p-8 rounded-[28px] border border-line hover:shadow-[0_30px_60px_-30px_rgba(31,60,53,0.35)] hover:-translate-y-1.5 transition-all duration-500 home-ease">
+            <h3 class="font-display text-[22px] font-normal leading-tight text-ink mb-3 group-hover:text-forest transition-colors">{link.title}</h3>
+            <p class="text-muted leading-relaxed">{link.desc}</p>
+            <span class="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-semibold text-forest">Saznajte više <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- CTA section -->
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Pitajte za psihološku procenu u imigracionom postupku</h2>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Kontakt
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="sr" title="Pitajte za psihološku procenu u imigracionom postupku" buttonLabel="Kontakt" href="/sr/contact/" />
 
   <Footer />
 </Layout>

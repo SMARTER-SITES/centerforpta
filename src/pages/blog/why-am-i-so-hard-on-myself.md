@@ -111,7 +111,7 @@ These findings support self-compassion as a useful clinical tool, not a universa
 - It is not lowering your standards. A supportive response can still be direct, disciplined, and specific.
 - It is not forced positivity. Sometimes the most compassionate sentence is simply: "This hurts, and it matters."
 
-![Editorial still life with a blank journal, green pen, tea, and a comfortable chair arranged for a quiet reflective pause](/images/blog/self-compassion-journal-practice.webp)
+<img src="/images/blog/self-compassion-journal-practice.webp" alt="Editorial still life with a blank journal, green pen, tea, and a comfortable chair arranged for a quiet reflective pause" width="1440" height="960" loading="lazy" decoding="async" />
 
 ## Why self-compassion can be especially difficult for women
 

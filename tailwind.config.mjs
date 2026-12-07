@@ -7,11 +7,21 @@ export default {
     extend: {
       fontFamily: {
         inter: ['Inter', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif'],
       },
       colors: {
         primary: '#2f594f',
-        accent: '#fcc13e',
+        accent: '#e3c79a',
         cream: '#f3f0e9',
+        // Calm "sage garden" palette (homepage redesign, Dec 2026)
+        forest: { DEFAULT: '#2f594f', deep: '#1f3c35' },
+        sage: { DEFAULT: '#7fa392', soft: '#c9dad0' },
+        mist: '#edf3ef',
+        linen: '#f8f5ef',
+        sand: '#e3c79a',
+        ink: '#1d2a26',
+        muted: '#5b6a65',
+        line: '#dfe7e2',
       },
       borderRadius: {
         '4xl': '30px',

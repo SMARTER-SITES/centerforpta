@@ -72,10 +72,10 @@ export const practiceProfile = {
         closes: '20:00'
       }
     ],
-    closedDays: ['Saturday', 'Sunday']
+    appointmentOnlyDays: ['Saturday', 'Sunday']
   },
   languages: ['English', 'Serbian'],
-  languageNote: 'Dr. Djurovic speaks conversational Spanish. Contact the practice to discuss language needs.',
+  languageNote: 'Psychological testing is also available in Spanish. Dr. Djurovic speaks conversational Spanish. Contact the practice to discuss language needs.',
   serviceFormats: [
     'In-person sessions in Schaumburg, Illinois',
     'Telehealth sessions when all participating clients are physically located in Illinois'
@@ -373,7 +373,7 @@ ${practiceProfile.description}
 - Independent media appearances: ${mediaAppearances}
 - Location: ${practiceProfile.location.addressLine1}, ${practiceProfile.location.city}, ${practiceProfile.location.region} ${practiceProfile.location.postalCode}
 - Google Maps: [Center for PTA in Schaumburg](${practiceProfile.location.mapUrl})
-- Office hours: Monday-Friday, 9:00 AM-8:00 PM (${practiceProfile.location.timeZone}); closed Saturday and Sunday
+- Office hours: Monday-Friday, 9:00 AM-8:00 PM (${practiceProfile.location.timeZone}); Saturday and Sunday by appointment
 - Languages: ${practiceProfile.languages.join(', ')}
 - Formats: ${practiceProfile.serviceFormats.join('; ')}
 - Current availability: ${practiceProfile.availability.note}
@@ -415,7 +415,7 @@ export function createLlmsTxt() {
 
 Public brand: ${practiceProfile.organization.publicName}. Registered legal name: ${practiceProfile.organization.legalName}. Organization NPI (NPI-2): ${practiceProfile.organization.npi}. Provider NPI (NPI-1): ${practiceProfile.provider.npi}. Illinois psychology license: ${practiceProfile.provider.license}.
 
-Office: ${practiceProfile.location.addressLine1}, ${practiceProfile.location.city}, ${practiceProfile.location.region} ${practiceProfile.location.postalCode}. Hours: Monday through Friday, 9:00 AM to 8:00 PM; closed Saturday and Sunday. Services are available in English and Serbian.
+Office: ${practiceProfile.location.addressLine1}, ${practiceProfile.location.city}, ${practiceProfile.location.region} ${practiceProfile.location.postalCode}. Hours: Monday through Friday, 9:00 AM to 8:00 PM; Saturday and Sunday by appointment. Services are available in English and Serbian.
 
 Telehealth is available only when all participating clients are physically located in Illinois. People who live outside Illinois may travel to the Schaumburg office for an in-person psychological evaluation when appropriate.
 

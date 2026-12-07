@@ -8,7 +8,7 @@ author: "Dr. Jelena Djurovic"
 category: "Početak terapije"
 image: "/images/blog/why-seek-psychotherapy.png"
 imageAlt: "Stolice i vaza sa grančicama pored prozora u mirnoj prostoriji"
-description: "Psihoterapija može pružiti podršku kod simptoma, stresa, problema u odnosima, tuge i životnih promena. Saznajte kada terapija može pomoći u Schaumburgu ili online u Ilinoisu."
+description: "Psihoterapija pruža podršku kod stresa, simptoma, problema u odnosima, tuge i životnih promena. Saznajte kada terapija može da pomogne."
 enPath: "/blog/2026-03-01-why-seek-psychotherapy/"
 citations:
   - name: "National Institute of Mental Health: Psychotherapies"

@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import PageBreadcrumbs from '../components/PageBreadcrumbs.astro';
+import ServiceHero from '../components/ServiceHero.astro';
+import ServiceCta from '../components/ServiceCta.astro';
+import heroImg from '../assets/Consultation, supervision and coaching.png';
 import Footer from '../components/Footer.astro';
 import FaqSection from '../components/FaqSection.astro';
 import AuthorBioBox from '../components/AuthorBioBox.astro';
@@ -78,45 +81,34 @@ const serviceStructuredData = getServiceStructuredData({
 >
   <Navbar />
 
-  <!-- Hero Section -->
-  <section class="relative pt-32 pb-16 md:pt-40 md:pb-24 bg-[#fcfbf9] overflow-hidden">
-    <div class="absolute top-[20%] right-[-10%] w-[40%] h-[60%] bg-[#fdf3df] rounded-full opacity-60 blur-3xl lg:blur-[80px]"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <PageBreadcrumbs currentLabel="Clinical Supervision, Consultation and Coaching in Schaumburg" align="center" />
-      <p class="text-[15px] xl:text-lg font-bold text-[#2f594f] uppercase tracking-widest mb-4">Our Services</p>
-      <h1 class="text-4xl md:text-5xl xl:text-[64px] font-extrabold text-[#1a1a1a] leading-tight tracking-tight mb-8">
-        Clinical Supervision, Consultation and Coaching in Schaumburg
-      </h1>
-      <p class="text-lg md:text-2xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
-        Structured professional support for clinicians, EPPP candidates, and mental health professionals planning their next step.
-      </p>
-    </div>
-  </section>
+  <ServiceHero lang="en" eyebrow="Our Services" title="Clinical Supervision, Consultation and Coaching in Schaumburg" description="Structured professional support for clinicians, EPPP candidates, and mental health professionals planning their next step." image={heroImg} imageAlt="Clinical consultation and supervision at Center for PTA">
+    <PageBreadcrumbs currentLabel="Clinical Supervision, Consultation and Coaching in Schaumburg" slot="breadcrumbs" />
+  </ServiceHero>
 
   <!-- Services Section -->
   <section class="py-16 xl:py-24 bg-white relative">
     <div class="max-w-[1200px] mx-auto px-5 md:px-10 xl:px-24">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1a1a1a] mb-6">Expert Guidance for Mental Health Professionals</h2>
-        <p class="text-lg text-gray-700">
+        <h2 class="font-display text-[32px] md:text-[40px] leading-[1.1] font-[380] text-ink tracking-[-0.02em] mb-6">Expert Guidance for Mental Health Professionals</h2>
+        <p class="text-lg text-ink/80">
           Whether you are just starting your clinical training or looking to expand your specialized expertise, our dedicated mentoring and supervision services are designed to elevate your clinical practice.
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {services.map(service => (
-          <div class="bg-[#fcfbf9] border border-gray-100 p-8 xl:p-10 rounded-[2rem] hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-            <div class="w-14 h-14 bg-[#147b6a] rounded-2xl flex items-center justify-center mb-8 shadow-md">
+          <div class="bg-[#f8f5ef] border border-line p-8 xl:p-10 rounded-[2rem] hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+            <div class="w-14 h-14 bg-[#2f594f] rounded-2xl flex items-center justify-center mb-8 shadow-md">
               <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={service.icon}></path></svg>
             </div>
-            <h3 class="text-2xl font-bold text-[#1a1a1a] mb-4">{service.title}</h3>
-            <p class="text-[16px] text-gray-600 leading-relaxed">{service.desc}</p>
+            <h3 class="font-display text-2xl font-normal text-[#1d2a26] mb-4">{service.title}</h3>
+            <p class="text-[16px] text-muted leading-relaxed">{service.desc}</p>
           </div>
         ))}
       </div>
       
-      <div class="mt-20 text-center bg-[#e0eae5] p-10 rounded-[2rem] border border-[#b8d6c9]">
-        <h3 class="text-2xl md:text-3xl font-bold text-[#1a1a1a] mb-4">Take the next step in your career</h3>
+      <div class="mt-16 text-center bg-mist p-8 md:p-10 rounded-[28px] border border-line">
+        <h3 class="font-display text-[26px] md:text-[30px] leading-[1.15] font-[380] text-ink mb-4">Take the next step in your career</h3>
         <p class="text-lg text-[#2f594f] max-w-2xl mx-auto">Give us a call and see how we can assist you in reaching your professional goals with confidence.</p>
       </div>
     </div>
@@ -132,16 +124,7 @@ const serviceStructuredData = getServiceStructuredData({
 
   <PageAddressCard />
 
-  <!-- CTA section -->
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="absolute bottom-[-20%] left-[20%] w-[30%] h-[30%] bg-[#f4e8e1] rounded-full opacity-20 blur-3xl"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight">Ready to excel?</h2>
-      <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#fcc13e] text-[#1a1a1a] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Contact Us
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="en" title="Ready to excel?" buttonLabel="Contact Us" href="/contact/" />
 
   <Footer />
 </Layout>
