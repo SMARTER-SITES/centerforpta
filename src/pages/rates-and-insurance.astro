@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import ServiceCta from '../components/ServiceCta.astro';
 import FaqSection from '../components/FaqSection.astro';
 import PageAddressCard from '../components/PageAddressCard.astro';
 import PageBreadcrumbs from '../components/PageBreadcrumbs.astro';
@@ -121,15 +122,7 @@ const faqItems = [
 
   <PageAddressCard />
 
-  <!-- CTA section -->
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Got questions?</h2>
-      <a href="/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Contact Us
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="en" title="Got questions?" buttonLabel="Contact Us" href="/contact/" />
 
   <Footer />
 </Layout>

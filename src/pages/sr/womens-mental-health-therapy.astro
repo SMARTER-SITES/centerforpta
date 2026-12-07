@@ -3,6 +3,7 @@ import Layout from '../../layouts-sr/Layout.astro';
 import Navbar from '../../components-sr/Navbar.astro';
 import PageBreadcrumbs from '../../components/PageBreadcrumbs.astro';
 import Footer from '../../components-sr/Footer.astro';
+import ServiceCta from '../../components/ServiceCta.astro';
 import FaqSection from '../../components-sr/FaqSection.astro';
 import LocalServiceArea from '../../components-sr/LocalServiceArea.astro';
 import AuthorBioBox from '../../components-sr/AuthorBioBox.astro';
@@ -360,15 +361,7 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-96 h-96 bg-[#3a6e62] rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2"></div>
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Ne morate sve nositi sami</h2>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Kontakt
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="sr" title="Ne morate sve nositi sami" buttonLabel="Kontakt" href="/sr/contact/" />
 
   <Footer />
 </Layout>

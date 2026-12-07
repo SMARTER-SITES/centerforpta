@@ -5,14 +5,15 @@ interface Props {
   title: string;
   buttonLabel: string;
   href: string;
+  text?: string;
 }
 
-const { lang = 'en', title, buttonLabel, href } = Astro.props;
+const { lang = 'en', title, buttonLabel, href, text } = Astro.props;
 const sr = lang === 'sr';
 const eyebrow = sr ? 'Sledeći korak' : 'Next step';
-const note = sr
+const note = text ?? (sr
   ? 'Javite se ordinaciji za dostupne termine, cene i pitanja pre zakazivanja.'
-  : 'Contact the office about availability, fees, and any questions before booking.';
+  : 'Contact the office about availability, fees, and any questions before booking.');
 ---
 
 <section class="bg-linen px-4 md:px-8 py-14 md:py-20">
@@ -26,7 +27,7 @@ const note = sr
           <span class="home-dot"></span>
           {eyebrow}
         </p>
-        <h2 class="mt-5 font-display font-[360] text-ink text-[34px] sm:text-[44px] md:text-[54px] leading-[1.06] tracking-[-0.02em] max-w-[16ch]">
+        <h2 class="mt-5 font-display font-[360] text-ink text-[34px] sm:text-[44px] md:text-[54px] leading-[1.06] tracking-[-0.02em] max-w-[20ch]">
           {title}
         </h2>
         <p class="mt-5 max-w-[46ch] text-[16px] leading-[1.7] text-muted">{note}</p>

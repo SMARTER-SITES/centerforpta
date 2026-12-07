@@ -2,6 +2,7 @@
 import Layout from '../../layouts-sr/Layout.astro';
 import Navbar from '../../components-sr/Navbar.astro';
 import Footer from '../../components-sr/Footer.astro';
+import ServiceCta from '../../components/ServiceCta.astro';
 import FaqSection from '../../components-sr/FaqSection.astro';
 import LocalServiceArea from '../../components-sr/LocalServiceArea.astro';
 import TopicHero from '../../components-sr/TopicHero.astro';
@@ -212,14 +213,7 @@ const serviceStructuredData = getServiceStructuredData({
     </div>
   </section>
 
-  <section class="py-20 md:py-28 bg-[#2f594f] relative overflow-hidden">
-    <div class="max-w-[1000px] mx-auto px-5 md:px-10 text-center relative z-10">
-      <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-normal text-white mb-6 md:mb-8 tracking-[-0.02em]">Zaslužujete podršku koja ide dublje od saveta</h2>
-      <a href="/sr/contact/" class="inline-flex items-center justify-center px-8 md:px-12 py-4 bg-[#e3c79a] text-[#1d2a26] text-lg font-bold rounded-full hover:bg-white hover:text-[#2f594f] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-        Kontakt
-      </a>
-    </div>
-  </section>
+  <ServiceCta lang="sr" title="Zaslužujete podršku koja ide dublje od saveta" buttonLabel="Kontakt" href="/sr/contact/" />
 
   <Footer />
 </Layout>
