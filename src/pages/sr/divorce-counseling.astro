@@ -25,6 +25,11 @@ const phases = [
 
 const relatedLinks = [
   {
+    href: '/sr/blog/preispitivanje-posle-razvoda/',
+    title: 'Kad posle razvoda stalno vrtite iste razgovore',
+    desc: 'Kako da prepoznate kada vam razmišljanje o prošlosti pomaže, a kada se vrtite u krug.'
+  },
+  {
     href: '/sr/therapy/',
     title: 'Terapija',
     desc: 'Pogledajte širu podršku za anksioznost, depresiju, tugu, traumu i stres u odnosima.'
@@ -188,7 +193,7 @@ const serviceStructuredData = getServiceStructuredData({
       <div class="text-center max-w-3xl mx-auto mb-12">
         <h2 class="font-display text-3xl md:text-5xl font-normal text-[#1d2a26] mb-6">Povezane stranice</h2>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         {relatedLinks.map((link) => (
           <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>
