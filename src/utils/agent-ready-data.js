@@ -444,6 +444,8 @@ ${serviceLinks}
 - [Reproductive Stress and Infertility](${siteBaseUrl}/blog/reproductive-stress-and-infertility/): Emotional effects of infertility and fertility treatment, coping, and when therapy may help.
 - [When Fertility Stress Affects Partners Differently](${siteBaseUrl}/blog/fertility-stress-and-relationships/): Communication and shared decisions for couples facing infertility.
 - [Pregnancy After Infertility or Pregnancy Loss](${siteBaseUrl}/blog/pregnancy-after-infertility-or-loss/): Emotional coping with uncertainty during a current pregnancy.
+- [After an IVF Cycle Ends Without a Pregnancy](${siteBaseUrl}/blog/after-a-failed-ivf-cycle/)
+- [Second-Guessing Yourself After Divorce](${siteBaseUrl}/blog/second-guessing-yourself-after-divorce/)
 - [Fertility Treatment Burnout](${siteBaseUrl}/blog/fertility-treatment-burnout/): Exhaustion during IVF or fertility treatment, self-compassion, and therapy support.
 - [Why Am I So Hard on Myself?](${siteBaseUrl}/blog/why-am-i-so-hard-on-myself/): Self-criticism, perfectionism, shame, and self-compassion.
 - [What to Expect During an Immigration Psychological Evaluation](${siteBaseUrl}/blog/what-to-expect-during-an-immigration-psychological-evaluation/): Purpose, process, and preparation for an immigration psychological evaluation.
@@ -459,6 +461,8 @@ ${serviceLinks}
 - [Reproduktivni stres i infertilitet](${siteBaseUrl}/sr/blog/reproductive-stress-and-infertility/): Emocionalni uticaj infertiliteta i tretmana fertiliteta, suočavanje i terapijska podrška.
 - [Kada stres zbog infertiliteta različito pogađa partnere](${siteBaseUrl}/sr/blog/stres-zbog-neplodnosti-i-partnerski-odnos/): Komunikacija i zajedničke odluke tokom infertiliteta.
 - [Trudnoća posle infertiliteta ili gubitka trudnoće](${siteBaseUrl}/sr/blog/trudnoca-posle-infertiliteta-ili-gubitka-trudnoce/): Emocionalno nošenje sa neizvesnošću u postojećoj trudnoći.
+- [Kad se ciklus vantelesne oplodnje završi bez trudnoće](${siteBaseUrl}/sr/blog/posle-neuspesne-vantelesne-oplodnje/)
+- [Kad posle razvoda stalno vrtite iste razgovore](${siteBaseUrl}/sr/blog/preispitivanje-posle-razvoda/)
 - [Iscrpljenost tokom lečenja neplodnosti](${siteBaseUrl}/sr/blog/iscrpljenost-tokom-lecenja-neplodnosti/): Iscrpljenost tokom IVF-a i psihološka podrška.
 - [Zašto sam toliko stroga prema sebi?](${siteBaseUrl}/sr/blog/why-am-i-so-hard-on-myself/): Samokritika, perfekcionizam, stid i samosaosećanje.
 - [Šta očekivati tokom imigracione psihološke evaluacije](${siteBaseUrl}/sr/blog/what-to-expect-during-an-immigration-psychological-evaluation/): Svrha, proces i priprema za imigracionu psihološku evaluaciju.
