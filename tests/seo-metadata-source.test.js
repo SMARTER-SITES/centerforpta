@@ -178,7 +178,8 @@ test('dedicated provider pages expose verifiable Person entity data', () => {
   assert.match(serbianProviderPage, /'@type': 'Person'/);
   assert.match(serbianProviderPage, /'@type': 'ProfilePage'/);
   assert.match(serbianProviderPage, /Individualni NPI \(NPI-1\)/);
-  assert.match(serbianProviderPage, /Konverzacijski španski/);
+  assert.match(providerPage, /Spanish for psychological testing/);
+  assert.match(serbianProviderPage, /Psihološko testiranje i na španskom/);
   for (const source of [providerPage, serbianProviderPage]) {
     assert.match(source, /knowsAbout:/);
     assert.match(source, /hasCredential:/);

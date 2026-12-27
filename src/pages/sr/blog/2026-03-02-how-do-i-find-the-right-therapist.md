@@ -79,7 +79,7 @@ Dobro uklapanje ne znači stalno slaganje. Terapeut može da vas izazove, primet
 
 Jezik može uticati na to koliko lako osoba opisuje emocije, porodičnu istoriju, migraciju, tugu, traumu ili obrasce u odnosima. Možete pitati da li terapeut pruža konkretnu uslugu na jeziku koji vam odgovara i kako razume kulturni kontekst.
 
-Center for PTA pruža kliničke usluge na srpskom i engleskom. Dr Jelena Djurovic govori i konverzacijski španski, ali potrebe za uslugom na španskom treba potvrditi pre zakazivanja.
+Center for PTA pruža kliničke usluge na srpskom i engleskom. Psihološko testiranje je moguće i na španskom.
 
 ## 6. Potvrdite praktične detalje
 

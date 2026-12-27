@@ -125,6 +125,8 @@ Ti pritisci mogu postati glasniji tokom perioda koji već zahtevaju prilagođava
 
 Kada se više uloga promeni odjednom, unutrašnji kritičar može postati najzahtevniji upravo onda kada je podrška najpotrebnija.
 
+Pročitajte i [šta kad posle razvoda stalno vrtite iste razgovore](/sr/blog/preispitivanje-posle-razvoda/).
+
 ## Pet načina da vežbate odgovor sa više samosaosećanja
 
 1. **Imenujte trenutak bez pretvaranja u identitet.** "Osećam stid" je korisnije od "Ja sam sramotna." Pokušajte da imenujete emociju pre nego što počnete da rešavate problem.

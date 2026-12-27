@@ -22,7 +22,7 @@ faqItems:
   - question: "What documents should I prepare for an immigration psychological evaluation?"
     answer: "Documents vary by case, but may include attorney referral letters, personal statements, medical or mental health records, prior evaluations, police reports or protective orders when relevant, and documents related to family, hardship, or trauma history. Your attorney can help identify what is legally relevant."
   - question: "What languages are available for the evaluation?"
-    answer: "Evaluations are available in English and Serbian. Dr. Djurovic speaks conversational Spanish; contact the practice to discuss whether Spanish-language support is appropriate for your needs. Clients from outside Illinois who need an evaluation in Serbian may be seen in person if they are able to travel to the Schaumburg office and are physically present in Illinois for the evaluation."
+    answer: "Evaluations are available in English and Serbian. Psychological testing is also available in Spanish. Please confirm the language of the interview and written report before scheduling. Clients from outside Illinois who need an evaluation in Serbian may be seen in person if they are able to travel to the Schaumburg office and are physically present in Illinois for the evaluation."
   - question: "Does a psychological evaluation guarantee that my immigration case will be approved?"
     answer: "No. A psychological evaluation can provide clinical documentation, but it does not guarantee any immigration outcome. Immigration decisions are made by legal or government authorities. Clients should speak with their attorney about how the evaluation may be used in their case."
 authorId: "center-for-pta"
@@ -206,7 +206,7 @@ Center for PTA provides immigration psychological evaluations from its office in
 
 Telehealth evaluations may be available only when the client is physically located in Illinois at the time of the appointment. Clients from outside Illinois may be seen in person if they are able to travel to the Schaumburg office for the evaluation.
 
-Evaluations are available in English and Serbian. Dr. Djurovic speaks conversational Spanish, and clients should contact the practice to discuss whether Spanish-language support is appropriate for their needs. Clients from across the United States who are seeking an immigration psychological evaluation in Serbian may contact the practice about in-person evaluation options in Schaumburg, IL.
+Evaluations are available in English and Serbian. Psychological testing is also available in Spanish. Please confirm the language of the interview and written report before scheduling. Clients from across the United States who are seeking an immigration psychological evaluation in Serbian may contact the practice about in-person evaluation options in Schaumburg, IL.
 
 The office is located at:
 
@@ -240,7 +240,7 @@ Documents vary by case, but may include attorney referral letters, personal stat
 
 ### What languages are available for the evaluation?
 
-Evaluations are available in English and Serbian. Dr. Djurovic speaks conversational Spanish; contact the practice to discuss whether Spanish-language support is appropriate for your needs. Clients from outside Illinois who need an evaluation in Serbian may be seen in person if they are able to travel to the Schaumburg office and are physically present in Illinois for the evaluation.
+Evaluations are available in English and Serbian. Psychological testing is also available in Spanish. Please confirm the language of the interview and written report before scheduling. Clients from outside Illinois who need an evaluation in Serbian may be seen in person if they are able to travel to the Schaumburg office and are physically present in Illinois for the evaluation.
 
 ### Does a psychological evaluation guarantee that my immigration case will be approved?
 

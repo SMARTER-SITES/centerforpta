@@ -126,6 +126,8 @@ Those pressures can become louder during periods that already require adjustment
 
 When several roles change at once, the inner critic may become most demanding at the exact time support is most needed.
 
+If you keep replaying conversations with your former partner, read about [second-guessing yourself after divorce](/blog/second-guessing-yourself-after-divorce/).
+
 ## Five ways to practice a more self-compassionate response
 
 1. **Name the moment without turning it into an identity.** "I feel ashamed" is more workable than "I am shameful." Try to name the emotion before solving the problem.

@@ -6,7 +6,8 @@ interface Props {
 const { id, language = 'en' } = Astro.props;
 const sr = language === 'sr';
 const options = [
-  ['google', 'Google'],
+  ['google', sr ? 'Google pretraga' : 'Google Search'],
+  ['google-maps', sr ? 'Google mape' : 'Google Maps'],
   ['bing', 'Bing'],
   ['ai-assistant', sr ? 'ChatGPT ili drugi AI asistent' : 'ChatGPT or another AI assistant'],
   ['psychology-today', 'Psychology Today'],

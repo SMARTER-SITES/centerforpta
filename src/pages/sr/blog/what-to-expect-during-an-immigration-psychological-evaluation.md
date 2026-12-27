@@ -22,7 +22,7 @@ faqItems:
   - question: "Koja dokumenta treba pripremiti za imigracionu psihološku evaluaciju?"
     answer: "Dokumenta zavise od slučaja, ali mogu uključivati pismo advokata, ličnu izjavu, medicinsku ili psihijatrijsku dokumentaciju, ranije evaluacije, policijske izveštaje ili zaštitne mere kada su relevantni, kao i dokumenta povezana sa porodicom, hardship okolnostima ili traumom. Vaš advokat može pomoći da se odredi šta je pravno relevantno."
   - question: "Na kojim jezicima je evaluacija dostupna?"
-    answer: "Evaluacije su dostupne na srpskom i engleskom jeziku. Dr Djurovic govori konverzacijski španski; kontaktirajte ordinaciju da proverite da li podrška na španskom odgovara vašim potrebama. Klijenti van Ilinoisa kojima je potrebna evaluacija na srpskom jeziku mogu biti viđeni uživo ako mogu da doputuju u ordinaciju u Šamburgu i ako su fizički prisutni u Ilinoisu tokom evaluacije."
+    answer: "Evaluacije su dostupne na srpskom i engleskom jeziku. Psihološko testiranje je moguće i na španskom. Pre zakazivanja proverite na kom jeziku se vodi razgovor i piše izveštaj. Klijenti van Ilinoisa kojima je potrebna evaluacija na srpskom jeziku mogu biti viđeni uživo ako mogu da doputuju u ordinaciju u Šamburgu i ako su fizički prisutni u Ilinoisu tokom evaluacije."
   - question: "Da li psihološka evaluacija garantuje da će moj imigracioni slučaj biti odobren?"
     answer: "Ne. Psihološka evaluacija može pružiti kliničku dokumentaciju, ali ne garantuje nijedan imigracioni ishod. Odluke u imigracionim postupcima donose pravni ili državni organi. Klijenti treba da razgovaraju sa svojim advokatom o tome kako se evaluacija može koristiti u njihovom slučaju."
 authorId: "center-for-pta"
@@ -206,7 +206,7 @@ Center for PTA pruža imigracione psihološke evaluacije iz svoje ordinacije u �
 
 Telehealth evaluacije mogu biti dostupne samo kada se klijent fizički nalazi u Ilinoisu u trenutku termina. Klijenti iz drugih saveznih država mogu biti viđeni uživo ako mogu da doputuju u ordinaciju u Šamburgu za evaluaciju.
 
-Evaluacije su dostupne na srpskom i engleskom jeziku. Dr Djurovic govori konverzacijski španski, a klijenti treba da kontaktiraju ordinaciju da provere da li podrška na španskom odgovara njihovim potrebama. Klijenti iz cele Amerike kojima je potrebna imigraciona psihološka evaluacija na srpskom jeziku mogu kontaktirati ordinaciju da pitaju za mogućnost evaluacije uživo u Šamburgu, IL.
+Evaluacije su dostupne na srpskom i engleskom jeziku. Psihološko testiranje je moguće i na španskom. Pre zakazivanja proverite na kom jeziku se vodi razgovor i piše izveštaj. Klijenti iz cele Amerike kojima je potrebna imigraciona psihološka evaluacija na srpskom jeziku mogu kontaktirati ordinaciju da pitaju za mogućnost evaluacije uživo u Šamburgu, IL.
 
 Adresa ordinacije je:
 
@@ -240,7 +240,7 @@ Dokumenta zavise od slučaja, ali mogu uključivati pismo advokata, ličnu izjav
 
 ### Na kojim jezicima je evaluacija dostupna?
 
-Evaluacije su dostupne na srpskom i engleskom jeziku. Dr Djurovic govori konverzacijski španski; kontaktirajte ordinaciju da proverite da li podrška na španskom odgovara vašim potrebama. Klijenti van Ilinoisa kojima je potrebna evaluacija na srpskom jeziku mogu biti viđeni uživo ako mogu da doputuju u ordinaciju u Šamburgu i ako su fizički prisutni u Ilinoisu tokom evaluacije.
+Evaluacije su dostupne na srpskom i engleskom jeziku. Psihološko testiranje je moguće i na španskom. Pre zakazivanja proverite na kom jeziku se vodi razgovor i piše izveštaj. Klijenti van Ilinoisa kojima je potrebna evaluacija na srpskom jeziku mogu biti viđeni uživo ako mogu da doputuju u ordinaciju u Šamburgu i ako su fizički prisutni u Ilinoisu tokom evaluacije.
 
 ### Da li psihološka evaluacija garantuje da će moj imigracioni slučaj biti odobren?
 

@@ -74,7 +74,7 @@ Recite lekaru ili drugom stručnjaku koji prati vaše zdravlje sa čim se sami n
 
 ## Kada je važno uključiti stručnu podršku?
 
-Ako osećaj krivice, neraspoloženje, anksioznost ili problemi sa spavanjem čak i kada imate priliku da odspavate traju ili otežavaju svakodnevni život, razgovarajte sa zdravstvenim stručnjakom. Potrebna je individualna procena; ovaj tekst ne može da utvrdi da li imate postpartalnu depresiju ili anksioznost. Ne morate čekati da vam postane neizdrživo da biste zakazali razgovor.
+Ako osećaj krivice, neraspoloženje, anksioznost ili problemi sa spavanjem čak i kada imate priliku da odspavate traju ili otežavaju svakodnevni život, razgovarajte sa zdravstvenim stručnjakom. Potrebna je individualna procena; ovaj tekst ne može da utvrdi da li imate [postpartalnu depresiju ili anksioznost](/sr/blog/postpartalna-depresija-i-anksioznost/). Ne morate čekati da vam postane neizdrživo da biste zakazali razgovor.
 
 Za informacije o terminima možete se [javiti ordinaciji](https://centerforpta.com/sr/contact/).
 

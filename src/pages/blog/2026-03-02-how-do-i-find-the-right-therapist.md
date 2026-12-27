@@ -79,7 +79,7 @@ Fit is not the same as always agreeing. A therapist may challenge you, notice so
 
 Language can shape how easily a person describes emotions, family history, migration, grief, trauma, or relationship patterns. You can ask whether the therapist provides the service in your preferred language and how they approach cultural context.
 
-Center for PTA provides clinical services in English and Serbian. Dr. Jelena Djurovic also speaks conversational Spanish, but Spanish-language service needs should be confirmed before scheduling.
+Center for PTA provides clinical services in English and Serbian. Psychological testing is also available in Spanish.
 
 ## 6. Confirm the practical details
 
