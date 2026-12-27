@@ -36,14 +36,23 @@ for (const sr of [false, true]) {
       addEventListener: (name, handler) => { if (name === 'click') click = handler; },
     };
     class Element {
-      constructor(protocol) { this.protocol = protocol; }
+      constructor(protocol, phone) {
+        this.protocol = protocol;
+        this.pathname = phone ?? (protocol === 'sms:' ? '+1-847-929-7040' : '+18472300045');
+      }
       closest(selector) { return selector.includes(this.protocol) ? this : null; }
     }
     runInNewContext(read('src/scripts/contact-actions.js'), { window, document, Element });
-    const tap = (protocol, options = {}) => click({ target: new Element(protocol), isTrusted: true, ...options });
+    const tap = (protocol, options = {}, phone) => click({
+      target: new Element(protocol, phone), isTrusted: true, ...options,
+    });
     tap('tel:');
     tap('sms:');
     tap('https:');
+    tap('tel:', {}, '+18478689369'); // Partner, never attribute this click to the practice.
+    tap('tel:', {}, '+18479297040'); // Text line is not the office voice line.
+    tap('sms:', {}, '+18472300045');
+    tap('sms:', {}, '+18478689369');
     tap('sms:', { isTrusted: false });
     tap('tel:', { defaultPrevented: true });
     assert.deepEqual(JSON.parse(JSON.stringify(calls)), [
