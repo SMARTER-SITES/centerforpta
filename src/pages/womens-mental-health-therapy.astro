@@ -58,6 +58,11 @@ const relatedLinks = [
     href: '/postpartum-therapy/',
     title: 'Postpartum Therapy',
     desc: 'Postnatal support for mood changes, overwhelm, identity shifts, and recovery.'
+  },
+  {
+    href: '/blog/postpartum-depression-and-anxiety/',
+    title: 'Postpartum depression and anxiety',
+    desc: 'What to notice after childbirth and when to reach out for support.'
   }
 ];
 
@@ -257,7 +262,7 @@ const serviceStructuredData = getServiceStructuredData({
             Fertility stress, pregnancy, postpartum changes, and other reproductive health concerns can affect your relationships and daily life. Therapy can also address body image, substance use concerns, caregiving, and other major life changes.
           </p>
           <p class="text-lg text-ink/80 leading-relaxed">
-            Sessions focus on the concerns you bring, how they affect you, and the support you need.
+            If you find yourself second-guessing decisions after a separation, explore <a href="/divorce-counseling/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">support before or after a divorce</a>. If you tend to blame yourself, read about <a href="/self-compassion-therapy/" class="font-semibold text-[#2f594f] underline underline-offset-4 hover:text-[#1d2a26]">self-compassion therapy</a>.
           </p>
         </div>
 
@@ -350,7 +355,7 @@ const serviceStructuredData = getServiceStructuredData({
           These pages may be especially helpful if your current concerns are centered around pregnancy, postpartum adjustment, or getting started with therapy.
         </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {relatedLinks.map((link) => (
           <a href={link.href} class="bg-[#f8f5ef] p-8 rounded-3xl border border-line hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             <h3 class="text-xl font-bold text-[#1d2a26] mb-3">{link.title}</h3>

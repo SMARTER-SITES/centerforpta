@@ -134,11 +134,11 @@ test('dedicated office pages expose the canonical bilingual location facts and F
 
 test('homepage availability language stays accurate until the practice confirms new-client status', () => {
   assert.match(englishHero, /Appointments by Request/);
-  assert.match(englishHero, /Ask About Availability/);
+  assert.match(englishHero, /Ask about an appointment/);
   assert.doesNotMatch(englishHero, /Accepting New Patients|Free Consultation/i);
 
   assert.match(serbianHero, /Termini uz prethodni dogovor/);
-  assert.match(serbianHero, /Pitajte za dostupnost/);
+  assert.match(serbianHero, /Pitajte za termin/);
   assert.doesNotMatch(serbianHero, /Prima nove klijente|besplatnu konsultaciju/i);
 });
 

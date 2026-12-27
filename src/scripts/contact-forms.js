@@ -69,6 +69,7 @@ document.querySelectorAll('form[name="contact"]').forEach((form) => {
       window.gtag('event', 'generate_lead', {
         send_to: 'G-N367CP9MSE',
         form_name: 'contact',
+        form_location: source.startsWith('footer-') ? 'footer' : 'contact_page',
         language,
         event_callback: () => {
           window.clearTimeout(navigationTimeout);

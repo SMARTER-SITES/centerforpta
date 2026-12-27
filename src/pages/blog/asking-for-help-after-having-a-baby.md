@@ -74,7 +74,7 @@ Tell your healthcare team what you are managing without support and ask about lo
 
 ## When to talk with a professional
 
-Talk with a healthcare professional if guilt, low mood, anxiety, or trouble sleeping even when you have the chance continues or makes daily life difficult. These experiences deserve assessment; this article cannot tell you whether you have postpartum depression or anxiety. You do not need to wait until you are at a breaking point to ask for an appointment.
+Talk with a healthcare professional if guilt, low mood, anxiety, or trouble sleeping even when you have the chance continues or makes daily life difficult. These experiences deserve assessment; this article cannot tell you whether you have [postpartum depression or anxiety](/blog/postpartum-depression-and-anxiety/). You do not need to wait until you are at a breaking point to ask for an appointment.
 
 You can [contact the practice](https://centerforpta.com/contact/) to ask about appointments.
 
